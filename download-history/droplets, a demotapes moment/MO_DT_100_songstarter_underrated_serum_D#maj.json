@@ -1,0 +1,33 @@
+{
+  "sample": "MO_DT_100_songstarter_underrated_serum_D#maj.wav",
+  "key": "D# maj",
+  "bpm": 100,
+  "pack": "droplets, a demotapes moment",
+  "pack_url": "https://splice.com/sounds/packs/moment/droplets-a-demotapes-moment",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "arp",
+    "pop",
+    "indie electronic",
+    "hyperpop",
+    "songstarters",
+    "melodic stack",
+    "botanica"
+  ],
+  "instruments": [
+    "synth",
+    "arp"
+  ],
+  "genres": [
+    "pop",
+    "indie electronic",
+    "hyperpop"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 9.639,
+  "captured_at": "2026-12-03T05:22:22.501Z",
+  "audio_file": "MO_DT_100_songstarter_underrated_serum_D#maj.wav"
+}

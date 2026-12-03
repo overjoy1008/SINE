@@ -1,0 +1,28 @@
+{
+  "sample": "ARB2_120_kit_blaze_keys_Amin.wav",
+  "key": "A min",
+  "bpm": 120,
+  "pack": "Alternative R&B 2",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/alternative-randb-2",
+  "sample_type": "loop",
+  "tags": [
+    "keys",
+    "electric piano",
+    "rnb",
+    "neo soul"
+  ],
+  "instruments": [
+    "keys",
+    "electric piano"
+  ],
+  "genres": [
+    "rnb",
+    "neo soul"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/likes/samples?page=9",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 8.046,
+  "captured_at": "2026-12-03T07:37:46.163Z",
+  "audio_file": "ARB2_120_kit_blaze_keys_Amin.wav"
+}

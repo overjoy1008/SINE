@@ -1,0 +1,30 @@
+{
+  "sample": "DS_MARNIK_138_fx_atmosphere_oblivion_Amin.wav",
+  "key": "A min",
+  "bpm": 138,
+  "pack": "Marnik Hyper Techno",
+  "pack_url": "https://splice.com/sounds/packs/dropgun-samples/marnik-hyper-techno",
+  "sample_type": "loop",
+  "tags": [
+    "fx",
+    "techno",
+    "atmospheres",
+    "edm",
+    "pop",
+    "hyper techno"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "techno",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:14",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 13.949,
+  "captured_at": "2026-12-03T05:22:59.298Z",
+  "audio_file": "DS_MARNIK_138_fx_atmosphere_oblivion_Amin.wav"
+}

@@ -1,0 +1,30 @@
+{
+  "sample": "SHAUN_FRANK_Chord_1.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "cinematic",
+    "edm",
+    "chords",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=19",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 3.971,
+  "captured_at": "2026-12-03T08:01:55.783Z",
+  "audio_file": "SHAUN_FRANK_Chord_1.wav"
+}

@@ -1,0 +1,31 @@
+{
+  "sample": "MO_BIO_fx_flash_charge.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "echo glen, a bio moment",
+  "pack_url": "https://splice.com/sounds/packs/moment/echo-glen-a-bio-moment",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "fx",
+    "risers",
+    "flash",
+    "experimental",
+    "hyperpop",
+    "botanica"
+  ],
+  "instruments": [
+    "synth",
+    "fx"
+  ],
+  "genres": [
+    "experimental",
+    "hyperpop"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/vqgc10q8ppjniftoxogp38pkk3g/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 8.516,
+  "captured_at": "2026-12-03T05:19:23.348Z",
+  "audio_file": "MO_BIO_fx_flash_charge.wav"
+}

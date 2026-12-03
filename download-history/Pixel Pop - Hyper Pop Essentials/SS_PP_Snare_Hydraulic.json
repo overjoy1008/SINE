@@ -1,0 +1,30 @@
+{
+  "sample": "SS_PP_Snare_Hydraulic.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Pixel Pop - Hyper Pop Essentials",
+  "pack_url": "https://splice.com/sounds/packs/soundsmiths/pixel-pop-hyper-pop-essentials",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "snares",
+    "edm",
+    "glitch hop",
+    "hyperpop"
+  ],
+  "instruments": [
+    "drums",
+    "snares"
+  ],
+  "genres": [
+    "edm",
+    "glitch hop",
+    "hyperpop"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/likes/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.672,
+  "captured_at": "2026-12-03T07:10:10.692Z",
+  "audio_file": "SS_PP_Snare_Hydraulic.wav"
+}

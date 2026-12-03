@@ -1,0 +1,30 @@
+{
+  "sample": "KSHMR_Guitar_Melody_12_105_Am.wav",
+  "key": "A min",
+  "bpm": 105,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "cinematic",
+    "guitar",
+    "edm",
+    "melody",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "guitar"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:18",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=69",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 18.312,
+  "captured_at": "2026-12-03T08:17:18.814Z",
+  "audio_file": "KSHMR_Guitar_Melody_12_105_Am.wav"
+}

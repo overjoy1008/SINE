@@ -1,0 +1,30 @@
+{
+  "sample": "OS_LB_150_Bm_No_Time_Keys_Vox_Melody.wav",
+  "key": "B min",
+  "bpm": 150,
+  "pack": "LOWKEY BEATS",
+  "pack_url": "https://splice.com/sounds/packs/origin-sound/lowkey-beats",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "leads",
+    "hip hop",
+    "melody",
+    "trap",
+    "wet"
+  ],
+  "instruments": [
+    "synth",
+    "leads"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:13",
+  "source_page": "https://splice.com/sounds/likes/samples?page=10",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 12.826,
+  "captured_at": "2026-12-03T07:38:43.248Z",
+  "audio_file": "OS_LB_150_Bm_No_Time_Keys_Vox_Melody.wav"
+}

@@ -1,0 +1,29 @@
+{
+  "sample": "DS_VAH_118_synth_chords_ifuna_chorus_Amin.wav",
+  "key": "A min",
+  "bpm": 118,
+  "pack": "Vocal Afro House",
+  "pack_url": "https://splice.com/sounds/packs/dropgun-samples/vocal-afro-house",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "deep house",
+    "house",
+    "chords",
+    "afro house"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "deep house",
+    "house",
+    "afro house"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/likes/samples?page=3",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 16.3,
+  "captured_at": "2026-12-03T07:11:56.260Z",
+  "audio_file": "DS_VAH_118_synth_chords_ifuna_chorus_Amin.wav"
+}

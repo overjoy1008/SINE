@@ -1,0 +1,32 @@
+{
+  "sample": "CSR_vocal_yodel_adlib_Bm.wav",
+  "key": "B min",
+  "bpm": null,
+  "pack": "Chop Shop: Resampled Soul Stacks",
+  "pack_url": "https://splice.com/sounds/packs/capsun-proaudio/cpa_chop_shop_resampled_soul_stacks",
+  "sample_type": "one-shot",
+  "tags": [
+    "vocals",
+    "hip hop",
+    "soul",
+    "female",
+    "trap",
+    "rnb",
+    "adlib"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "hip hop",
+    "soul",
+    "trap",
+    "rnb"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/likes/samples?page=5",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 2.377,
+  "captured_at": "2026-12-03T07:13:10.812Z",
+  "audio_file": "CSR_vocal_yodel_adlib_Bm.wav"
+}

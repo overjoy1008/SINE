@@ -1,0 +1,28 @@
+{
+  "sample": "AU_NTSR_107_synth_pad_loop_love_disconnection_creaky_Cmin.wav",
+  "key": "C min",
+  "bpm": 107,
+  "pack": "Nightout Trap: Soul Rnb",
+  "pack_url": "https://splice.com/sounds/packs/audentity/nightout-trap-soul-rnb",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "pads",
+    "chords",
+    "rnb",
+    "pop"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "rnb",
+    "pop"
+  ],
+  "duration": "0:18",
+  "source_page": "https://splice.com/sounds/likes/samples?page=10",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 17.972,
+  "captured_at": "2026-12-03T07:38:32.320Z",
+  "audio_file": "AU_NTSR_107_synth_pad_loop_love_disconnection_creaky_Cmin.wav"
+}

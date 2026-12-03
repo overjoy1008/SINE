@@ -1,0 +1,30 @@
+{
+  "sample": "MARS_PUL_110_hihat_loop_pulsar_dramomine.wav",
+  "key": null,
+  "bpm": 110,
+  "pack": "Pulsar From Mars",
+  "pack_url": "https://splice.com/sounds/packs/samples-from-mars/pulsar-from-mars",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "hats",
+    "techno",
+    "hip hop",
+    "trap"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "techno",
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:17",
+  "source_page": "https://splice.com/sounds/likes/samples?page=5",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 17.502,
+  "captured_at": "2026-12-03T07:13:35.804Z",
+  "audio_file": "MARS_PUL_110_hihat_loop_pulsar_dramomine.wav"
+}

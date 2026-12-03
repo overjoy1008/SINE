@@ -1,0 +1,24 @@
+{
+  "sample": "OS_MEM_150_songstarter_montana_Am.wav",
+  "key": "A min",
+  "bpm": 150,
+  "pack": "MEMPHIS TYPE BEATS",
+  "pack_url": "https://splice.com/sounds/packs/origin-sound/memphis-type-beats",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "trap",
+    "songstarters"
+  ],
+  "instruments": [],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:13",
+  "source_page": "https://splice.com/sounds/likes/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 12.84,
+  "captured_at": "2026-12-03T07:09:40.752Z",
+  "audio_file": "OS_MEM_150_songstarter_montana_Am.wav"
+}

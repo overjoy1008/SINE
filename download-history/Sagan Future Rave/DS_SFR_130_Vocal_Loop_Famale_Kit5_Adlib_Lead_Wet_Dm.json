@@ -1,0 +1,29 @@
+{
+  "sample": "DS_SFR_130_Vocal_Loop_Famale_Kit5_Adlib_Lead_Wet_Dm.wav",
+  "key": "D min",
+  "bpm": 130,
+  "pack": "Sagan Future Rave",
+  "pack_url": "https://splice.com/sounds/packs/dropgun-samples/sagan-future-rave",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "edm",
+    "female",
+    "wet",
+    "adlib",
+    "rave"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "edm",
+    "rave"
+  ],
+  "duration": "0:17",
+  "source_page": "https://splice.com/sounds/likes/samples?page=5",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 16.666,
+  "captured_at": "2026-12-03T07:13:32.236Z",
+  "audio_file": "DS_SFR_130_Vocal_Loop_Famale_Kit5_Adlib_Lead_Wet_Dm.wav"
+}

@@ -1,0 +1,25 @@
+{
+  "sample": "AHA_DO_80_vocal_one_shot_adlib_late_delay_Bm.wav",
+  "key": "B min",
+  "bpm": 80,
+  "pack": "DECKED OUT",
+  "pack_url": "https://splice.com/sounds/packs/arthouse-acoustics/decked-out",
+  "sample_type": "one-shot",
+  "tags": [
+    "vocals",
+    "female",
+    "rnb"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "rnb"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/likes/samples?page=10",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 4.911,
+  "captured_at": "2026-12-03T07:38:37.298Z",
+  "audio_file": "AHA_DO_80_vocal_one_shot_adlib_late_delay_Bm.wav"
+}

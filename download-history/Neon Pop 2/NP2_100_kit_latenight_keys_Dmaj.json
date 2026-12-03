@@ -1,0 +1,31 @@
+{
+  "sample": "NP2_100_kit_latenight_keys_Dmaj.wav",
+  "key": "D maj",
+  "bpm": 100,
+  "pack": "Neon Pop 2",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/neon-pop-2",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "keys",
+    "wet",
+    "pop",
+    "synthwave",
+    "synth-pop"
+  ],
+  "instruments": [
+    "synth",
+    "keys"
+  ],
+  "genres": [
+    "pop",
+    "synthwave",
+    "synth-pop"
+  ],
+  "duration": "0:19",
+  "source_page": "https://splice.com/sounds/likes/samples?page=9",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 19.226,
+  "captured_at": "2026-12-03T07:37:52.911Z",
+  "audio_file": "NP2_100_kit_latenight_keys_Dmaj.wav"
+}

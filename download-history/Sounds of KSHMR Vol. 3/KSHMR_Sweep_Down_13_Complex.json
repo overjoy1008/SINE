@@ -1,0 +1,31 @@
+{
+  "sample": "KSHMR_Sweep_Down_13_Complex.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "cinematic",
+    "edm",
+    "sweeps",
+    "downers",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=27",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 9.979,
+  "captured_at": "2026-12-03T08:04:08.096Z",
+  "audio_file": "KSHMR_Sweep_Down_13_Complex.wav"
+}

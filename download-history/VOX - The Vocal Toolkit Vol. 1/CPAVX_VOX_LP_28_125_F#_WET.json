@@ -1,0 +1,37 @@
+{
+  "sample": "CPAVX_VOX_LP_28_125_F#_WET.wav",
+  "key": "F#",
+  "bpm": 125,
+  "pack": "VOX - The Vocal Toolkit Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/capsun-proaudio/vox-the-vocal-toolkit-vol-1",
+  "sample_type": "loop",
+  "tags": [
+    "drum and bass",
+    "vocals",
+    "techno",
+    "dubstep",
+    "hip hop",
+    "edm",
+    "trap",
+    "wet",
+    "uk garage"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "drum and bass",
+    "techno",
+    "dubstep",
+    "hip hop",
+    "edm",
+    "trap",
+    "uk garage"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/likes/samples?page=4",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 7.706,
+  "captured_at": "2026-12-03T07:12:50.194Z",
+  "audio_file": "CPAVX_VOX_LP_28_125_F#_WET.wav"
+}

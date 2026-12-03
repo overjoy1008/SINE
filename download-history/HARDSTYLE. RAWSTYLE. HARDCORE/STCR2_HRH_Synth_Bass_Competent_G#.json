@@ -1,0 +1,27 @@
+{
+  "sample": "STCR2_HRH_Synth_Bass_Competent_G#.wav",
+  "key": "G#",
+  "bpm": null,
+  "pack": "HARDSTYLE. RAWSTYLE. HARDCORE.",
+  "pack_url": "https://splice.com/sounds/packs/sample-tools-by-cr2/hardstyle-rawstyle-hardcore",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "bass",
+    "hardstyle",
+    "hardcore"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "hardstyle"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/likes/samples?page=4",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.888,
+  "captured_at": "2026-12-03T07:12:51.852Z",
+  "audio_file": "STCR2_HRH_Synth_Bass_Competent_G#.wav"
+}

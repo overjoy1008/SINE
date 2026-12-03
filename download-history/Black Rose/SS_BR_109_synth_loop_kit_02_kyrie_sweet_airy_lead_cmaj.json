@@ -1,0 +1,31 @@
+{
+  "sample": "SS_BR_109_synth_loop_kit_02_kyrie_sweet_airy_lead_cmaj.wav",
+  "key": "C maj",
+  "bpm": 109,
+  "pack": "Black Rose",
+  "pack_url": "https://splice.com/sounds/packs/samplestar/black-rose",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "leads",
+    "hip hop",
+    "trap",
+    "wet",
+    "rnb"
+  ],
+  "instruments": [
+    "synth",
+    "leads"
+  ],
+  "genres": [
+    "hip hop",
+    "trap",
+    "rnb"
+  ],
+  "duration": "0:18",
+  "source_page": "https://splice.com/sounds/likes/samples?page=9",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 17.659,
+  "captured_at": "2026-12-03T07:37:56.066Z",
+  "audio_file": "SS_BR_109_synth_loop_kit_02_kyrie_sweet_airy_lead_cmaj.wav"
+}

@@ -1,0 +1,26 @@
+{
+  "sample": "SS_SF_102_songstarter_errand_Bbmaj.wav",
+  "key": "A# maj",
+  "bpm": 102,
+  "pack": "Synthetic Flora - Botanical Beats",
+  "pack_url": "https://splice.com/sounds/packs/soundsmiths/synthetic-flora-botanical-beats",
+  "sample_type": "loop",
+  "tags": [
+    "lo-fi",
+    "indie electronic",
+    "hyperpop",
+    "songstarters",
+    "botanica"
+  ],
+  "instruments": [],
+  "genres": [
+    "indie electronic",
+    "hyperpop"
+  ],
+  "duration": "0:09",
+  "source_page": "https://splice.com/sounds/likes/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 9.456,
+  "captured_at": "2026-12-03T07:09:48.314Z",
+  "audio_file": "SS_SF_102_songstarter_errand_Bbmaj.wav"
+}

@@ -1,0 +1,30 @@
+{
+  "sample": "KMRBI_RHXS_120_synth_loop_stillhope_Emaj.wav",
+  "key": "E maj",
+  "bpm": 120,
+  "pack": "Reconnecting - Hanz x Sem0r Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/komorebi-audio/reconnecting-hanz-x-sem0r-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "hip hop",
+    "chords",
+    "trap",
+    "rnb",
+    "electronic"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "hip hop",
+    "trap",
+    "rnb"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/likes/samples?page=6",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 16.039,
+  "captured_at": "2026-12-03T07:34:14.346Z",
+  "audio_file": "KMRBI_RHXS_120_synth_loop_stillhope_Emaj.wav"
+}

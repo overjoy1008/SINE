@@ -1,0 +1,34 @@
+{
+  "sample": "SHAUN_FRANK_Get_Away_Cowbell_Impact.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "cinematic",
+    "edm",
+    "impacts",
+    "percussion",
+    "cowbells",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "fx",
+    "percussion",
+    "cowbells"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=29",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 2.534,
+  "captured_at": "2026-12-03T08:04:42.016Z",
+  "audio_file": "SHAUN_FRANK_Get_Away_Cowbell_Impact.wav"
+}

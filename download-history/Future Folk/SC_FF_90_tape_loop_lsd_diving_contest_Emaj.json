@@ -1,0 +1,27 @@
+{
+  "sample": "SC_FF_90_tape_loop_lsd_diving_contest_Emaj.wav",
+  "key": "E maj",
+  "bpm": 90,
+  "pack": "Future Folk",
+  "pack_url": "https://splice.com/sounds/packs/sonic-collective/future-folk",
+  "sample_type": "loop",
+  "tags": [
+    "dark",
+    "experimental",
+    "tape",
+    "lo-fi",
+    "psychedelic",
+    "sound design",
+    "loop"
+  ],
+  "instruments": [],
+  "genres": [
+    "experimental"
+  ],
+  "duration": "0:11",
+  "source_page": "https://splice.com/sounds/likes/samples?page=7",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 10.71,
+  "captured_at": "2026-12-03T07:36:34.530Z",
+  "audio_file": "SC_FF_90_tape_loop_lsd_diving_contest_Emaj.wav"
+}

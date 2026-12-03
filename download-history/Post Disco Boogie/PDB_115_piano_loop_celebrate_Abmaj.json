@@ -1,0 +1,30 @@
+{
+  "sample": "PDB_115_piano_loop_celebrate_Abmaj.wav",
+  "key": "G# maj",
+  "bpm": 115,
+  "pack": "Post Disco Boogie",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/post-disco-boogie",
+  "sample_type": "loop",
+  "tags": [
+    "keys",
+    "piano",
+    "chords",
+    "disco",
+    "funk",
+    "80s"
+  ],
+  "instruments": [
+    "keys",
+    "piano"
+  ],
+  "genres": [
+    "disco",
+    "funk"
+  ],
+  "duration": "0:17",
+  "source_page": "https://splice.com/sounds/likes/samples?page=7",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 16.744,
+  "captured_at": "2026-12-03T07:36:51.727Z",
+  "audio_file": "PDB_115_piano_loop_celebrate_Abmaj.wav"
+}

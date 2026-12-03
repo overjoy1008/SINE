@@ -1,0 +1,31 @@
+{
+  "sample": "DS_VAH_124_keys_piano_chords_humble_intro_Gmin.wav",
+  "key": "G min",
+  "bpm": 124,
+  "pack": "Vocal Afro House",
+  "pack_url": "https://splice.com/sounds/packs/dropgun-samples/vocal-afro-house",
+  "sample_type": "loop",
+  "tags": [
+    "deep house",
+    "house",
+    "keys",
+    "piano",
+    "chords",
+    "afro house"
+  ],
+  "instruments": [
+    "keys",
+    "piano"
+  ],
+  "genres": [
+    "deep house",
+    "house",
+    "afro house"
+  ],
+  "duration": "0:15",
+  "source_page": "https://splice.com/sounds/likes/samples?page=3",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 15.517,
+  "captured_at": "2026-12-03T07:11:53.399Z",
+  "audio_file": "DS_VAH_124_keys_piano_chords_humble_intro_Gmin.wav"
+}

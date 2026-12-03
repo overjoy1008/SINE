@@ -1,0 +1,29 @@
+{
+  "sample": "MO_SV1_140_melody_loop_digit_chorus_Gbmaj.wav",
+  "key": "F# maj",
+  "bpm": 140,
+  "pack": "Data Pollen, an sv1 moment",
+  "pack_url": "https://splice.com/sounds/packs/moment/data-pollen-an-sv1-moment",
+  "sample_type": "loop",
+  "tags": [
+    "music",
+    "trap",
+    "pop",
+    "layered",
+    "experimental",
+    "hyperpop"
+  ],
+  "instruments": [],
+  "genres": [
+    "trap",
+    "pop",
+    "experimental",
+    "hyperpop"
+  ],
+  "duration": "0:27",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 27.481,
+  "captured_at": "2026-12-03T05:22:20.897Z",
+  "audio_file": "MO_SV1_140_melody_loop_digit_chorus_Gbmaj.wav"
+}

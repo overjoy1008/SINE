@@ -1,0 +1,30 @@
+{
+  "sample": "SOULSURPLUS_coolbreeze_synth_melodic_loop_3_sine_lead_ambient_65_bpm_A#maj.wav",
+  "key": "A# maj",
+  "bpm": 65,
+  "pack": "Cool Breeze",
+  "pack_url": "https://splice.com/sounds/packs/soul-surplus/cool-breeze",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "leads",
+    "hip hop",
+    "soul",
+    "rnb"
+  ],
+  "instruments": [
+    "synth",
+    "leads"
+  ],
+  "genres": [
+    "hip hop",
+    "soul",
+    "rnb"
+  ],
+  "duration": "0:15",
+  "source_page": "https://splice.com/sounds/likes/samples?page=6",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 14.811,
+  "captured_at": "2026-12-03T07:34:11.598Z",
+  "audio_file": "SOULSURPLUS_coolbreeze_synth_melodic_loop_3_sine_lead_ambient_65_bpm_A#maj.wav"
+}

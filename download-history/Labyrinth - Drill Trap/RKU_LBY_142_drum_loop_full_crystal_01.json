@@ -1,0 +1,27 @@
+{
+  "sample": "RKU_LBY_142_drum_loop_full_crystal_01.wav",
+  "key": null,
+  "bpm": 142,
+  "pack": "Labyrinth - Drill Trap",
+  "pack_url": "https://splice.com/sounds/packs/renraku/labyrinth-drill-trap",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "grooves",
+    "trap",
+    "drill"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "trap",
+    "drill"
+  ],
+  "duration": "0:14",
+  "source_page": "https://splice.com/sounds/likes/samples?page=9",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 13.558,
+  "captured_at": "2026-12-03T07:37:51.631Z",
+  "audio_file": "RKU_LBY_142_drum_loop_full_crystal_01.wav"
+}

@@ -1,0 +1,37 @@
+{
+  "sample": "ZEN_EDH_revcrash_fx_one_shot_elmore.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Ember - Deep Melodic House",
+  "pack_url": "https://splice.com/sounds/packs/zenhiser/ember-deep-melodic-house",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "drums",
+    "cymbals",
+    "crash",
+    "deep house",
+    "progressive house",
+    "reverse",
+    "risers",
+    "house",
+    "melodic house"
+  ],
+  "instruments": [
+    "fx",
+    "drums",
+    "cymbals"
+  ],
+  "genres": [
+    "deep house",
+    "progressive house",
+    "house",
+    "melodic house"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/likes/samples?page=6",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 2.038,
+  "captured_at": "2026-12-03T07:33:56.056Z",
+  "audio_file": "ZEN_EDH_revcrash_fx_one_shot_elmore.wav"
+}

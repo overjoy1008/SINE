@@ -1,0 +1,26 @@
+{
+  "sample": "DS_MDH_drum_clap_one_shot_coffee.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Melodic Deep House",
+  "pack_url": "https://splice.com/sounds/packs/dropgun-samples/ds-melodic-deep-house",
+  "sample_type": "one-shot",
+  "tags": [
+    "deep house",
+    "drums",
+    "claps"
+  ],
+  "instruments": [
+    "drums",
+    "claps"
+  ],
+  "genres": [
+    "deep house"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/likes/samples?page=9",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.313,
+  "captured_at": "2026-12-03T07:37:36.141Z",
+  "audio_file": "DS_MDH_drum_clap_one_shot_coffee.wav"
+}

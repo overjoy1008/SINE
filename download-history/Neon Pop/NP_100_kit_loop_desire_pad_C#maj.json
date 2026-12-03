@@ -1,0 +1,29 @@
+{
+  "sample": "NP_100_kit_loop_desire_pad_C#maj.wav",
+  "key": "C# maj",
+  "bpm": 100,
+  "pack": "Neon Pop  ",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/neon-pop",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "pads",
+    "pop",
+    "synthwave",
+    "synth-pop"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "pop",
+    "synthwave",
+    "synth-pop"
+  ],
+  "duration": "0:19",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 19.226,
+  "captured_at": "2026-12-03T05:21:49.311Z",
+  "audio_file": "NP_100_kit_loop_desire_pad_C#maj.wav"
+}

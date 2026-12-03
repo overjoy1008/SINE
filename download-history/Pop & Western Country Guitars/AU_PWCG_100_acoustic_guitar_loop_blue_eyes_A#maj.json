@@ -1,0 +1,28 @@
+{
+  "sample": "AU_PWCG_100_acoustic_guitar_loop_blue_eyes_A#maj.wav",
+  "key": "A# maj",
+  "bpm": 100,
+  "pack": "Pop & Western Country Guitars",
+  "pack_url": "https://splice.com/sounds/packs/audentity/pop-and-western-country-guitars",
+  "sample_type": "loop",
+  "tags": [
+    "acoustic",
+    "guitar",
+    "melody",
+    "pop",
+    "country"
+  ],
+  "instruments": [
+    "guitar"
+  ],
+  "genres": [
+    "pop",
+    "country"
+  ],
+  "duration": "0:38",
+  "source_page": "https://splice.com/sounds/likes/samples?page=7",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 38.426,
+  "captured_at": "2026-12-03T07:36:56.390Z",
+  "audio_file": "AU_PWCG_100_acoustic_guitar_loop_blue_eyes_A#maj.wav"
+}

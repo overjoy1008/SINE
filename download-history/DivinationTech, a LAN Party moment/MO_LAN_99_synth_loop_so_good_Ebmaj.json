@@ -1,0 +1,30 @@
+{
+  "sample": "MO_LAN_99_synth_loop_so_good_Ebmaj.wav",
+  "key": "D# maj",
+  "bpm": 99,
+  "pack": "DivinationTech, a LAN Party moment",
+  "pack_url": "https://splice.com/sounds/packs/moment/divinationtech-a-lan-party-moment",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "pop",
+    "indie electronic",
+    "hyperpop",
+    "botanica",
+    "cloud rap"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "pop",
+    "indie electronic",
+    "hyperpop"
+  ],
+  "duration": "0:19",
+  "source_page": "https://splice.com/sounds/likes/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 19.435,
+  "captured_at": "2026-12-03T07:10:04.545Z",
+  "audio_file": "MO_LAN_99_synth_loop_so_good_Ebmaj.wav"
+}

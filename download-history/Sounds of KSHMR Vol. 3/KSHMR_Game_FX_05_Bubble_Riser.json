@@ -1,0 +1,32 @@
+{
+  "sample": "KSHMR_Game_FX_05_Bubble_Riser.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "cinematic",
+    "edm",
+    "risers",
+    "pop",
+    "kshmr",
+    "game audio"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop",
+    "game audio"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=34",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 10.176,
+  "captured_at": "2026-12-03T08:06:04.222Z",
+  "audio_file": "KSHMR_Game_FX_05_Bubble_Riser.wav"
+}

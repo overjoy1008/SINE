@@ -1,0 +1,30 @@
+{
+  "sample": "LEX_CPD1_fx_one_shot_robot_bleep_rings_shingen.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Cyberpunk Drums Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/lex-sounds/cyberpunk-drums-vol-1",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "fx",
+    "cinematic",
+    "analog",
+    "experimental",
+    "science fiction"
+  ],
+  "instruments": [
+    "synth",
+    "fx"
+  ],
+  "genres": [
+    "cinematic",
+    "experimental"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/likes/samples?page=3",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.157,
+  "captured_at": "2026-12-03T07:12:05.439Z",
+  "audio_file": "LEX_CPD1_fx_one_shot_robot_bleep_rings_shingen.wav"
+}

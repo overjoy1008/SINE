@@ -1,0 +1,31 @@
+{
+  "sample": "VOX_PH_120_vocal_glitched_up_Emin.wav",
+  "key": "E min",
+  "bpm": 120,
+  "pack": "PHONK HYSTERIA",
+  "pack_url": "https://splice.com/sounds/packs/vox/phonk-hysteria",
+  "sample_type": "loop",
+  "tags": [
+    "fx",
+    "vocals",
+    "hip hop",
+    "glitch",
+    "lo-fi hip hop",
+    "drift phonk"
+  ],
+  "instruments": [
+    "fx",
+    "vocals"
+  ],
+  "genres": [
+    "hip hop",
+    "lo-fi hip hop",
+    "drift phonk"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/likes/samples?page=4",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 16.039,
+  "captured_at": "2026-12-03T07:12:50.943Z",
+  "audio_file": "VOX_PH_120_vocal_glitched_up_Emin.wav"
+}

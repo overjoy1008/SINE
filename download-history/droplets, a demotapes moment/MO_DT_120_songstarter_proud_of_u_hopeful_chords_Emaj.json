@@ -1,0 +1,32 @@
+{
+  "sample": "MO_DT_120_songstarter_proud_of_u_hopeful_chords_Emaj.wav",
+  "key": "E maj",
+  "bpm": 120,
+  "pack": "droplets, a demotapes moment",
+  "pack_url": "https://splice.com/sounds/packs/moment/droplets-a-demotapes-moment",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "chords",
+    "pop",
+    "future bass",
+    "hyperpop",
+    "songstarters",
+    "melodic stack",
+    "botanica"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "pop",
+    "future bass",
+    "hyperpop"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/likes/samples?page=3",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 8.046,
+  "captured_at": "2026-12-03T07:12:11.389Z",
+  "audio_file": "MO_DT_120_songstarter_proud_of_u_hopeful_chords_Emaj.wav"
+}

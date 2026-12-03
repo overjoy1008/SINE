@@ -1,0 +1,28 @@
+{
+  "sample": "SD_TUVV2_145_melodic_loop_gospel_all_F#min.wav",
+  "key": "F# min",
+  "bpm": 145,
+  "pack": "The United Voices Vol. 2",
+  "pack_url": "https://splice.com/sounds/packs/sound-doctrine/the-united-voices-vol-2",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "soul",
+    "rnb",
+    "gospel",
+    "songstarters"
+  ],
+  "instruments": [],
+  "genres": [
+    "hip hop",
+    "soul",
+    "rnb",
+    "gospel"
+  ],
+  "duration": "0:13",
+  "source_page": "https://splice.com/sounds/likes/samples?page=5",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 13.27,
+  "captured_at": "2026-12-03T07:13:11.853Z",
+  "audio_file": "SD_TUVV2_145_melodic_loop_gospel_all_F#min.wav"
+}

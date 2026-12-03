@@ -1,0 +1,30 @@
+{
+  "sample": "SHAUN_FRANK_Top_Loop_3_122_.wav",
+  "key": null,
+  "bpm": 122,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "tops",
+    "cinematic",
+    "edm",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=36",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 15.778,
+  "captured_at": "2026-12-03T08:06:41.801Z",
+  "audio_file": "SHAUN_FRANK_Top_Loop_3_122_.wav"
+}

@@ -1,0 +1,30 @@
+{
+  "sample": "AU_PC_bass_synth_one_shot_industrial_F#min.wav",
+  "key": "F# min",
+  "bpm": null,
+  "pack": "Phantom Cyberpunk",
+  "pack_url": "https://splice.com/sounds/packs/audentity/phantom-cyberpunk",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "bass",
+    "synthwave",
+    "synth-pop",
+    "tearout dubstep"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "synthwave",
+    "synth-pop",
+    "tearout dubstep"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/likes/samples?page=3",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 1.306,
+  "captured_at": "2026-12-03T07:12:05.638Z",
+  "audio_file": "AU_PC_bass_synth_one_shot_industrial_F#min.wav"
+}

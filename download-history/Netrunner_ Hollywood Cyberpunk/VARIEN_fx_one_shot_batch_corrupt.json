@@ -1,0 +1,26 @@
+{
+  "sample": "VARIEN_fx_one_shot_batch_corrupt.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Netrunner: Hollywood Cyberpunk",
+  "pack_url": "https://splice.com/sounds/packs/splice/netrunner-varien-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "cinematic",
+    "glitch",
+    "wet"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "cinematic"
+  ],
+  "duration": "0:12",
+  "source_page": "https://splice.com/sounds/likes/samples?page=3",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 12.042,
+  "captured_at": "2026-12-03T07:12:05.961Z",
+  "audio_file": "VARIEN_fx_one_shot_batch_corrupt.wav"
+}

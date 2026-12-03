@@ -1,0 +1,28 @@
+{
+  "sample": "91V_DG_90_lofi_acoustic_guitar_seventeen_D.wav",
+  "key": "D",
+  "bpm": 90,
+  "pack": "dream girl - lofi bedroom pop",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/dream-girl-lofi-bedroom-pop",
+  "sample_type": "loop",
+  "tags": [
+    "acoustic",
+    "melody",
+    "pop",
+    "lo-fi",
+    "lo-fi hip hop",
+    "bedroom pop"
+  ],
+  "instruments": [],
+  "genres": [
+    "pop",
+    "lo-fi hip hop",
+    "bedroom pop"
+  ],
+  "duration": "0:11",
+  "source_page": "https://splice.com/sounds/likes/samples?page=10",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 10.71,
+  "captured_at": "2026-12-03T07:38:26.141Z",
+  "audio_file": "91V_DG_90_lofi_acoustic_guitar_seventeen_D.wav"
+}

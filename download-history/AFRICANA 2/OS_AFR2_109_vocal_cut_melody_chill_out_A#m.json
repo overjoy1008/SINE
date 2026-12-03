@@ -1,0 +1,30 @@
+{
+  "sample": "OS_AFR2_109_vocal_cut_melody_chill_out_A#m.wav",
+  "key": "A# min",
+  "bpm": 109,
+  "pack": "AFRICANA 2",
+  "pack_url": "https://splice.com/sounds/packs/origin-sound/africana-2",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "melody",
+    "rnb",
+    "filtered",
+    "afropop & afrobeats",
+    "amapiano"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "rnb",
+    "afropop & afrobeats",
+    "amapiano"
+  ],
+  "duration": "0:18",
+  "source_page": "https://splice.com/sounds/likes/samples?page=6",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 17.659,
+  "captured_at": "2026-12-03T07:34:06.069Z",
+  "audio_file": "OS_AFR2_109_vocal_cut_melody_chill_out_A#m.wav"
+}

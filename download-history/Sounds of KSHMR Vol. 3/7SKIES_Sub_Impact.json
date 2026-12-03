@@ -1,0 +1,36 @@
+{
+  "sample": "7SKIES_Sub_Impact.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "bass",
+    "fx",
+    "cinematic",
+    "sub",
+    "edm",
+    "impacts",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "synth",
+    "bass",
+    "fx",
+    "sub"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=62",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 3.109,
+  "captured_at": "2026-12-03T08:14:41.546Z",
+  "audio_file": "7SKIES_Sub_Impact.wav"
+}

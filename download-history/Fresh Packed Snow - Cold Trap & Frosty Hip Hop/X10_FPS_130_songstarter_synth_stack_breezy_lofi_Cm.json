@@ -1,0 +1,30 @@
+{
+  "sample": "X10_FPS_130_songstarter_synth_stack_breezy_lofi_Cm.wav",
+  "key": "C min",
+  "bpm": 130,
+  "pack": "Fresh Packed Snow - Cold Trap & Frosty Hip Hop",
+  "pack_url": "https://splice.com/sounds/packs/x10/x10-fresh-packed-snow-cold-trap-frosty-hip-hop",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "hip hop",
+    "trap",
+    "rnb",
+    "layered",
+    "lo-fi"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "hip hop",
+    "trap",
+    "rnb"
+  ],
+  "duration": "0:15",
+  "source_page": "https://splice.com/sounds/likes/samples?page=5",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 14.811,
+  "captured_at": "2026-12-03T07:13:26.361Z",
+  "audio_file": "X10_FPS_130_songstarter_synth_stack_breezy_lofi_Cm.wav"
+}

@@ -1,0 +1,32 @@
+{
+  "sample": "SLS_JTW_150_guitar_electric_Rainfall_chord_dry_soul_Dbmaj.wav",
+  "key": "C# maj",
+  "bpm": 150,
+  "pack": "The JULESTHEWULF Sample Pack",
+  "pack_url": "https://splice.com/sounds/packs/soul-surplus/the-julesthewulf-sample-pack",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "soul",
+    "dry",
+    "rnb",
+    "guitar",
+    "electric guitar",
+    "cloud rap"
+  ],
+  "instruments": [
+    "guitar",
+    "electric guitar"
+  ],
+  "genres": [
+    "hip hop",
+    "soul",
+    "rnb"
+  ],
+  "duration": "0:26",
+  "source_page": "https://splice.com/sounds/likes/samples?page=4",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 25.626,
+  "captured_at": "2026-12-03T07:12:54.926Z",
+  "audio_file": "SLS_JTW_150_guitar_electric_Rainfall_chord_dry_soul_Dbmaj.wav"
+}

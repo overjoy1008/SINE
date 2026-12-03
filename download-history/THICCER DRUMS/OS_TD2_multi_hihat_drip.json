@@ -1,0 +1,28 @@
+{
+  "sample": "OS_TD2_multi_hihat_drip.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "THICCER DRUMS",
+  "pack_url": "https://splice.com/sounds/packs/origin-sound/thiccer-drums",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "hats",
+    "hip hop",
+    "trap"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/likes/samples?page=6",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.72,
+  "captured_at": "2026-12-03T07:34:07.450Z",
+  "audio_file": "OS_TD2_multi_hihat_drip.wav"
+}

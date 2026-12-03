@@ -1,0 +1,34 @@
+{
+  "sample": "KSHMR_808_08_Clean_F.wav",
+  "key": "F",
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "kicks",
+    "cinematic",
+    "edm",
+    "clean",
+    "808",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "drums",
+    "kicks",
+    "808"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=58",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 3.736,
+  "captured_at": "2026-12-03T08:13:40.528Z",
+  "audio_file": "KSHMR_808_08_Clean_F.wav"
+}

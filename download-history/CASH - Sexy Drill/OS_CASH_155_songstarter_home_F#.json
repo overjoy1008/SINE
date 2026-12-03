@@ -1,0 +1,22 @@
+{
+  "sample": "OS_CASH_155_songstarter_home_F#.wav",
+  "key": "F#",
+  "bpm": 155,
+  "pack": "CASH - Sexy Drill",
+  "pack_url": "https://splice.com/sounds/packs/origin-sound/cash-sexy-drill",
+  "sample_type": "loop",
+  "tags": [
+    "drill",
+    "songstarters"
+  ],
+  "instruments": [],
+  "genres": [
+    "drill"
+  ],
+  "duration": "0:12",
+  "source_page": "https://splice.com/sounds/likes/samples?page=5",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 12.432,
+  "captured_at": "2026-12-03T07:13:15.490Z",
+  "audio_file": "OS_CASH_155_songstarter_home_F#.wav"
+}

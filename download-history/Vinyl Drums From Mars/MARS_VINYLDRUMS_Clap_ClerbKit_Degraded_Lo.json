@@ -1,0 +1,25 @@
+{
+  "sample": "MARS_VINYLDRUMS_Clap_ClerbKit_Degraded_Lo.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Vinyl Drums From Mars",
+  "pack_url": "https://splice.com/sounds/packs/samples-from-mars/vinyl-drums-from-mars",
+  "sample_type": "one-shot",
+  "tags": [
+    "live sounds",
+    "acoustic",
+    "drums",
+    "claps"
+  ],
+  "instruments": [
+    "drums",
+    "claps"
+  ],
+  "genres": [],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/likes/samples?page=9",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.235,
+  "captured_at": "2026-12-03T07:37:36.992Z",
+  "audio_file": "MARS_VINYLDRUMS_Clap_ClerbKit_Degraded_Lo.wav"
+}

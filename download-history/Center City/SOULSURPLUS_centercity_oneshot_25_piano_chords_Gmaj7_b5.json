@@ -1,0 +1,29 @@
+{
+  "sample": "SOULSURPLUS_centercity_oneshot_25_piano_chords_Gmaj7:b5.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Center City",
+  "pack_url": "https://splice.com/sounds/packs/soul-surplus/center-city",
+  "sample_type": "one-shot",
+  "tags": [
+    "keys",
+    "piano",
+    "soul",
+    "chords",
+    "rnb"
+  ],
+  "instruments": [
+    "keys",
+    "piano"
+  ],
+  "genres": [
+    "soul",
+    "rnb"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 2.638,
+  "captured_at": "2026-12-03T05:20:42.390Z",
+  "audio_file": "SOULSURPLUS_centercity_oneshot_25_piano_chords_Gmaj7_b5.wav"
+}

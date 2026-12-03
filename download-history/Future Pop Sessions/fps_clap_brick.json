@@ -1,0 +1,26 @@
+{
+  "sample": "fps_clap_brick.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Future Pop Sessions",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/sm179-future-pop-sessions",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "claps",
+    "pop"
+  ],
+  "instruments": [
+    "drums",
+    "claps"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/likes/samples?page=5",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.235,
+  "captured_at": "2026-12-03T07:13:36.142Z",
+  "audio_file": "fps_clap_brick.wav"
+}

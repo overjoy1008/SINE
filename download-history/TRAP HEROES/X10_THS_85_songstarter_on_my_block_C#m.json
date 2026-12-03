@@ -1,0 +1,22 @@
+{
+  "sample": "X10_THS_85_songstarter_on_my_block_C#m.wav",
+  "key": "C# min",
+  "bpm": 85,
+  "pack": "TRAP HEROES",
+  "pack_url": "https://splice.com/sounds/packs/x10/trap-heroes",
+  "sample_type": "loop",
+  "tags": [
+    "trap",
+    "songstarters"
+  ],
+  "instruments": [],
+  "genres": [
+    "trap"
+  ],
+  "duration": "0:11",
+  "source_page": "https://splice.com/sounds/likes/samples?page=9",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 11.337,
+  "captured_at": "2026-12-03T07:37:47.331Z",
+  "audio_file": "X10_THS_85_songstarter_on_my_block_C#m.wav"
+}

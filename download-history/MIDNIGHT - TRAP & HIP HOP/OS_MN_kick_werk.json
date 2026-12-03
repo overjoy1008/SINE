@@ -1,0 +1,28 @@
+{
+  "sample": "OS_MN_kick_werk.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "MIDNIGHT - TRAP & HIP HOP",
+  "pack_url": "https://splice.com/sounds/packs/origin-sound/midnight-trap-and-hip-hop",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "kicks",
+    "hip hop",
+    "trap"
+  ],
+  "instruments": [
+    "drums",
+    "kicks"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/likes/samples?page=6",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.183,
+  "captured_at": "2026-12-03T07:33:53.160Z",
+  "audio_file": "OS_MN_kick_werk.wav"
+}

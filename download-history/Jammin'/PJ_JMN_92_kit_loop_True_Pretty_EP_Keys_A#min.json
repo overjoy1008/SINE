@@ -1,0 +1,29 @@
+{
+  "sample": "PJ_JMN_92_kit_loop_True_Pretty_EP_Keys_A#min.wav",
+  "key": "A# min",
+  "bpm": 92,
+  "pack": "Jammin'",
+  "pack_url": "https://splice.com/sounds/packs/pelham-junior/jammin",
+  "sample_type": "loop",
+  "tags": [
+    "soul",
+    "keys",
+    "electric piano",
+    "rnb",
+    "70s"
+  ],
+  "instruments": [
+    "keys",
+    "electric piano"
+  ],
+  "genres": [
+    "soul",
+    "rnb"
+  ],
+  "duration": "0:21",
+  "source_page": "https://splice.com/sounds/likes/samples?page=9",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 20.898,
+  "captured_at": "2026-12-03T07:37:43.095Z",
+  "audio_file": "PJ_JMN_92_kit_loop_True_Pretty_EP_Keys_A#min.wav"
+}

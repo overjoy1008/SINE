@@ -1,0 +1,27 @@
+{
+  "sample": "HAYWYRE_86_melodic_loop_fresh_02_Fmin.wav",
+  "key": "F min",
+  "bpm": 86,
+  "pack": "Haywyre's \"Building Blocks\" Sample Pack",
+  "pack_url": "https://splice.com/sounds/packs/splice/haywyre-pack",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "edm",
+    "chords",
+    "future bass"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "edm",
+    "future bass"
+  ],
+  "duration": "0:11",
+  "source_page": "https://splice.com/sounds/likes/samples?page=3",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 11.207,
+  "captured_at": "2026-12-03T07:12:03.053Z",
+  "audio_file": "HAYWYRE_86_melodic_loop_fresh_02_Fmin.wav"
+}

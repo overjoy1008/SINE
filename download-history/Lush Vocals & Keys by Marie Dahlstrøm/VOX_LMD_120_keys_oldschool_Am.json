@@ -1,0 +1,33 @@
+{
+  "sample": "VOX_LMD_120_keys_oldschool_Am.wav",
+  "key": "A min",
+  "bpm": 120,
+  "pack": "Lush Vocals & Keys by Marie Dahlstrøm",
+  "pack_url": "https://splice.com/sounds/packs/vox/lush-vocals-keys-by-marie-dahlstrom",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "jazz",
+    "soul",
+    "chords",
+    "keys",
+    "electric piano",
+    "rnb"
+  ],
+  "instruments": [
+    "keys",
+    "electric piano"
+  ],
+  "genres": [
+    "hip hop",
+    "jazz",
+    "soul",
+    "rnb"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/likes/samples?page=6",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 16.039,
+  "captured_at": "2026-12-03T07:34:04.299Z",
+  "audio_file": "VOX_LMD_120_keys_oldschool_Am.wav"
+}

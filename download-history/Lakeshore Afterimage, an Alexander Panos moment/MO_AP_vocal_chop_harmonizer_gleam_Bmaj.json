@@ -1,0 +1,32 @@
+{
+  "sample": "MO_AP_vocal_chop_harmonizer_gleam_Bmaj.wav",
+  "key": "B maj",
+  "bpm": null,
+  "pack": "Lakeshore Afterimage, an Alexander Panos moment",
+  "pack_url": "https://splice.com/sounds/packs/moment/lakeshore-afterimage-an-alexander-panos-moment",
+  "sample_type": "one-shot",
+  "tags": [
+    "vocals",
+    "synth",
+    "vocoder",
+    "idm",
+    "chops",
+    "indie electronic",
+    "botanica"
+  ],
+  "instruments": [
+    "vocals",
+    "synth",
+    "vocoder"
+  ],
+  "genres": [
+    "idm",
+    "indie electronic"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/vqgc10q8ppjniftoxogp38pkk3g/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 1.306,
+  "captured_at": "2026-12-03T05:19:08.895Z",
+  "audio_file": "MO_AP_vocal_chop_harmonizer_gleam_Bmaj.wav"
+}

@@ -1,0 +1,29 @@
+{
+  "sample": "DS_VMT_fx_reversed_sweep_one_shot_glass.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Vocal Midtempo",
+  "pack_url": "https://splice.com/sounds/packs/dropgun-samples/vocal-midtempo",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "reverse",
+    "edm",
+    "noise",
+    "sweeps",
+    "pop"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "edm",
+    "pop"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/vqgc10q8ppjniftoxogp38pkk3g/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 6.191,
+  "captured_at": "2026-12-03T05:19:16.056Z",
+  "audio_file": "DS_VMT_fx_reversed_sweep_one_shot_glass.wav"
+}

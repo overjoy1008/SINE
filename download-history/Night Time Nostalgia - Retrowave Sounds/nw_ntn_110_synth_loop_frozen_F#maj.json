@@ -1,0 +1,24 @@
+{
+  "sample": "nw_ntn_110_synth_loop_frozen_F#maj.wav",
+  "key": "F# maj",
+  "bpm": 110,
+  "pack": "Night Time Nostalgia - Retrowave Sounds",
+  "pack_url": "https://splice.com/sounds/packs/neon-wave/neon-wave-night-time-nostalgia-retrowave-sounds",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "synthwave"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "synthwave"
+  ],
+  "duration": "0:09",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 8.777,
+  "captured_at": "2026-12-03T05:21:47.373Z",
+  "audio_file": "nw_ntn_110_synth_loop_frozen_F#maj.wav"
+}

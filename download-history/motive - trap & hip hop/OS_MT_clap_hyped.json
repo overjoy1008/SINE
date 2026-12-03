@@ -1,0 +1,28 @@
+{
+  "sample": "OS_MT_clap_hyped.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "motive - trap & hip hop",
+  "pack_url": "https://splice.com/sounds/packs/origin-sound/motive-trap-and-hip-hop",
+  "sample_type": "one-shot",
+  "tags": [
+    "hip hop",
+    "drums",
+    "claps",
+    "trap"
+  ],
+  "instruments": [
+    "drums",
+    "claps"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/likes/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.144,
+  "captured_at": "2026-12-03T07:10:12.897Z",
+  "audio_file": "OS_MT_clap_hyped.wav"
+}

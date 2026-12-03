@@ -1,0 +1,24 @@
+{
+  "sample": "AHA_SV_60_melody_loop_in_the_city_no_vox_6-8_A#m.wav",
+  "key": "A# min",
+  "bpm": 60,
+  "pack": "Soul Survivor",
+  "pack_url": "https://splice.com/sounds/packs/arthouse-acoustics/soul-survivor",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "soul",
+    "melodic stack"
+  ],
+  "instruments": [],
+  "genres": [
+    "hip hop",
+    "soul"
+  ],
+  "duration": "0:32",
+  "source_page": "https://splice.com/sounds/likes/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 32.026,
+  "captured_at": "2026-12-03T05:23:44.235Z",
+  "audio_file": "AHA_SV_60_melody_loop_in_the_city_no_vox_6-8_A#m.wav"
+}

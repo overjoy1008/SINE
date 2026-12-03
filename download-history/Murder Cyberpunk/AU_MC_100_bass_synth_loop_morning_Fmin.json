@@ -1,0 +1,28 @@
+{
+  "sample": "AU_MC_100_bass_synth_loop_morning_Fmin.wav",
+  "key": "F min",
+  "bpm": 100,
+  "pack": "Murder Cyberpunk",
+  "pack_url": "https://splice.com/sounds/packs/audentity/murder-cyberpunk",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "bass",
+    "synthwave",
+    "tearout dubstep"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "synthwave",
+    "tearout dubstep"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/likes/samples?page=3",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 4.833,
+  "captured_at": "2026-12-03T07:12:06.380Z",
+  "audio_file": "AU_MC_100_bass_synth_loop_morning_Fmin.wav"
+}

@@ -1,0 +1,37 @@
+{
+  "sample": "VOX_LMD_120_songstarter_unison_Am.wav",
+  "key": "A min",
+  "bpm": 120,
+  "pack": "Lush Vocals & Keys by Marie Dahlstrøm",
+  "pack_url": "https://splice.com/sounds/packs/vox/lush-vocals-keys-by-marie-dahlstrom",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "bass",
+    "hip hop",
+    "jazz",
+    "soul",
+    "keys",
+    "electric piano",
+    "rnb",
+    "layered"
+  ],
+  "instruments": [
+    "synth",
+    "bass",
+    "keys",
+    "electric piano"
+  ],
+  "genres": [
+    "hip hop",
+    "jazz",
+    "soul",
+    "rnb"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/likes/samples?page=6",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 16.039,
+  "captured_at": "2026-12-03T07:34:00.505Z",
+  "audio_file": "VOX_LMD_120_songstarter_unison_Am.wav"
+}

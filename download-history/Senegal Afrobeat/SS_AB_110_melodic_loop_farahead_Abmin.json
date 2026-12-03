@@ -1,0 +1,27 @@
+{
+  "sample": "SS_AB_110_melodic_loop_farahead_Abmin.wav",
+  "key": "G# min",
+  "bpm": 110,
+  "pack": "Senegal Afrobeat",
+  "pack_url": "https://splice.com/sounds/packs/splice-sessions/ss_senegalese_afrobeat",
+  "sample_type": "loop",
+  "tags": [
+    "music",
+    "live sounds",
+    "afrobeat",
+    "afropop & afrobeats",
+    "west african",
+    "senegalese"
+  ],
+  "instruments": [],
+  "genres": [
+    "afrobeat",
+    "afropop & afrobeats"
+  ],
+  "duration": "0:17",
+  "source_page": "https://splice.com/sounds/likes/samples?page=4",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 17.502,
+  "captured_at": "2026-12-03T07:12:57.792Z",
+  "audio_file": "SS_AB_110_melodic_loop_farahead_Abmin.wav"
+}

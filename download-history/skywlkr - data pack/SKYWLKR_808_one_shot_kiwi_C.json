@@ -1,0 +1,35 @@
+{
+  "sample": "SKYWLKR_808_one_shot_kiwi_C.wav",
+  "key": "C",
+  "bpm": null,
+  "pack": "skywlkr - data pack",
+  "pack_url": "https://splice.com/sounds/packs/splice/skywlkr-data-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "bass",
+    "drums",
+    "kicks",
+    "hip hop",
+    "sub",
+    "808",
+    "trap",
+    "detroit"
+  ],
+  "instruments": [
+    "bass",
+    "drums",
+    "kicks",
+    "sub",
+    "808"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/likes/samples?page=6",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 2.299,
+  "captured_at": "2026-12-03T07:34:07.240Z",
+  "audio_file": "SKYWLKR_808_one_shot_kiwi_C.wav"
+}

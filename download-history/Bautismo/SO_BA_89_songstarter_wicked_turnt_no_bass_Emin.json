@@ -1,0 +1,24 @@
+{
+  "sample": "SO_BA_89_songstarter_wicked_turnt_no_bass_Emin.wav",
+  "key": "E min",
+  "bpm": 89,
+  "pack": "Bautismo",
+  "pack_url": "https://splice.com/sounds/packs/splice-originals/so_bautismo",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "trap",
+    "songstarters"
+  ],
+  "instruments": [],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:11",
+  "source_page": "https://splice.com/sounds/likes/samples?page=4",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 10.815,
+  "captured_at": "2026-12-03T07:12:45.412Z",
+  "audio_file": "SO_BA_89_songstarter_wicked_turnt_no_bass_Emin.wav"
+}

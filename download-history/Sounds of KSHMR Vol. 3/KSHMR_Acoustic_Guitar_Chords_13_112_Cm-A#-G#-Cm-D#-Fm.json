@@ -1,0 +1,31 @@
+{
+  "sample": "KSHMR_Acoustic_Guitar_Chords_13_112_Cm-A#-G#-Cm-D#-Fm.wav",
+  "key": null,
+  "bpm": 112,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "cinematic",
+    "acoustic",
+    "guitar",
+    "edm",
+    "chords",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "guitar"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:17",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=50",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 17.189,
+  "captured_at": "2026-12-03T08:11:03.349Z",
+  "audio_file": "KSHMR_Acoustic_Guitar_Chords_13_112_Cm-A#-G#-Cm-D#-Fm.wav"
+}

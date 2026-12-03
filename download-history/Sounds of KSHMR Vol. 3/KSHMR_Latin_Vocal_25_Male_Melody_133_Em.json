@@ -1,0 +1,35 @@
+{
+  "sample": "KSHMR_Latin_Vocal_25_Male_Melody_133_Em.wav",
+  "key": "E min",
+  "bpm": 133,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "fx",
+    "vocals",
+    "cinematic",
+    "edm",
+    "male",
+    "melody",
+    "pop",
+    "chants",
+    "kshmr",
+    "latin"
+  ],
+  "instruments": [
+    "fx",
+    "vocals"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=52",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 7.262,
+  "captured_at": "2026-12-03T08:11:32.407Z",
+  "audio_file": "KSHMR_Latin_Vocal_25_Male_Melody_133_Em.wav"
+}

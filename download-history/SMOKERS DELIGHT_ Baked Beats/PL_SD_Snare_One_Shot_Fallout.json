@@ -1,0 +1,28 @@
+{
+  "sample": "PL_SD_Snare_One_Shot_Fallout.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "SMOKERS DELIGHT: Baked Beats",
+  "pack_url": "https://splice.com/sounds/packs/prime-loops/smokers-delight-baked-beats",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "snares",
+    "hip hop",
+    "boom bap"
+  ],
+  "instruments": [
+    "drums",
+    "snares"
+  ],
+  "genres": [
+    "hip hop",
+    "boom bap"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/likes/samples?page=8",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 1.019,
+  "captured_at": "2026-12-03T07:37:22.441Z",
+  "audio_file": "PL_SD_Snare_One_Shot_Fallout.wav"
+}

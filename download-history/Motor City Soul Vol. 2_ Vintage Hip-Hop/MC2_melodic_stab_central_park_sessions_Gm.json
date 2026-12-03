@@ -1,0 +1,38 @@
+{
+  "sample": "MC2_melodic_stab_central_park_sessions_Gm.wav",
+  "key": "G min",
+  "bpm": null,
+  "pack": "Motor City Soul Vol. 2: Vintage Hip-Hop",
+  "pack_url": "https://splice.com/sounds/packs/capsun-proaudio/cpa_motor_city_soul_vol_2_vintage_hiphop",
+  "sample_type": "one-shot",
+  "tags": [
+    "brass & woodwinds",
+    "trumpet",
+    "downtempo",
+    "hip hop",
+    "keys",
+    "piano",
+    "soul",
+    "stabs",
+    "layered",
+    "lo-fi hip hop"
+  ],
+  "instruments": [
+    "brass & woodwinds",
+    "trumpet",
+    "keys",
+    "piano"
+  ],
+  "genres": [
+    "downtempo",
+    "hip hop",
+    "soul",
+    "lo-fi hip hop"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 3.997,
+  "captured_at": "2026-12-03T05:20:40.307Z",
+  "audio_file": "MC2_melodic_stab_central_park_sessions_Gm.wav"
+}

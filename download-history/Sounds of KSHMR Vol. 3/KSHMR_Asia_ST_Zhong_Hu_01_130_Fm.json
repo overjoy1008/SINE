@@ -1,0 +1,29 @@
+{
+  "sample": "KSHMR_Asia_ST_Zhong_Hu_01_130_Fm.wav",
+  "key": "F min",
+  "bpm": 130,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "strings",
+    "cinematic",
+    "edm",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "strings"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=64",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 3.736,
+  "captured_at": "2026-12-03T08:15:39.931Z",
+  "audio_file": "KSHMR_Asia_ST_Zhong_Hu_01_130_Fm.wav"
+}

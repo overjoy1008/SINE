@@ -1,0 +1,30 @@
+{
+  "sample": "MO_ASH_fx_riser_bivalve.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "For Asheville, a galen tipton & Holly Waxwing moment",
+  "pack_url": "https://splice.com/sounds/packs/moment/for-asheville-a-galen-tipton-and-holly-waxwing-moment",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "risers",
+    "idm",
+    "indie electronic",
+    "hyperpop",
+    "botanica"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "idm",
+    "indie electronic",
+    "hyperpop"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/vqgc10q8ppjniftoxogp38pkk3g/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 1.071,
+  "captured_at": "2026-12-03T05:19:24.411Z",
+  "audio_file": "MO_ASH_fx_riser_bivalve.wav"
+}

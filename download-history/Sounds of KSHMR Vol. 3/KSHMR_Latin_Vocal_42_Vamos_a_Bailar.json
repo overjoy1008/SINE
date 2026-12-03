@@ -1,0 +1,33 @@
+{
+  "sample": "KSHMR_Latin_Vocal_42_Vamos_a_Bailar.wav",
+  "key": "A",
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "vocals",
+    "cinematic",
+    "edm",
+    "pop",
+    "chants",
+    "kshmr",
+    "latin"
+  ],
+  "instruments": [
+    "fx",
+    "vocals"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=42",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 3.082,
+  "captured_at": "2026-12-03T08:08:33.385Z",
+  "audio_file": "KSHMR_Latin_Vocal_42_Vamos_a_Bailar.wav"
+}

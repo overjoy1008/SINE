@@ -1,0 +1,30 @@
+{
+  "sample": "HAYWYRE_160_melodic_loop_flute_cool_Cmin.wav",
+  "key": "C min",
+  "bpm": 160,
+  "pack": "Haywyre's \"Building Blocks\" Sample Pack",
+  "pack_url": "https://splice.com/sounds/packs/splice/haywyre-pack",
+  "sample_type": "loop",
+  "tags": [
+    "arp",
+    "edm",
+    "brass & woodwinds",
+    "flute",
+    "future bass"
+  ],
+  "instruments": [
+    "arp",
+    "brass & woodwinds",
+    "flute"
+  ],
+  "genres": [
+    "edm",
+    "future bass"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/likes/samples?page=3",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 6.034,
+  "captured_at": "2026-12-03T07:12:03.479Z",
+  "audio_file": "HAYWYRE_160_melodic_loop_flute_cool_Cmin.wav"
+}

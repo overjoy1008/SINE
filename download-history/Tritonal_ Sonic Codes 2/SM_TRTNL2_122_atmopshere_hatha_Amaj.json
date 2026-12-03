@@ -1,0 +1,27 @@
+{
+  "sample": "SM_TRTNL2_122_atmopshere_hatha_Amaj.wav",
+  "key": "A maj",
+  "bpm": 122,
+  "pack": "Tritonal: Sonic Codes 2",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/tritonal-sonic-codes-2",
+  "sample_type": "loop",
+  "tags": [
+    "fx",
+    "progressive house",
+    "atmospheres",
+    "edm"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "progressive house",
+    "edm"
+  ],
+  "duration": "0:31",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 31.504,
+  "captured_at": "2026-12-03T05:23:01.106Z",
+  "audio_file": "SM_TRTNL2_122_atmopshere_hatha_Amaj.wav"
+}

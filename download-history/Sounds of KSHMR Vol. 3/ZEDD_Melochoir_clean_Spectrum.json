@@ -1,0 +1,34 @@
+{
+  "sample": "ZEDD_Melochoir_clean_Spectrum.wav",
+  "key": "A#",
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "cinematic",
+    "edm",
+    "chords",
+    "vocals",
+    "choir",
+    "clean",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "synth",
+    "vocals"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=56",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 2.351,
+  "captured_at": "2026-12-03T08:12:54.821Z",
+  "audio_file": "ZEDD_Melochoir_clean_Spectrum.wav"
+}

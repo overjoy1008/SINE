@@ -1,0 +1,29 @@
+{
+  "sample": "SS_PP_160_synth_Lofi_Firefly_C.wav",
+  "key": "C",
+  "bpm": 160,
+  "pack": "Pixel Pop - Hyper Pop Essentials",
+  "pack_url": "https://splice.com/sounds/packs/soundsmiths/pixel-pop-hyper-pop-essentials",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "edm",
+    "melody",
+    "glitch hop",
+    "hyperpop"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "edm",
+    "glitch hop",
+    "hyperpop"
+  ],
+  "duration": "0:11",
+  "source_page": "https://splice.com/sounds/likes/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 11.28,
+  "captured_at": "2026-12-03T07:10:10.347Z",
+  "audio_file": "SS_PP_160_synth_Lofi_Firefly_C.wav"
+}

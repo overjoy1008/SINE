@@ -1,0 +1,30 @@
+{
+  "sample": "SLS_BACS_120_guitar_acoustic_chords_soul_royale_Bbmin.wav",
+  "key": "A# min",
+  "bpm": 120,
+  "pack": "Bonjour Amor: Cinematic Soul",
+  "pack_url": "https://splice.com/sounds/packs/soul-surplus/bonjour-amor-cinematic-soul",
+  "sample_type": "loop",
+  "tags": [
+    "cinematic",
+    "hip hop",
+    "acoustic",
+    "guitar",
+    "soul",
+    "chords"
+  ],
+  "instruments": [
+    "guitar"
+  ],
+  "genres": [
+    "cinematic",
+    "hip hop",
+    "soul"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/likes/samples?page=4",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 16.039,
+  "captured_at": "2026-12-03T07:12:55.722Z",
+  "audio_file": "SLS_BACS_120_guitar_acoustic_chords_soul_royale_Bbmin.wav"
+}

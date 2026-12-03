@@ -1,0 +1,31 @@
+{
+  "sample": "MO_SHINJU_140_synth_fey_Bmin.wav",
+  "key": "B min",
+  "bpm": 140,
+  "pack": "utopia tone 2, a shinju moment",
+  "pack_url": "https://splice.com/sounds/packs/moment/utopia-tone-2-a-shinju-moment",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "melody",
+    "trap",
+    "indie electronic",
+    "hyperpop",
+    "botanica",
+    "cloud rap"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "trap",
+    "indie electronic",
+    "hyperpop"
+  ],
+  "duration": "0:14",
+  "source_page": "https://splice.com/sounds/packs/moment/utopia-tone-2-a-shinju-moment/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 13.74,
+  "captured_at": "2026-12-03T05:17:04.493Z",
+  "audio_file": "MO_SHINJU_140_synth_fey_Bmin.wav"
+}

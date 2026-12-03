@@ -1,0 +1,24 @@
+{
+  "sample": "NW_TM_95_songstarter_teenage_fantasy_Gmaj.wav",
+  "key": "G maj",
+  "bpm": 95,
+  "pack": "The Midnight Sample Pack",
+  "pack_url": "https://splice.com/sounds/packs/neon-wave/the-midnight-sample-pack",
+  "sample_type": "loop",
+  "tags": [
+    "synthwave",
+    "synth-pop",
+    "songstarters"
+  ],
+  "instruments": [],
+  "genres": [
+    "synthwave",
+    "synth-pop"
+  ],
+  "duration": "0:20",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 20.245,
+  "captured_at": "2026-12-03T05:20:30.759Z",
+  "audio_file": "NW_TM_95_songstarter_teenage_fantasy_Gmaj.wav"
+}

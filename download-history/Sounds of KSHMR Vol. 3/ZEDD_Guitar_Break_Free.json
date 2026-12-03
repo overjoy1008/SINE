@@ -1,0 +1,33 @@
+{
+  "sample": "ZEDD_Guitar_Break_Free.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "fx",
+    "cinematic",
+    "guitar",
+    "electric",
+    "edm",
+    "textures",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "fx",
+    "guitar"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=59",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 7.419,
+  "captured_at": "2026-12-03T08:13:55.500Z",
+  "audio_file": "ZEDD_Guitar_Break_Free.wav"
+}

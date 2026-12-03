@@ -1,0 +1,32 @@
+{
+  "sample": "KSHMR3_Tom_Fill_06_100_Retro.wav",
+  "key": null,
+  "bpm": 100,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "toms",
+    "cinematic",
+    "edm",
+    "fills",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "drums",
+    "toms"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=27",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 2.424,
+  "captured_at": "2026-12-03T08:04:14.240Z",
+  "audio_file": "KSHMR3_Tom_Fill_06_100_Retro.wav"
+}

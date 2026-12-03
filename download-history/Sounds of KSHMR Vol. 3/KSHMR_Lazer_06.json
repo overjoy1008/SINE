@@ -1,0 +1,30 @@
+{
+  "sample": "KSHMR_Lazer_06.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "cinematic",
+    "edm",
+    "lasers",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=32",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 8.255,
+  "captured_at": "2026-12-03T08:05:42.279Z",
+  "audio_file": "KSHMR_Lazer_06.wav"
+}

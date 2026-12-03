@@ -1,0 +1,36 @@
+{
+  "sample": "KSHMR_India_PL_Sitar_and_Percussion_Loop_80_C#.wav",
+  "key": "C#",
+  "bpm": 80,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "cinematic",
+    "edm",
+    "plucks",
+    "strings",
+    "sitar",
+    "indian",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "percussion",
+    "plucks",
+    "strings"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "indian",
+    "pop"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=67",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 3.03,
+  "captured_at": "2026-12-03T08:16:21.928Z",
+  "audio_file": "KSHMR_India_PL_Sitar_and_Percussion_Loop_80_C#.wav"
+}

@@ -1,0 +1,36 @@
+{
+  "sample": "CPAVX_VOX_HIT_130_14.wav",
+  "key": null,
+  "bpm": 130,
+  "pack": "VOX - The Vocal Toolkit Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/capsun-proaudio/vox-the-vocal-toolkit-vol-1",
+  "sample_type": "one-shot",
+  "tags": [
+    "drum and bass",
+    "vocals",
+    "techno",
+    "dubstep",
+    "hip hop",
+    "edm",
+    "trap",
+    "uk garage"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "drum and bass",
+    "techno",
+    "dubstep",
+    "hip hop",
+    "edm",
+    "trap",
+    "uk garage"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/likes/samples?page=4",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.862,
+  "captured_at": "2026-12-03T07:12:50.496Z",
+  "audio_file": "CPAVX_VOX_HIT_130_14.wav"
+}

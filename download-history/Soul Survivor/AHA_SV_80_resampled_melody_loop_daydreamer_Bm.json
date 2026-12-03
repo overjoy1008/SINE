@@ -1,0 +1,25 @@
+{
+  "sample": "AHA_SV_80_resampled_melody_loop_daydreamer_Bm.wav",
+  "key": "B min",
+  "bpm": 80,
+  "pack": "Soul Survivor",
+  "pack_url": "https://splice.com/sounds/packs/arthouse-acoustics/soul-survivor",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "soul",
+    "resampled",
+    "songstarters"
+  ],
+  "instruments": [],
+  "genres": [
+    "hip hop",
+    "soul"
+  ],
+  "duration": "0:24",
+  "source_page": "https://splice.com/sounds/likes/samples?page=8",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 24.033,
+  "captured_at": "2026-12-03T07:37:18.739Z",
+  "audio_file": "AHA_SV_80_resampled_melody_loop_daydreamer_Bm.wav"
+}

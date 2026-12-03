@@ -1,0 +1,34 @@
+{
+  "sample": "KSHMR_Psy_Bass_66_G#.wav",
+  "key": "G#",
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "bass",
+    "cinematic",
+    "edm",
+    "stabs",
+    "psy trance",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "psy trance",
+    "pop"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=31",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.444,
+  "captured_at": "2026-12-03T08:05:14.735Z",
+  "audio_file": "KSHMR_Psy_Bass_66_G#.wav"
+}

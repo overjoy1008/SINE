@@ -1,0 +1,25 @@
+{
+  "sample": "AHA_SV_75_resampled_melody_loop_dopeamine_E.wav",
+  "key": "E",
+  "bpm": 75,
+  "pack": "Soul Survivor",
+  "pack_url": "https://splice.com/sounds/packs/arthouse-acoustics/soul-survivor",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "soul",
+    "resampled",
+    "songstarters"
+  ],
+  "instruments": [],
+  "genres": [
+    "hip hop",
+    "soul"
+  ],
+  "duration": "0:13",
+  "source_page": "https://splice.com/sounds/likes/samples?page=4",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 12.826,
+  "captured_at": "2026-12-03T07:12:53.610Z",
+  "audio_file": "AHA_SV_75_resampled_melody_loop_dopeamine_E.wav"
+}

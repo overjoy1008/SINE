@@ -1,0 +1,33 @@
+{
+  "sample": "VOX_LMD_vocal_oneshot_adlib_unbelieveable_riff_Cm.wav",
+  "key": "C min",
+  "bpm": null,
+  "pack": "Lush Vocals & Keys by Marie Dahlstrøm",
+  "pack_url": "https://splice.com/sounds/packs/vox/lush-vocals-keys-by-marie-dahlstrom",
+  "sample_type": "one-shot",
+  "tags": [
+    "vocals",
+    "hip hop",
+    "jazz",
+    "soul",
+    "female",
+    "rnb",
+    "riffs",
+    "adlib"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "hip hop",
+    "jazz",
+    "soul",
+    "rnb"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/likes/samples?page=5",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 8.046,
+  "captured_at": "2026-12-03T07:13:11.260Z",
+  "audio_file": "VOX_LMD_vocal_oneshot_adlib_unbelieveable_riff_Cm.wav"
+}

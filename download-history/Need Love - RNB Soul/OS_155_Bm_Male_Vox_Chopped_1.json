@@ -1,0 +1,33 @@
+{
+  "sample": "OS_155_Bm_Male_Vox_Chopped_1.wav",
+  "key": "B min",
+  "bpm": 155,
+  "pack": "Need Love - RNB Soul",
+  "pack_url": "https://splice.com/sounds/packs/origin-sound/need-love-rnb-soul",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "male",
+    "wet",
+    "rnb",
+    "hooks",
+    "chops",
+    "pitched",
+    "neo soul",
+    "future soul"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "rnb",
+    "neo soul",
+    "future soul"
+  ],
+  "duration": "0:12",
+  "source_page": "https://splice.com/sounds/likes/samples?page=5",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 12.434,
+  "captured_at": "2026-12-03T07:13:31.597Z",
+  "audio_file": "OS_155_Bm_Male_Vox_Chopped_1.wav"
+}

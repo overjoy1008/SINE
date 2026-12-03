@@ -1,0 +1,30 @@
+{
+  "sample": "BASSJACKERS_Synth_Shot_Henk_C.wav",
+  "key": "C",
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "cinematic",
+    "edm",
+    "stabs",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=17",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 2.534,
+  "captured_at": "2026-12-03T08:01:25.956Z",
+  "audio_file": "BASSJACKERS_Synth_Shot_Henk_C.wav"
+}

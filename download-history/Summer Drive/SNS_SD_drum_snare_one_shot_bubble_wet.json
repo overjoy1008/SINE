@@ -1,0 +1,31 @@
+{
+  "sample": "SNS_SD_drum_snare_one_shot_bubble_wet.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Summer Drive",
+  "pack_url": "https://splice.com/sounds/packs/sunday-supply/summer-drive",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "snares",
+    "electro",
+    "wet",
+    "synthwave",
+    "chillwave"
+  ],
+  "instruments": [
+    "drums",
+    "snares"
+  ],
+  "genres": [
+    "electro",
+    "synthwave",
+    "chillwave"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/likes/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.601,
+  "captured_at": "2026-12-03T07:09:46.555Z",
+  "audio_file": "SNS_SD_drum_snare_one_shot_bubble_wet.wav"
+}

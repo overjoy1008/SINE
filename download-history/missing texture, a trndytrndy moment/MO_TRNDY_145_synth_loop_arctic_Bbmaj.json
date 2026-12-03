@@ -1,0 +1,29 @@
+{
+  "sample": "MO_TRNDY_145_synth_loop_arctic_Bbmaj.wav",
+  "key": "A# maj",
+  "bpm": 145,
+  "pack": "missing texture, a trndytrndy moment",
+  "pack_url": "https://splice.com/sounds/packs/moment/missing-texture-a-trndytrndy-moment",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "arp",
+    "wet",
+    "bright",
+    "hyperpop",
+    "melodic stack"
+  ],
+  "instruments": [
+    "synth",
+    "arp"
+  ],
+  "genres": [
+    "hyperpop"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/likes/samples?page=6",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 6.661,
+  "captured_at": "2026-12-03T07:34:12.759Z",
+  "audio_file": "MO_TRNDY_145_synth_loop_arctic_Bbmaj.wav"
+}

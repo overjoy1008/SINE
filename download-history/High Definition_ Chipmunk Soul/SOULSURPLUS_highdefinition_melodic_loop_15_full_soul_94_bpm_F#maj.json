@@ -1,0 +1,24 @@
+{
+  "sample": "SOULSURPLUS_highdefinition_melodic_loop_15_full_soul_94_bpm_F#maj.wav",
+  "key": "F# maj",
+  "bpm": 94,
+  "pack": "High Definition: Chipmunk Soul",
+  "pack_url": "https://splice.com/sounds/packs/soul-surplus/high-definition-chipmunk-soul",
+  "sample_type": "loop",
+  "tags": [
+    "music",
+    "hip hop",
+    "soul"
+  ],
+  "instruments": [],
+  "genres": [
+    "hip hop",
+    "soul"
+  ],
+  "duration": "0:20",
+  "source_page": "https://splice.com/sounds/likes/samples?page=7",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 20.454,
+  "captured_at": "2026-12-03T07:36:48.955Z",
+  "audio_file": "SOULSURPLUS_highdefinition_melodic_loop_15_full_soul_94_bpm_F#maj.wav"
+}

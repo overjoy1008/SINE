@@ -1,0 +1,25 @@
+{
+  "sample": "VOX_BRUNER_100_songstarter_talkbox_Dm.wav",
+  "key": "D min",
+  "bpm": 100,
+  "pack": "Focal Point by Michael Bruner",
+  "pack_url": "https://splice.com/sounds/packs/vox/focal-point-by-michael-bruner",
+  "sample_type": "loop",
+  "tags": [
+    "rnb",
+    "pop",
+    "lo-fi",
+    "songstarters"
+  ],
+  "instruments": [],
+  "genres": [
+    "rnb",
+    "pop"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/likes/samples?page=6",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 9.639,
+  "captured_at": "2026-12-03T07:34:07.804Z",
+  "audio_file": "VOX_BRUNER_100_songstarter_talkbox_Dm.wav"
+}

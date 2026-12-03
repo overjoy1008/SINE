@@ -1,0 +1,32 @@
+{
+  "sample": "KSHMR_Indian_Freestyle_Vocal_04_D#m.wav",
+  "key": "D# min",
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "vocals",
+    "cinematic",
+    "edm",
+    "indian",
+    "pop",
+    "kshmr",
+    "adlib"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "indian",
+    "pop"
+  ],
+  "duration": "0:09",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=76",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 8.882,
+  "captured_at": "2026-12-03T08:19:33.310Z",
+  "audio_file": "KSHMR_Indian_Freestyle_Vocal_04_D#m.wav"
+}

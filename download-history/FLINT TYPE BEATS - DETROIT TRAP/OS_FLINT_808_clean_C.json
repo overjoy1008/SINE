@@ -1,0 +1,30 @@
+{
+  "sample": "OS_FLINT_808_clean_C.wav",
+  "key": "C",
+  "bpm": null,
+  "pack": "FLINT TYPE BEATS - DETROIT TRAP",
+  "pack_url": "https://splice.com/sounds/packs/origin-sound/flint-type-beats-detroit-trap",
+  "sample_type": "one-shot",
+  "tags": [
+    "bass",
+    "hip hop",
+    "sub",
+    "808",
+    "trap"
+  ],
+  "instruments": [
+    "bass",
+    "sub",
+    "808"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/likes/samples?page=3",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 1.488,
+  "captured_at": "2026-12-03T07:12:12.590Z",
+  "audio_file": "OS_FLINT_808_clean_C.wav"
+}

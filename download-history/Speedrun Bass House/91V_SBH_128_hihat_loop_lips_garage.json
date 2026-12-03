@@ -1,0 +1,28 @@
+{
+  "sample": "91V_SBH_128_hihat_loop_lips_garage.wav",
+  "key": null,
+  "bpm": 128,
+  "pack": "Speedrun Bass House",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/speedrun-bass-house",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "hats",
+    "house",
+    "uk garage"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "house",
+    "uk garage"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/likes/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 7.549,
+  "captured_at": "2026-12-03T07:10:06.850Z",
+  "audio_file": "91V_SBH_128_hihat_loop_lips_garage.wav"
+}

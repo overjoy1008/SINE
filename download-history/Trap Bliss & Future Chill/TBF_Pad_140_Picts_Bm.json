@@ -1,0 +1,30 @@
+{
+  "sample": "TBF_Pad_140_Picts_Bm.wav",
+  "key": "B min",
+  "bpm": 140,
+  "pack": "Trap Bliss & Future Chill",
+  "pack_url": "https://splice.com/sounds/packs/capsun-proaudio/trap-bliss-future-chill",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "pads",
+    "downtempo",
+    "hip hop",
+    "chords",
+    "trap"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "downtempo",
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:14",
+  "source_page": "https://splice.com/sounds/likes/samples?page=6",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 13.74,
+  "captured_at": "2026-12-03T07:34:05.478Z",
+  "audio_file": "TBF_Pad_140_Picts_Bm.wav"
+}

@@ -1,0 +1,26 @@
+{
+  "sample": "SOUNDDOCTRINE_confession_melodic_loop_8_full_gospel_100_bpm_Dmin.wav",
+  "key": "D min",
+  "bpm": 100,
+  "pack": "Confession",
+  "pack_url": "https://splice.com/sounds/packs/sound-doctrine/confession",
+  "sample_type": "loop",
+  "tags": [
+    "music",
+    "live sounds",
+    "soul",
+    "layered",
+    "gospel"
+  ],
+  "instruments": [],
+  "genres": [
+    "soul",
+    "gospel"
+  ],
+  "duration": "0:19",
+  "source_page": "https://splice.com/sounds/likes/samples?page=5",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 19.226,
+  "captured_at": "2026-12-03T07:13:13.989Z",
+  "audio_file": "SOUNDDOCTRINE_confession_melodic_loop_8_full_gospel_100_bpm_Dmin.wav"
+}

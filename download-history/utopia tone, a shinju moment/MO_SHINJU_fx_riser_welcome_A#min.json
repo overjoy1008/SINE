@@ -1,0 +1,29 @@
+{
+  "sample": "MO_SHINJU_fx_riser_welcome_A#min.wav",
+  "key": "A# min",
+  "bpm": null,
+  "pack": "utopia tone, a shinju moment",
+  "pack_url": "https://splice.com/sounds/packs/moment/utopia-tone-a-shinju-moment",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "risers",
+    "indie electronic",
+    "hyperpop",
+    "botanica",
+    "cloud rap"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "indie electronic",
+    "hyperpop"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/vqgc10q8ppjniftoxogp38pkk3g/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 4.989,
+  "captured_at": "2026-12-03T05:19:18.003Z",
+  "audio_file": "MO_SHINJU_fx_riser_welcome_A#min.wav"
+}

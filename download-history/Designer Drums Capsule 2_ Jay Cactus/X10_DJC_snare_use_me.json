@@ -1,0 +1,26 @@
+{
+  "sample": "X10_DJC_snare_use_me.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Designer Drums Capsule 2: Jay Cactus",
+  "pack_url": "https://splice.com/sounds/packs/x10/designer-drums-capsule-2-jay-cactus",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "snares",
+    "uk drill"
+  ],
+  "instruments": [
+    "drums",
+    "snares"
+  ],
+  "genres": [
+    "uk drill"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/likes/samples?page=9",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.287,
+  "captured_at": "2026-12-03T07:37:38.404Z",
+  "audio_file": "X10_DJC_snare_use_me.wav"
+}

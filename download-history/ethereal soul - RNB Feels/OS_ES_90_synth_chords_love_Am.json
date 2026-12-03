@@ -1,0 +1,28 @@
+{
+  "sample": "OS_ES_90_synth_chords_love_Am.wav",
+  "key": "A min",
+  "bpm": 90,
+  "pack": "ethereal soul - RNB Feels",
+  "pack_url": "https://splice.com/sounds/packs/origin-sound/ethereal-soul-rnb-feels",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "pads",
+    "soul",
+    "chords",
+    "rnb"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "soul",
+    "rnb"
+  ],
+  "duration": "0:21",
+  "source_page": "https://splice.com/sounds/likes/samples?page=10",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 21.368,
+  "captured_at": "2026-12-03T07:38:33.070Z",
+  "audio_file": "OS_ES_90_synth_chords_love_Am.wav"
+}

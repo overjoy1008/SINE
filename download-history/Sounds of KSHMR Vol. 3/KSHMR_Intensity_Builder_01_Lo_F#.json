@@ -1,0 +1,32 @@
+{
+  "sample": "KSHMR_Intensity_Builder_01_Lo_F#.wav",
+  "key": "F#",
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "fx",
+    "cinematic",
+    "edm",
+    "downers",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "synth",
+    "fx"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=60",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 3.788,
+  "captured_at": "2026-12-03T08:14:15.840Z",
+  "audio_file": "KSHMR_Intensity_Builder_01_Lo_F#.wav"
+}

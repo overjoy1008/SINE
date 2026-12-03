@@ -1,0 +1,25 @@
+{
+  "sample": "dd_fi_kit9_126_duel_Dbmin_full.wav",
+  "key": "C# min",
+  "bpm": 126,
+  "pack": "Disco Daze - Future Italo & Synthwave",
+  "pack_url": "https://splice.com/sounds/packs/neon-wave/disco-daze-future-italo-and-synthwave",
+  "sample_type": "loop",
+  "tags": [
+    "synthwave",
+    "nu disco",
+    "songstarters",
+    "italo disco"
+  ],
+  "instruments": [],
+  "genres": [
+    "synthwave",
+    "nu disco"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/likes/samples?page=4",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 7.654,
+  "captured_at": "2026-12-03T07:12:47.605Z",
+  "audio_file": "dd_fi_kit9_126_duel_Dbmin_full.wav"
+}

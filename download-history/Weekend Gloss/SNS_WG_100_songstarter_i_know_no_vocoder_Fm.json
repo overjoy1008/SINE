@@ -1,0 +1,28 @@
+{
+  "sample": "SNS_WG_100_songstarter_i_know_no_vocoder_Fm.wav",
+  "key": "F min",
+  "bpm": 100,
+  "pack": "Weekend Gloss",
+  "pack_url": "https://splice.com/sounds/packs/sunday-supply/weekend-gloss",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "rnb",
+    "future bass",
+    "chillout",
+    "songstarters"
+  ],
+  "instruments": [],
+  "genres": [
+    "hip hop",
+    "rnb",
+    "future bass",
+    "chillout"
+  ],
+  "duration": "0:19",
+  "source_page": "https://splice.com/sounds/likes/samples?page=3",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 19.226,
+  "captured_at": "2026-12-03T07:12:10.854Z",
+  "audio_file": "SNS_WG_100_songstarter_i_know_no_vocoder_Fm.wav"
+}

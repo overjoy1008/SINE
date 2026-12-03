@@ -1,0 +1,24 @@
+{
+  "sample": "OS_MT_120_songstarter_sandboard_D#m.wav",
+  "key": "D# min",
+  "bpm": 120,
+  "pack": "motive - trap & hip hop",
+  "pack_url": "https://splice.com/sounds/packs/origin-sound/motive-trap-and-hip-hop",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "trap",
+    "songstarters"
+  ],
+  "instruments": [],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/likes/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 16.032,
+  "captured_at": "2026-12-03T07:10:14.528Z",
+  "audio_file": "OS_MT_120_songstarter_sandboard_D#m.wav"
+}

@@ -1,0 +1,28 @@
+{
+  "sample": "UZ_hihat_loop_cantin_145.wav",
+  "key": null,
+  "bpm": 145,
+  "pack": "UZ - Real Trap Samples Vol. 2",
+  "pack_url": "https://splice.com/sounds/packs/splice/uz-vol-2-pack",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "hats",
+    "hip hop",
+    "trap"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:13",
+  "source_page": "https://splice.com/sounds/likes/samples?page=5",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 13.27,
+  "captured_at": "2026-12-03T07:13:30.736Z",
+  "audio_file": "UZ_hihat_loop_cantin_145.wav"
+}

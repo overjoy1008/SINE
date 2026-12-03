@@ -1,0 +1,33 @@
+{
+  "sample": "KSHMR_Kick_Enhancer_04_Ratchet.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "kicks",
+    "fx",
+    "cinematic",
+    "edm",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "drums",
+    "kicks",
+    "fx"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=55",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.653,
+  "captured_at": "2026-12-03T08:12:29.481Z",
+  "audio_file": "KSHMR_Kick_Enhancer_04_Ratchet.wav"
+}

@@ -1,0 +1,28 @@
+{
+  "sample": "AG_130_sonic_loop_miss_A#.wav",
+  "key": "A#",
+  "bpm": 130,
+  "pack": "Ambient Glitch",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/ambient-glitch",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "ambient",
+    "glitch",
+    "experimental",
+    "electronica"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "ambient",
+    "experimental"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 7.419,
+  "captured_at": "2026-12-03T05:21:41.878Z",
+  "audio_file": "AG_130_sonic_loop_miss_A#.wav"
+}

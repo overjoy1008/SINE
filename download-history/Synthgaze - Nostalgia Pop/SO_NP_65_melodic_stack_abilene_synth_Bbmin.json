@@ -1,0 +1,29 @@
+{
+  "sample": "SO_NP_65_melodic_stack_abilene_synth_Bbmin.wav",
+  "key": "A# min",
+  "bpm": 65,
+  "pack": "Synthgaze - Nostalgia Pop",
+  "pack_url": "https://splice.com/sounds/packs/splice-originals/synthgaze-nostalgia-pop",
+  "sample_type": "loop",
+  "tags": [
+    "downtempo",
+    "layered",
+    "indie",
+    "shoegaze",
+    "indie pop",
+    "melodic stack",
+    "90s"
+  ],
+  "instruments": [],
+  "genres": [
+    "downtempo",
+    "shoegaze",
+    "indie pop"
+  ],
+  "duration": "0:30",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 29.571,
+  "captured_at": "2026-12-03T05:20:36.305Z",
+  "audio_file": "SO_NP_65_melodic_stack_abilene_synth_Bbmin.wav"
+}

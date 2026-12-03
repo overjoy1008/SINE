@@ -1,0 +1,31 @@
+{
+  "sample": "91V_VM_110_vocal_adlib_come_on_up_wet_Dm.wav",
+  "key": "D min",
+  "bpm": 110,
+  "pack": "Vocal Hooks: Magenta",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/vocal-hooks-magenta",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "soul",
+    "edm",
+    "female",
+    "wet",
+    "pop",
+    "adlib"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "soul",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/likes/samples?page=4",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 4.415,
+  "captured_at": "2026-12-03T07:13:00.579Z",
+  "audio_file": "91V_VM_110_vocal_adlib_come_on_up_wet_Dm.wav"
+}

@@ -1,0 +1,26 @@
+{
+  "sample": "VOX_CC_145_vocal_phrase_drown_the_sound_wet_C.wav",
+  "key": "C",
+  "bpm": 145,
+  "pack": "Casey Cook Vocal Pack",
+  "pack_url": "https://splice.com/sounds/packs/vox/casey-cook-vocal-pack",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "edm",
+    "wet",
+    "phrases"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/likes/samples?page=6",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 6.661,
+  "captured_at": "2026-12-03T07:34:08.893Z",
+  "audio_file": "VOX_CC_145_vocal_phrase_drown_the_sound_wet_C.wav"
+}

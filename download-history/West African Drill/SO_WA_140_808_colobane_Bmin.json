@@ -1,0 +1,29 @@
+{
+  "sample": "SO_WA_140_808_colobane_Bmin.wav",
+  "key": "B min",
+  "bpm": 140,
+  "pack": "West African Drill",
+  "pack_url": "https://splice.com/sounds/packs/splice-originals/so_west_african_drill",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "bass",
+    "808",
+    "drill",
+    "west african"
+  ],
+  "instruments": [
+    "synth",
+    "bass",
+    "808"
+  ],
+  "genres": [
+    "drill"
+  ],
+  "duration": "0:14",
+  "source_page": "https://splice.com/sounds/likes/samples?page=10",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 13.74,
+  "captured_at": "2026-12-03T07:38:25.497Z",
+  "audio_file": "SO_WA_140_808_colobane_Bmin.wav"
+}

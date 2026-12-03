@@ -1,0 +1,28 @@
+{
+  "sample": "KMRBI_AS2_130_strings_loop_ensemble_kairo_wet_Cm.wav",
+  "key": "C min",
+  "bpm": 130,
+  "pack": "Anime Soundtrack Strings and Keys Vol. 2",
+  "pack_url": "https://splice.com/sounds/packs/komorebi-audio/anime-soundtrack-strings-and-keys-vol-2",
+  "sample_type": "loop",
+  "tags": [
+    "strings",
+    "cinematic",
+    "ensemble",
+    "classical",
+    "wet"
+  ],
+  "instruments": [
+    "strings"
+  ],
+  "genres": [
+    "cinematic",
+    "classical"
+  ],
+  "duration": "0:15",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 14.811,
+  "captured_at": "2026-12-03T05:22:56.827Z",
+  "audio_file": "KMRBI_AS2_130_strings_loop_ensemble_kairo_wet_Cm.wav"
+}

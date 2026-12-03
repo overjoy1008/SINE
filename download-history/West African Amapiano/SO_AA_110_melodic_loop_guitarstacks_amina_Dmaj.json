@@ -1,0 +1,28 @@
+{
+  "sample": "SO_AA_110_melodic_loop_guitarstacks_amina_Dmaj.wav",
+  "key": "D maj",
+  "bpm": 110,
+  "pack": "West African Amapiano",
+  "pack_url": "https://splice.com/sounds/packs/splice-originals/so_west_african_amapiano",
+  "sample_type": "loop",
+  "tags": [
+    "guitar",
+    "electric guitar",
+    "amapiano",
+    "melodic stack",
+    "west african"
+  ],
+  "instruments": [
+    "guitar",
+    "electric guitar"
+  ],
+  "genres": [
+    "amapiano"
+  ],
+  "duration": "0:17",
+  "source_page": "https://splice.com/sounds/likes/samples?page=7",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 17.502,
+  "captured_at": "2026-12-03T07:36:42.412Z",
+  "audio_file": "SO_AA_110_melodic_loop_guitarstacks_amina_Dmaj.wav"
+}

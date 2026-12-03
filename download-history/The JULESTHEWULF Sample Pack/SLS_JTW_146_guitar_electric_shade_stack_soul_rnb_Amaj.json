@@ -1,0 +1,31 @@
+{
+  "sample": "SLS_JTW_146_guitar_electric_shade_stack_soul_rnb_Amaj.wav",
+  "key": "A maj",
+  "bpm": 146,
+  "pack": "The JULESTHEWULF Sample Pack",
+  "pack_url": "https://splice.com/sounds/packs/soul-surplus/the-julesthewulf-sample-pack",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "soul",
+    "rnb",
+    "guitar",
+    "electric guitar",
+    "cloud rap"
+  ],
+  "instruments": [
+    "guitar",
+    "electric guitar"
+  ],
+  "genres": [
+    "hip hop",
+    "soul",
+    "rnb"
+  ],
+  "duration": "0:13",
+  "source_page": "https://splice.com/sounds/likes/samples?page=4",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 13.192,
+  "captured_at": "2026-12-03T07:12:54.120Z",
+  "audio_file": "SLS_JTW_146_guitar_electric_shade_stack_soul_rnb_Amaj.wav"
+}

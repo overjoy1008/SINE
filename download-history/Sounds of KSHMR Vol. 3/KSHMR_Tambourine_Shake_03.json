@@ -1,0 +1,31 @@
+{
+  "sample": "KSHMR_Tambourine_Shake_03.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "cinematic",
+    "edm",
+    "percussion",
+    "tambourine",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "percussion",
+    "tambourine"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=9",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 5.695,
+  "captured_at": "2026-12-03T07:58:17.830Z",
+  "audio_file": "KSHMR_Tambourine_Shake_03.wav"
+}

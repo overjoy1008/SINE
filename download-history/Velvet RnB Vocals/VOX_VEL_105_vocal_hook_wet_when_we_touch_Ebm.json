@@ -1,0 +1,29 @@
+{
+  "sample": "VOX_VEL_105_vocal_hook_wet_when_we_touch_Ebm.wav",
+  "key": "D# min",
+  "bpm": 105,
+  "pack": "Velvet RnB Vocals",
+  "pack_url": "https://splice.com/sounds/packs/vox/velvet-rnb-vocals",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "female",
+    "wet",
+    "rnb",
+    "hooks",
+    "neo soul"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "rnb",
+    "neo soul"
+  ],
+  "duration": "0:18",
+  "source_page": "https://splice.com/sounds/likes/samples?page=10",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 18.312,
+  "captured_at": "2026-12-03T07:38:42.027Z",
+  "audio_file": "VOX_VEL_105_vocal_hook_wet_when_we_touch_Ebm.wav"
+}

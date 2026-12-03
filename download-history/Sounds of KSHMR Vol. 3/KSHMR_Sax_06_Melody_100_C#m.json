@@ -1,0 +1,32 @@
+{
+  "sample": "KSHMR_Sax_06_Melody_100_C#m.wav",
+  "key": "C# min",
+  "bpm": 100,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "brass & woodwinds",
+    "saxophone",
+    "cinematic",
+    "edm",
+    "melody",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "brass & woodwinds",
+    "saxophone"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=58",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 9.639,
+  "captured_at": "2026-12-03T08:13:39.925Z",
+  "audio_file": "KSHMR_Sax_06_Melody_100_C#m.wav"
+}

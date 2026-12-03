@@ -1,0 +1,26 @@
+{
+  "sample": "rf_insp130_downforce_Eb_ful.wav",
+  "key": "D#",
+  "bpm": 130,
+  "pack": "Retro Future",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/retro-future",
+  "sample_type": "one-shot",
+  "tags": [
+    "music",
+    "retro",
+    "synthwave",
+    "synth-pop",
+    "80s"
+  ],
+  "instruments": [],
+  "genres": [
+    "synthwave",
+    "synth-pop"
+  ],
+  "duration": "0:59",
+  "source_page": "https://splice.com/sounds/likes/samples?page=7",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 59.115,
+  "captured_at": "2026-12-03T07:36:21.349Z",
+  "audio_file": "rf_insp130_downforce_Eb_ful.wav"
+}

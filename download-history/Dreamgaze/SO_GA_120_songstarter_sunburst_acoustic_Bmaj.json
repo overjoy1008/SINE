@@ -1,0 +1,31 @@
+{
+  "sample": "SO_GA_120_songstarter_sunburst_acoustic_Bmaj.wav",
+  "key": "B maj",
+  "bpm": 120,
+  "pack": "Dreamgaze",
+  "pack_url": "https://splice.com/sounds/packs/splice-originals/so_dreamgaze",
+  "sample_type": "loop",
+  "tags": [
+    "guitar",
+    "chords",
+    "strum",
+    "indie electronic",
+    "indie",
+    "shoegaze",
+    "songstarters",
+    "90s"
+  ],
+  "instruments": [
+    "guitar"
+  ],
+  "genres": [
+    "indie electronic",
+    "shoegaze"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 16.039,
+  "captured_at": "2026-12-03T05:22:18.812Z",
+  "audio_file": "SO_GA_120_songstarter_sunburst_acoustic_Bmaj.wav"
+}

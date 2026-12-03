@@ -1,0 +1,32 @@
+{
+  "sample": "MO_PHR_guitar_wobbly_ukulele_Eb.wav",
+  "key": "D#",
+  "bpm": null,
+  "pack": "Resonance Botanica, a phritz moment",
+  "pack_url": "https://splice.com/sounds/packs/moment/resonance-botanica-a-phritz-moment",
+  "sample_type": "one-shot",
+  "tags": [
+    "strings",
+    "acoustic",
+    "layered",
+    "guitar",
+    "ukulele",
+    "indie electronic",
+    "hyperpop",
+    "botanica"
+  ],
+  "instruments": [
+    "strings",
+    "guitar"
+  ],
+  "genres": [
+    "indie electronic",
+    "hyperpop"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/likes/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 16.457,
+  "captured_at": "2026-12-03T07:09:49.734Z",
+  "audio_file": "MO_PHR_guitar_wobbly_ukulele_Eb.wav"
+}

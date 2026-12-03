@@ -1,0 +1,32 @@
+{
+  "sample": "CROSSNADERS_Perc_Loop_Instinct_Killa_150.wav",
+  "key": null,
+  "bpm": 150,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "drums",
+    "tops",
+    "cinematic",
+    "edm",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "percussion",
+    "drums"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=73",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 6.426,
+  "captured_at": "2026-12-03T08:18:53.246Z",
+  "audio_file": "CROSSNADERS_Perc_Loop_Instinct_Killa_150.wav"
+}

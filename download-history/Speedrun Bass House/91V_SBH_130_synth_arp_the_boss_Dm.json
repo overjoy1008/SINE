@@ -1,0 +1,30 @@
+{
+  "sample": "91V_SBH_130_synth_arp_the_boss_Dm.wav",
+  "key": "D min",
+  "bpm": 130,
+  "pack": "Speedrun Bass House",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/speedrun-bass-house",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "house",
+    "tech house",
+    "arp",
+    "bass house"
+  ],
+  "instruments": [
+    "synth",
+    "arp"
+  ],
+  "genres": [
+    "house",
+    "tech house",
+    "bass house"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/likes/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 7.419,
+  "captured_at": "2026-12-03T07:10:07.752Z",
+  "audio_file": "91V_SBH_130_synth_arp_the_boss_Dm.wav"
+}

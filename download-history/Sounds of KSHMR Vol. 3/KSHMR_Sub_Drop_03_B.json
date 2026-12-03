@@ -1,0 +1,35 @@
+{
+  "sample": "KSHMR_Sub_Drop_03_B.wav",
+  "key": "B",
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "bass",
+    "fx",
+    "cinematic",
+    "sub",
+    "edm",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "synth",
+    "bass",
+    "fx",
+    "sub"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=6",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 3.605,
+  "captured_at": "2026-12-03T07:48:49.097Z",
+  "audio_file": "KSHMR_Sub_Drop_03_B.wav"
+}

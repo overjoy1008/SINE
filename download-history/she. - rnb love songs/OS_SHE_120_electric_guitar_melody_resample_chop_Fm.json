@@ -1,0 +1,30 @@
+{
+  "sample": "OS_SHE_120_electric_guitar_melody_resample_chop_Fm.wav",
+  "key": "F min",
+  "bpm": 120,
+  "pack": "she. - rnb love songs",
+  "pack_url": "https://splice.com/sounds/packs/origin-sound/she-rnb-love-songs",
+  "sample_type": "loop",
+  "tags": [
+    "electric",
+    "melody",
+    "rnb",
+    "neo soul",
+    "guitar",
+    "electric guitar"
+  ],
+  "instruments": [
+    "guitar",
+    "electric guitar"
+  ],
+  "genres": [
+    "rnb",
+    "neo soul"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/likes/samples?page=10",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 16.039,
+  "captured_at": "2026-12-03T07:38:28.792Z",
+  "audio_file": "OS_SHE_120_electric_guitar_melody_resample_chop_Fm.wav"
+}

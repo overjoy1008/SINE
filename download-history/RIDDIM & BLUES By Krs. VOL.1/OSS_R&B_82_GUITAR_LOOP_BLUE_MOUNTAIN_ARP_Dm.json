@@ -1,0 +1,32 @@
+{
+  "sample": "OSS_R&B_82_GUITAR_LOOP_BLUE_MOUNTAIN_ARP_Dm.wav",
+  "key": "D min",
+  "bpm": 82,
+  "pack": "RIDDIM & BLUES By Krs. VOL.1",
+  "pack_url": "https://splice.com/sounds/packs/one-stop-shop/riddim-and-blues-by-krs-vol-1",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "electric",
+    "melody",
+    "dancehall",
+    "rnb",
+    "guitar",
+    "electric guitar"
+  ],
+  "instruments": [
+    "guitar",
+    "electric guitar"
+  ],
+  "genres": [
+    "hip hop",
+    "dancehall",
+    "rnb"
+  ],
+  "duration": "0:23",
+  "source_page": "https://splice.com/sounds/likes/samples?page=10",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 23.448,
+  "captured_at": "2026-12-03T07:38:30.411Z",
+  "audio_file": "OSS_R&B_82_GUITAR_LOOP_BLUE_MOUNTAIN_ARP_Dm.wav"
+}

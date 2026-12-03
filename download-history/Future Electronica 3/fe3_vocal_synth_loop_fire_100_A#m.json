@@ -1,0 +1,30 @@
+{
+  "sample": "fe3_vocal_synth_loop_fire_100_A#m.wav",
+  "key": "A# min",
+  "bpm": 100,
+  "pack": "Future Electronica 3",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/future-electronica-3",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "brass & woodwinds",
+    "vocals",
+    "pop",
+    "future bass"
+  ],
+  "instruments": [
+    "synth",
+    "brass & woodwinds",
+    "vocals"
+  ],
+  "genres": [
+    "pop",
+    "future bass"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/likes/samples?page=6",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 4.833,
+  "captured_at": "2026-12-03T07:34:04.735Z",
+  "audio_file": "fe3_vocal_synth_loop_fire_100_A#m.wav"
+}

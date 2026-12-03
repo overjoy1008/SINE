@@ -1,0 +1,31 @@
+{
+  "sample": "BTH_110_hihat_loop_tribal_rhythm.wav",
+  "key": null,
+  "bpm": 110,
+  "pack": "Block Tapes: Hard UK Rap",
+  "pack_url": "https://splice.com/sounds/packs/capsun-proaudio/block-tapes-hard-uk-rap",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "hats",
+    "hip hop",
+    "grime",
+    "uk drill",
+    "uk rap"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "hip hop",
+    "grime",
+    "uk drill"
+  ],
+  "duration": "0:09",
+  "source_page": "https://splice.com/sounds/likes/samples?page=5",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 8.777,
+  "captured_at": "2026-12-03T07:13:35.264Z",
+  "audio_file": "BTH_110_hihat_loop_tribal_rhythm.wav"
+}

@@ -1,0 +1,24 @@
+{
+  "sample": "SOUNDDOCTRINE_reflections_melodic_loop_07_full_gospel_rnb_70_bpm_Gmaj.wav",
+  "key": "G maj",
+  "bpm": 70,
+  "pack": "Reflections",
+  "pack_url": "https://splice.com/sounds/packs/sound-doctrine/sound-doctrine-reflections",
+  "sample_type": "loop",
+  "tags": [
+    "music",
+    "soul",
+    "gospel"
+  ],
+  "instruments": [],
+  "genres": [
+    "soul",
+    "gospel"
+  ],
+  "duration": "0:14",
+  "source_page": "https://splice.com/sounds/likes/samples?page=5",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 13.74,
+  "captured_at": "2026-12-03T07:13:14.529Z",
+  "audio_file": "SOUNDDOCTRINE_reflections_melodic_loop_07_full_gospel_rnb_70_bpm_Gmaj.wav"
+}

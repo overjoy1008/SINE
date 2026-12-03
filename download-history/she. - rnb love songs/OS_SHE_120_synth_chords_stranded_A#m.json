@@ -1,0 +1,29 @@
+{
+  "sample": "OS_SHE_120_synth_chords_stranded_A#m.wav",
+  "key": "A# min",
+  "bpm": 120,
+  "pack": "she. - rnb love songs",
+  "pack_url": "https://splice.com/sounds/packs/origin-sound/she-rnb-love-songs",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "chords",
+    "keys",
+    "rnb",
+    "neo soul"
+  ],
+  "instruments": [
+    "synth",
+    "keys"
+  ],
+  "genres": [
+    "rnb",
+    "neo soul"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/likes/samples?page=9",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 16.039,
+  "captured_at": "2026-12-03T07:37:38.950Z",
+  "audio_file": "OS_SHE_120_synth_chords_stranded_A#m.wav"
+}

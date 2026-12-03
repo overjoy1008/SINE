@@ -1,0 +1,26 @@
+{
+  "sample": "VOX_CVP_110_lofi_piano_tap_C.wav",
+  "key": "C",
+  "bpm": 110,
+  "pack": "Chillhop Vocals & Piano",
+  "pack_url": "https://splice.com/sounds/packs/vox/chillhop-vocals-and-piano",
+  "sample_type": "loop",
+  "tags": [
+    "keys",
+    "piano",
+    "lo-fi hip hop"
+  ],
+  "instruments": [
+    "keys",
+    "piano"
+  ],
+  "genres": [
+    "lo-fi hip hop"
+  ],
+  "duration": "0:17",
+  "source_page": "https://splice.com/sounds/likes/samples?page=6",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 17.502,
+  "captured_at": "2026-12-03T07:34:08.390Z",
+  "audio_file": "VOX_CVP_110_lofi_piano_tap_C.wav"
+}

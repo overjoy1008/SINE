@@ -1,0 +1,30 @@
+{
+  "sample": "TRKTRN_NBCS_145_Synth_Lead_Moogy_Ebmin.wav",
+  "key": "D# min",
+  "bpm": 145,
+  "pack": "NICO BARAN - COOL SOUNDS",
+  "pack_url": "https://splice.com/sounds/packs/traktrain/nico-baran-cool-sounds",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "leads",
+    "hip hop",
+    "rnb",
+    "pop"
+  ],
+  "instruments": [
+    "synth",
+    "leads"
+  ],
+  "genres": [
+    "hip hop",
+    "rnb",
+    "pop"
+  ],
+  "duration": "0:13",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 13.272,
+  "captured_at": "2026-12-03T05:20:37.988Z",
+  "audio_file": "TRKTRN_NBCS_145_Synth_Lead_Moogy_Ebmin.wav"
+}

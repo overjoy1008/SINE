@@ -1,0 +1,28 @@
+{
+  "sample": "KMRBI_NGD_140_female_vocal_loop_chopped_icey_Dm.wav",
+  "key": "D min",
+  "bpm": 140,
+  "pack": "Next Gen Drill",
+  "pack_url": "https://splice.com/sounds/packs/komorebi-audio/next-gen-drill",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "female",
+    "chops",
+    "drill",
+    "uk drill"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "drill",
+    "uk drill"
+  ],
+  "duration": "0:14",
+  "source_page": "https://splice.com/sounds/likes/samples?page=10",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 13.74,
+  "captured_at": "2026-12-03T07:38:40.860Z",
+  "audio_file": "KMRBI_NGD_140_female_vocal_loop_chopped_icey_Dm.wav"
+}

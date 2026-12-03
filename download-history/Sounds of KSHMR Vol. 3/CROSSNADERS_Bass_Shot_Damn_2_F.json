@@ -1,0 +1,32 @@
+{
+  "sample": "CROSSNADERS_Bass_Shot_Damn_2_F.wav",
+  "key": "F",
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "bass",
+    "cinematic",
+    "edm",
+    "stabs",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=15",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 2.508,
+  "captured_at": "2026-12-03T08:00:52.473Z",
+  "audio_file": "CROSSNADERS_Bass_Shot_Damn_2_F.wav"
+}

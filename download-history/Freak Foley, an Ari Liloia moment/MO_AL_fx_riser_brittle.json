@@ -1,0 +1,28 @@
+{
+  "sample": "MO_AL_fx_riser_brittle.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Freak Foley, an Ari Liloia moment",
+  "pack_url": "https://splice.com/sounds/packs/moment/freak-foley-an-ari-liloia-moment",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "risers",
+    "experimental",
+    "indie electronic",
+    "botanica"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "experimental",
+    "indie electronic"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/vqgc10q8ppjniftoxogp38pkk3g/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 2.508,
+  "captured_at": "2026-12-03T05:19:21.888Z",
+  "audio_file": "MO_AL_fx_riser_brittle.wav"
+}

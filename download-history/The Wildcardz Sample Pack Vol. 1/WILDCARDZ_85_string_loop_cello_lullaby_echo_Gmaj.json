@@ -1,0 +1,29 @@
+{
+  "sample": "WILDCARDZ_85_string_loop_cello_lullaby_echo_Gmaj.wav",
+  "key": "G maj",
+  "bpm": 85,
+  "pack": "The Wildcardz Sample Pack Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/splice/thewildcardz-samplepack",
+  "sample_type": "loop",
+  "tags": [
+    "strings",
+    "cello",
+    "chords",
+    "melody",
+    "pop",
+    "echo"
+  ],
+  "instruments": [
+    "strings",
+    "cello"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:23",
+  "source_page": "https://splice.com/sounds/likes/samples?page=7",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 22.622,
+  "captured_at": "2026-12-03T07:36:46.070Z",
+  "audio_file": "WILDCARDZ_85_string_loop_cello_lullaby_echo_Gmaj.wav"
+}

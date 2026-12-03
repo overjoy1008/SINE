@@ -1,0 +1,25 @@
+{
+  "sample": "ORBIT_Sweep_Down_Glitter.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Future Space",
+  "pack_url": "https://splice.com/sounds/packs/orbit-sounds/future-space",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "sweeps",
+    "future bass"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "future bass"
+  ],
+  "duration": "0:13",
+  "source_page": "https://splice.com/sounds/likes/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 12.826,
+  "captured_at": "2026-12-03T05:23:38.596Z",
+  "audio_file": "ORBIT_Sweep_Down_Glitter.wav"
+}

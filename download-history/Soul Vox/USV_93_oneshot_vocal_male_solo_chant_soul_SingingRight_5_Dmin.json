@@ -1,0 +1,30 @@
+{
+  "sample": "USV_93_oneshot_vocal_male_solo_chant_soul_SingingRight_5_Dmin.wav",
+  "key": "D min",
+  "bpm": 93,
+  "pack": "Soul Vox",
+  "pack_url": "https://splice.com/sounds/packs/unmute/unmute_soul_vox",
+  "sample_type": "one-shot",
+  "tags": [
+    "vocals",
+    "hip hop",
+    "soul",
+    "male",
+    "funk",
+    "phrases"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "hip hop",
+    "soul",
+    "funk"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/likes/samples?page=4",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 2.612,
+  "captured_at": "2026-12-03T07:12:49.912Z",
+  "audio_file": "USV_93_oneshot_vocal_male_solo_chant_soul_SingingRight_5_Dmin.wav"
+}

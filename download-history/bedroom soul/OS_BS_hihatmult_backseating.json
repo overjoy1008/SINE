@@ -1,0 +1,28 @@
+{
+  "sample": "OS_BS_hihatmult_backseating.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "bedroom soul. ",
+  "pack_url": "https://splice.com/sounds/packs/origin-sound/bedroom-soul",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "hats",
+    "soul",
+    "rnb"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "soul",
+    "rnb"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/likes/samples?page=8",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.34,
+  "captured_at": "2026-12-03T07:37:19.474Z",
+  "audio_file": "OS_BS_hihatmult_backseating.wav"
+}

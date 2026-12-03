@@ -1,0 +1,31 @@
+{
+  "sample": "SO_AJ_100_pluck_moshit_Dmin.wav",
+  "key": "D min",
+  "bpm": 100,
+  "pack": "Afrojuice",
+  "pack_url": "https://splice.com/sounds/packs/splice-originals/so_afrojuice",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "chords",
+    "melody",
+    "plucks",
+    "mallets",
+    "afropop & afrobeats",
+    "west african",
+    "senegalese"
+  ],
+  "instruments": [
+    "percussion",
+    "plucks"
+  ],
+  "genres": [
+    "afropop & afrobeats"
+  ],
+  "duration": "0:19",
+  "source_page": "https://splice.com/sounds/likes/samples?page=9",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 19.226,
+  "captured_at": "2026-12-03T07:37:58.308Z",
+  "audio_file": "SO_AJ_100_pluck_moshit_Dmin.wav"
+}

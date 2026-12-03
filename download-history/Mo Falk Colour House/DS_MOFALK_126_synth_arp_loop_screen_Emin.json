@@ -1,0 +1,27 @@
+{
+  "sample": "DS_MOFALK_126_synth_arp_loop_screen_Emin.wav",
+  "key": "E min",
+  "bpm": 126,
+  "pack": "Mo Falk Colour House",
+  "pack_url": "https://splice.com/sounds/packs/dropgun-samples/mo-falk-colour-house",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "arp",
+    "edm",
+    "electro house"
+  ],
+  "instruments": [
+    "synth",
+    "arp"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:15",
+  "source_page": "https://splice.com/sounds/likes/samples?page=3",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 15.282,
+  "captured_at": "2026-12-03T07:11:59.449Z",
+  "audio_file": "DS_MOFALK_126_synth_arp_loop_screen_Emin.wav"
+}

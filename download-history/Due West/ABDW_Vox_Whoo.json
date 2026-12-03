@@ -1,0 +1,28 @@
+{
+  "sample": "ABDW_Vox_Whoo.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Due West",
+  "pack_url": "https://splice.com/sounds/packs/audeobox/audeobox-due-west",
+  "sample_type": "one-shot",
+  "tags": [
+    "vocals",
+    "hip hop",
+    "trap",
+    "shouts",
+    "west coast"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/likes/samples?page=4",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 5.12,
+  "captured_at": "2026-12-03T07:12:51.392Z",
+  "audio_file": "ABDW_Vox_Whoo.wav"
+}

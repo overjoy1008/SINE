@@ -1,0 +1,27 @@
+{
+  "sample": "CityRooftop_SFXB.30.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "City Sounds",
+  "pack_url": "https://splice.com/sounds/packs/blastwave-fx/bw-city",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "cinematic",
+    "ambience",
+    "city",
+    "outdoor"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "cinematic"
+  ],
+  "duration": "1:30",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 89.993,
+  "captured_at": "2026-12-03T05:20:44.906Z",
+  "audio_file": "CityRooftop_SFXB.30.wav"
+}

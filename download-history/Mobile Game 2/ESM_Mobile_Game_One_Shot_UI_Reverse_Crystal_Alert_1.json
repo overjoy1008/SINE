@@ -1,0 +1,26 @@
+{
+  "sample": "ESM_Mobile_Game_One_Shot_UI_Reverse_Crystal_Alert_1.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Mobile Game 2",
+  "pack_url": "https://splice.com/sounds/packs/epic-stock-media/mobile_game_2",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "menu",
+    "ui",
+    "game audio"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "game audio"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/likes/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 2.509,
+  "captured_at": "2026-12-03T05:23:42.656Z",
+  "audio_file": "ESM_Mobile_Game_One_Shot_UI_Reverse_Crystal_Alert_1.wav"
+}

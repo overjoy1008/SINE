@@ -1,0 +1,27 @@
+{
+  "sample": "LAXCITY_123_melody_loop_didney_lan_Dmaj.wav",
+  "key": "D maj",
+  "bpm": 123,
+  "pack": "Laxcity Vol. 2 Sample Pack",
+  "pack_url": "https://splice.com/sounds/packs/splice/laxcity-vol2-sample-pack",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "strings",
+    "melody",
+    "future soul"
+  ],
+  "instruments": [
+    "synth",
+    "strings"
+  ],
+  "genres": [
+    "future soul"
+  ],
+  "duration": "0:31",
+  "source_page": "https://splice.com/sounds/likes/samples?page=7",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 31.269,
+  "captured_at": "2026-12-03T07:36:40.403Z",
+  "audio_file": "LAXCITY_123_melody_loop_didney_lan_Dmaj.wav"
+}

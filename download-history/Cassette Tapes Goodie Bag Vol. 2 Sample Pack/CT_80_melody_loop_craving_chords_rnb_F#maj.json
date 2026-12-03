@@ -1,0 +1,26 @@
+{
+  "sample": "CT_80_melody_loop_craving_chords_rnb_F#maj.wav",
+  "key": "F# maj",
+  "bpm": 80,
+  "pack": "Cassette Tapes Goodie Bag Vol. 2 Sample Pack",
+  "pack_url": "https://splice.com/sounds/packs/splice/jcassettetapes-sample-pack",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "chords",
+    "melody",
+    "pop"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:12",
+  "source_page": "https://splice.com/sounds/likes/samples?page=7",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 12.042,
+  "captured_at": "2026-12-03T07:36:48.367Z",
+  "audio_file": "CT_80_melody_loop_craving_chords_rnb_F#maj.wav"
+}

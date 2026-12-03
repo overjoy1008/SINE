@@ -1,0 +1,31 @@
+{
+  "sample": "KSHMR_Africa_WW_Fula_Flute_01_115_Dm.wav",
+  "key": "D min",
+  "bpm": 115,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "cinematic",
+    "edm",
+    "brass & woodwinds",
+    "flute",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "brass & woodwinds",
+    "flute"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:17",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=45",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 16.744,
+  "captured_at": "2026-12-03T08:09:39.564Z",
+  "audio_file": "KSHMR_Africa_WW_Fula_Flute_01_115_Dm.wav"
+}

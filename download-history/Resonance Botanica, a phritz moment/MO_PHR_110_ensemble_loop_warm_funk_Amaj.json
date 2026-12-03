@@ -1,0 +1,25 @@
+{
+  "sample": "MO_PHR_110_ensemble_loop_warm_funk_Amaj.wav",
+  "key": "A maj",
+  "bpm": 110,
+  "pack": "Resonance Botanica, a phritz moment",
+  "pack_url": "https://splice.com/sounds/packs/moment/resonance-botanica-a-phritz-moment",
+  "sample_type": "loop",
+  "tags": [
+    "indie electronic",
+    "hyperpop",
+    "songstarters",
+    "botanica"
+  ],
+  "instruments": [],
+  "genres": [
+    "indie electronic",
+    "hyperpop"
+  ],
+  "duration": "0:17",
+  "source_page": "https://splice.com/sounds/likes/samples?page=7",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 17.502,
+  "captured_at": "2026-12-03T07:36:39.045Z",
+  "audio_file": "MO_PHR_110_ensemble_loop_warm_funk_Amaj.wav"
+}

@@ -1,0 +1,31 @@
+{
+  "sample": "AB_IF3_Toby_Schay_150_Synth_Arp_Orion_E.wav",
+  "key": "E",
+  "bpm": 150,
+  "pack": "Indie Forever 3",
+  "pack_url": "https://splice.com/sounds/packs/audeobox/indie-forever-3",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "arp",
+    "indie electronic",
+    "indie",
+    "indie rock",
+    "indie pop"
+  ],
+  "instruments": [
+    "synth",
+    "arp"
+  ],
+  "genres": [
+    "indie electronic",
+    "indie rock",
+    "indie pop"
+  ],
+  "duration": "0:26",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 25.626,
+  "captured_at": "2026-12-03T05:21:46.164Z",
+  "audio_file": "AB_IF3_Toby_Schay_150_Synth_Arp_Orion_E.wav"
+}

@@ -1,0 +1,27 @@
+{
+  "sample": "KSHMR_Song_Starter_33_Raindrops_140_Fm-E-G#-C#.wav",
+  "key": null,
+  "bpm": 140,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "music",
+    "cinematic",
+    "edm",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:14",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=40",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 13.74,
+  "captured_at": "2026-12-03T08:08:06.233Z",
+  "audio_file": "KSHMR_Song_Starter_33_Raindrops_140_Fm-E-G#-C#.wav"
+}

@@ -1,0 +1,31 @@
+{
+  "sample": "ESM_TDG_FX_ui_one_shot_click_sticks_muffled_tap_slap_bump_wood_04.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Tower Defense Game",
+  "pack_url": "https://splice.com/sounds/packs/epic-stock-media/tower-defense-game",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "wooden",
+    "slap",
+    "clicks",
+    "percussion",
+    "sticks",
+    "ui",
+    "game audio"
+  ],
+  "instruments": [
+    "fx",
+    "percussion"
+  ],
+  "genres": [
+    "game audio"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/likes/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.144,
+  "captured_at": "2026-12-03T05:23:42.893Z",
+  "audio_file": "ESM_TDG_FX_ui_one_shot_click_sticks_muffled_tap_slap_bump_wood_04.wav"
+}

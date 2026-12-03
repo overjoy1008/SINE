@@ -1,0 +1,27 @@
+{
+  "sample": "RKU_ARSA_96_songstarter_loop_water_C#maj.wav",
+  "key": "C# maj",
+  "bpm": 96,
+  "pack": "Astrosoul - RnB & Soul Aesthetics",
+  "pack_url": "https://splice.com/sounds/packs/renraku/astrosoul-rnb-and-soul-aesthetics",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "soul",
+    "rnb",
+    "songstarters",
+    "2000s"
+  ],
+  "instruments": [],
+  "genres": [
+    "hip hop",
+    "soul",
+    "rnb"
+  ],
+  "duration": "0:20",
+  "source_page": "https://splice.com/sounds/likes/samples?page=4",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 20.036,
+  "captured_at": "2026-12-03T07:12:58.517Z",
+  "audio_file": "RKU_ARSA_96_songstarter_loop_water_C#maj.wav"
+}

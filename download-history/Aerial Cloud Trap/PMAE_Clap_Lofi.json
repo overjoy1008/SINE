@@ -1,0 +1,27 @@
+{
+  "sample": "PMAE_Clap_Lofi.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Aerial Cloud Trap",
+  "pack_url": "https://splice.com/sounds/packs/production-master/aerial-cloud-trap",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "claps",
+    "trap",
+    "cloud rap"
+  ],
+  "instruments": [
+    "drums",
+    "claps"
+  ],
+  "genres": [
+    "trap"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/likes/samples?page=9",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.549,
+  "captured_at": "2026-12-03T07:37:35.884Z",
+  "audio_file": "PMAE_Clap_Lofi.wav"
+}

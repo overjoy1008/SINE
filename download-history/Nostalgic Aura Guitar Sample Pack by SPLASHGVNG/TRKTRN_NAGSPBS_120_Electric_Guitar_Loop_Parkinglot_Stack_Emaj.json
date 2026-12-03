@@ -1,0 +1,30 @@
+{
+  "sample": "TRKTRN_NAGSPBS_120_Electric_Guitar_Loop_Parkinglot_Stack_Emaj.wav",
+  "key": "E maj",
+  "bpm": 120,
+  "pack": "Nostalgic Aura Guitar Sample Pack by SPLASHGVNG",
+  "pack_url": "https://splice.com/sounds/packs/traktrain/nostalgic-aura-guitar-sample-pack-by-splashgvng",
+  "sample_type": "loop",
+  "tags": [
+    "guitar",
+    "electric guitar",
+    "indie",
+    "indie rock",
+    "emo",
+    "melodic stack"
+  ],
+  "instruments": [
+    "guitar",
+    "electric guitar"
+  ],
+  "genres": [
+    "indie rock",
+    "emo"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/likes/samples?page=7",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 16.039,
+  "captured_at": "2026-12-03T07:36:35.138Z",
+  "audio_file": "TRKTRN_NAGSPBS_120_Electric_Guitar_Loop_Parkinglot_Stack_Emaj.wav"
+}

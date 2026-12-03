@@ -1,0 +1,27 @@
+{
+  "sample": "042_Supersaw_Chord_Loop_123bpm_B_-_DELECTFUTURE_Zenhiser.wav",
+  "key": "B",
+  "bpm": 123,
+  "pack": "Delectable Future",
+  "pack_url": "https://splice.com/sounds/packs/zenhiser/delectable-future",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "edm",
+    "chords",
+    "future bass"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "edm",
+    "future bass"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/likes/samples?page=10",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 15.647,
+  "captured_at": "2026-12-03T07:38:34.760Z",
+  "audio_file": "042_Supersaw_Chord_Loop_123bpm_B_-_DELECTFUTURE_Zenhiser.wav"
+}

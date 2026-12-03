@@ -1,0 +1,26 @@
+{
+  "sample": "SM_PW_100_songstarter_guilty_Ebmaj.wav",
+  "key": "D# maj",
+  "bpm": 100,
+  "pack": "Popwave",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/popwave",
+  "sample_type": "loop",
+  "tags": [
+    "pop",
+    "synthwave",
+    "synth-pop",
+    "songstarters"
+  ],
+  "instruments": [],
+  "genres": [
+    "pop",
+    "synthwave",
+    "synth-pop"
+  ],
+  "duration": "0:19",
+  "source_page": "https://splice.com/sounds/likes/samples?page=3",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 19.226,
+  "captured_at": "2026-12-03T07:11:57.580Z",
+  "audio_file": "SM_PW_100_songstarter_guilty_Ebmaj.wav"
+}

@@ -1,0 +1,32 @@
+{
+  "sample": "SLS_VN_130bpm_music_loop_vocal_guitar_acoustic_lofi_games_Dmaj.wav",
+  "key": "D maj",
+  "bpm": 130,
+  "pack": "Voice Notes",
+  "pack_url": "https://splice.com/sounds/packs/soul-surplus/voice-notes",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "hip hop",
+    "acoustic",
+    "guitar",
+    "rnb",
+    "lo-fi hip hop",
+    "melodic stack"
+  ],
+  "instruments": [
+    "vocals",
+    "guitar"
+  ],
+  "genres": [
+    "hip hop",
+    "rnb",
+    "lo-fi hip hop"
+  ],
+  "duration": "0:15",
+  "source_page": "https://splice.com/sounds/likes/samples?page=7",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 14.811,
+  "captured_at": "2026-12-03T07:36:44.409Z",
+  "audio_file": "SLS_VN_130bpm_music_loop_vocal_guitar_acoustic_lofi_games_Dmaj.wav"
+}

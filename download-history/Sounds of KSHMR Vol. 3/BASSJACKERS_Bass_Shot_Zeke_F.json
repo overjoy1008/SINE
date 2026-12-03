@@ -1,0 +1,33 @@
+{
+  "sample": "BASSJACKERS_Bass_Shot_Zeke_F.wav",
+  "key": "F",
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "bass",
+    "cinematic",
+    "edm",
+    "stabs",
+    "pop",
+    "growl",
+    "kshmr"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=19",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.444,
+  "captured_at": "2026-12-03T08:02:00.791Z",
+  "audio_file": "BASSJACKERS_Bass_Shot_Zeke_F.wav"
+}

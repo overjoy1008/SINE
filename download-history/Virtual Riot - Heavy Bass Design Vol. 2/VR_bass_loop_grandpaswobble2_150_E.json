@@ -1,0 +1,28 @@
+{
+  "sample": "VR_bass_loop_grandpaswobble2_150_E.wav",
+  "key": "E",
+  "bpm": 150,
+  "pack": "Virtual Riot - Heavy Bass Design Vol. 2",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/virtual-riot-heavy-bass-design-vol-2",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "bass",
+    "edm",
+    "tearout dubstep"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "edm",
+    "tearout dubstep"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/likes/samples?page=3",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 6.426,
+  "captured_at": "2026-12-03T07:11:58.384Z",
+  "audio_file": "VR_bass_loop_grandpaswobble2_150_E.wav"
+}

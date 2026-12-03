@@ -1,0 +1,25 @@
+{
+  "sample": "OSS_T2S_100_songstarter_lil_everything_funk_hip_hop_Ebmin.wav",
+  "key": "D# min",
+  "bpm": 100,
+  "pack": "The 2000's",
+  "pack_url": "https://splice.com/sounds/packs/one-stop-shop/the-2000s",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "rnb",
+    "songstarters",
+    "2000s"
+  ],
+  "instruments": [],
+  "genres": [
+    "hip hop",
+    "rnb"
+  ],
+  "duration": "0:19",
+  "source_page": "https://splice.com/sounds/likes/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 19.224,
+  "captured_at": "2026-12-03T05:23:37.014Z",
+  "audio_file": "OSS_T2S_100_songstarter_lil_everything_funk_hip_hop_Ebmin.wav"
+}

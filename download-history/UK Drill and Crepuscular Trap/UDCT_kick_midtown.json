@@ -1,0 +1,32 @@
+{
+  "sample": "UDCT_kick_midtown.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "UK Drill and Crepuscular Trap",
+  "pack_url": "https://splice.com/sounds/packs/komorebi-audio/uk-drill-and-crepuscular-trap",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "kicks",
+    "trap",
+    "grime",
+    "drill",
+    "uk drill"
+  ],
+  "instruments": [
+    "drums",
+    "kicks"
+  ],
+  "genres": [
+    "trap",
+    "grime",
+    "drill",
+    "uk drill"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/likes/samples?page=8",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.366,
+  "captured_at": "2026-12-03T07:37:23.114Z",
+  "audio_file": "UDCT_kick_midtown.wav"
+}

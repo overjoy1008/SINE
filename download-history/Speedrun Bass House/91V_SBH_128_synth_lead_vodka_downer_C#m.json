@@ -1,0 +1,33 @@
+{
+  "sample": "91V_SBH_128_synth_lead_vodka_downer_C#m.wav",
+  "key": "C# min",
+  "bpm": 128,
+  "pack": "Speedrun Bass House",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/speedrun-bass-house",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "fx",
+    "leads",
+    "house",
+    "tech house",
+    "downers",
+    "bass house"
+  ],
+  "instruments": [
+    "synth",
+    "fx",
+    "leads"
+  ],
+  "genres": [
+    "house",
+    "tech house",
+    "bass house"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/likes/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 7.549,
+  "captured_at": "2026-12-03T07:10:06.063Z",
+  "audio_file": "91V_SBH_128_synth_lead_vodka_downer_C#m.wav"
+}

@@ -1,0 +1,32 @@
+{
+  "sample": "TRKTRN_FXLKVII_Clap_One_Shot_Barrel.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "F1LTHY x LUKRATIVE KIT [VOL II]",
+  "pack_url": "https://splice.com/sounds/packs/traktrain/f1lthy-x-lukrative-kit-vol-ii",
+  "sample_type": "one-shot",
+  "tags": [
+    "hip hop",
+    "drums",
+    "claps",
+    "trap",
+    "drill",
+    "drift phonk"
+  ],
+  "instruments": [
+    "drums",
+    "claps"
+  ],
+  "genres": [
+    "hip hop",
+    "trap",
+    "drill",
+    "drift phonk"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/likes/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.131,
+  "captured_at": "2026-12-03T05:23:40.193Z",
+  "audio_file": "TRKTRN_FXLKVII_Clap_One_Shot_Barrel.wav"
+}

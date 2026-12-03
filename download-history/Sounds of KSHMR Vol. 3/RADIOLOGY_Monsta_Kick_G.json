@@ -1,0 +1,31 @@
+{
+  "sample": "RADIOLOGY_Monsta_Kick_G.wav",
+  "key": "G",
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "kicks",
+    "cinematic",
+    "edm",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "drums",
+    "kicks"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=40",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.522,
+  "captured_at": "2026-12-03T08:08:06.913Z",
+  "audio_file": "RADIOLOGY_Monsta_Kick_G.wav"
+}

@@ -1,0 +1,28 @@
+{
+  "sample": "BBL_clap_balls.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Bedroom Beats & Lofi Hip-Hop",
+  "pack_url": "https://splice.com/sounds/packs/capsun-proaudio/cpa-bedroom-beats-lofi-hiphop",
+  "sample_type": "one-shot",
+  "tags": [
+    "hip hop",
+    "drums",
+    "claps",
+    "lo-fi hip hop"
+  ],
+  "instruments": [
+    "drums",
+    "claps"
+  ],
+  "genres": [
+    "hip hop",
+    "lo-fi hip hop"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/likes/samples?page=9",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.261,
+  "captured_at": "2026-12-03T07:37:36.544Z",
+  "audio_file": "BBL_clap_balls.wav"
+}

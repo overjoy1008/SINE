@@ -1,0 +1,26 @@
+{
+  "sample": "MO_MK_130_melody_loop_honesty_Emin.wav",
+  "key": "E min",
+  "bpm": 130,
+  "pack": "Unicorn Time Capsule, a Moore Kismet moment",
+  "pack_url": "https://splice.com/sounds/packs/moment/unicorn-time-capsule-a-moore-kismet-moment",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "edm",
+    "hyperpop"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "edm",
+    "hyperpop"
+  ],
+  "duration": "0:59",
+  "source_page": "https://splice.com/sounds/likes/samples?page=9",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 59.115,
+  "captured_at": "2026-12-03T07:37:54.883Z",
+  "audio_file": "MO_MK_130_melody_loop_honesty_Emin.wav"
+}

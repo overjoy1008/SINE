@@ -1,0 +1,35 @@
+{
+  "sample": "91V_SBH_126_vocal_fx_stutter_dont_stop_D#m.wav",
+  "key": "D# min",
+  "bpm": 126,
+  "pack": "Speedrun Bass House",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/speedrun-bass-house",
+  "sample_type": "loop",
+  "tags": [
+    "fx",
+    "vocals",
+    "house",
+    "tech house",
+    "wet",
+    "riffs",
+    "gated",
+    "post-production",
+    "vocal processing",
+    "bass house"
+  ],
+  "instruments": [
+    "fx",
+    "vocals"
+  ],
+  "genres": [
+    "house",
+    "tech house",
+    "bass house"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/likes/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 7.654,
+  "captured_at": "2026-12-03T07:10:07.381Z",
+  "audio_file": "91V_SBH_126_vocal_fx_stutter_dont_stop_D#m.wav"
+}

@@ -1,0 +1,29 @@
+{
+  "sample": "OS_MT_120_synth_arp_chords_wherefrom_D#m.wav",
+  "key": "D# min",
+  "bpm": 120,
+  "pack": "motive - trap & hip hop",
+  "pack_url": "https://splice.com/sounds/packs/origin-sound/motive-trap-and-hip-hop",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "hip hop",
+    "arp",
+    "chords",
+    "trap"
+  ],
+  "instruments": [
+    "synth",
+    "arp"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/likes/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 16.032,
+  "captured_at": "2026-12-03T07:10:15.767Z",
+  "audio_file": "OS_MT_120_synth_arp_chords_wherefrom_D#m.wav"
+}

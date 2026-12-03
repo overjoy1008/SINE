@@ -1,0 +1,30 @@
+{
+  "sample": "PJ_DH_88_Electric_Piano_Shine_Swingy_Bounce_Cmin.wav",
+  "key": "C min",
+  "bpm": 88,
+  "pack": "Diamond Hues",
+  "pack_url": "https://splice.com/sounds/packs/pelham-junior/diamond-hues",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "jazz",
+    "keys",
+    "electric piano",
+    "future soul"
+  ],
+  "instruments": [
+    "keys",
+    "electric piano"
+  ],
+  "genres": [
+    "hip hop",
+    "jazz",
+    "future soul"
+  ],
+  "duration": "0:44",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 43.677,
+  "captured_at": "2026-12-03T05:22:11.331Z",
+  "audio_file": "PJ_DH_88_Electric_Piano_Shine_Swingy_Bounce_Cmin.wav"
+}

@@ -1,0 +1,30 @@
+{
+  "sample": "KA_LOFI_100_Electric_Guitar_Loop_Chords_Dreamer_Fmaj.wav",
+  "key": "F maj",
+  "bpm": 100,
+  "pack": "Lofi Discovery",
+  "pack_url": "https://splice.com/sounds/packs/komorebi-audio/lofi-discovery",
+  "sample_type": "loop",
+  "tags": [
+    "downtempo",
+    "electric",
+    "chords",
+    "guitar",
+    "electric guitar",
+    "lo-fi hip hop"
+  ],
+  "instruments": [
+    "guitar",
+    "electric guitar"
+  ],
+  "genres": [
+    "downtempo",
+    "lo-fi hip hop"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/likes/samples?page=8",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 9.639,
+  "captured_at": "2026-12-03T07:37:21.054Z",
+  "audio_file": "KA_LOFI_100_Electric_Guitar_Loop_Chords_Dreamer_Fmaj.wav"
+}

@@ -1,0 +1,31 @@
+{
+  "sample": "SO_GA_90_songstarter_geode_hazy_Emaj.wav",
+  "key": "E maj",
+  "bpm": 90,
+  "pack": "Dreamgaze",
+  "pack_url": "https://splice.com/sounds/packs/splice-originals/so_dreamgaze",
+  "sample_type": "loop",
+  "tags": [
+    "guitar",
+    "chords",
+    "melody",
+    "indie electronic",
+    "indie",
+    "shoegaze",
+    "songstarters",
+    "90s"
+  ],
+  "instruments": [
+    "guitar"
+  ],
+  "genres": [
+    "indie electronic",
+    "shoegaze"
+  ],
+  "duration": "0:43",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 42.71,
+  "captured_at": "2026-12-03T05:22:17.788Z",
+  "audio_file": "SO_GA_90_songstarter_geode_hazy_Emaj.wav"
+}

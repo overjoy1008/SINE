@@ -1,0 +1,35 @@
+{
+  "sample": "SS_NEBU_84_kit_02_loop_breath_keys_acoustic_soft_Amaj.wav",
+  "key": "A maj",
+  "bpm": 84,
+  "pack": "Nebula - Ambient Indie Pop",
+  "pack_url": "https://splice.com/sounds/packs/samplestar/nebula-ambient-indie-pop",
+  "sample_type": "loop",
+  "tags": [
+    "ambient",
+    "keys",
+    "piano",
+    "acoustic",
+    "soft",
+    "indie electronic",
+    "indie",
+    "shoegaze",
+    "indie pop"
+  ],
+  "instruments": [
+    "keys",
+    "piano"
+  ],
+  "genres": [
+    "ambient",
+    "indie electronic",
+    "shoegaze",
+    "indie pop"
+  ],
+  "duration": "0:23",
+  "source_page": "https://splice.com/sounds/likes/samples?page=7",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 22.883,
+  "captured_at": "2026-12-03T07:36:37.138Z",
+  "audio_file": "SS_NEBU_84_kit_02_loop_breath_keys_acoustic_soft_Amaj.wav"
+}

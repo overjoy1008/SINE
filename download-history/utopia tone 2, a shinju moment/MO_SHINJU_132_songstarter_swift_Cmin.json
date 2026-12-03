@@ -1,0 +1,28 @@
+{
+  "sample": "MO_SHINJU_132_songstarter_swift_Cmin.wav",
+  "key": "C min",
+  "bpm": 132,
+  "pack": "utopia tone 2, a shinju moment",
+  "pack_url": "https://splice.com/sounds/packs/moment/utopia-tone-2-a-shinju-moment",
+  "sample_type": "loop",
+  "tags": [
+    "trap",
+    "indie electronic",
+    "hyperpop",
+    "songstarters",
+    "botanica",
+    "cloud rap"
+  ],
+  "instruments": [],
+  "genres": [
+    "trap",
+    "indie electronic",
+    "hyperpop"
+  ],
+  "duration": "0:15",
+  "source_page": "https://splice.com/sounds/packs/moment/utopia-tone-2-a-shinju-moment/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 14.576,
+  "captured_at": "2026-12-03T05:16:41.838Z",
+  "audio_file": "MO_SHINJU_132_songstarter_swift_Cmin.wav"
+}

@@ -1,0 +1,29 @@
+{
+  "sample": "OLIVER_disco_drum_loop_115.wav",
+  "key": null,
+  "bpm": 115,
+  "pack": "Oliver: Power Tools Sample Pack",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "grooves",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/likes/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 8.385,
+  "captured_at": "2026-12-03T05:23:27.842Z",
+  "audio_file": "OLIVER_disco_drum_loop_115.wav"
+}

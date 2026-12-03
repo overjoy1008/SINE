@@ -1,0 +1,31 @@
+{
+  "sample": "KSHMR_Hype_Vocal_29_Let_Me_See_Your_Hands_Up_Now_Low.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "vocals",
+    "cinematic",
+    "edm",
+    "low",
+    "pop",
+    "kshmr",
+    "phrases"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=73",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 1.959,
+  "captured_at": "2026-12-03T08:18:28.111Z",
+  "audio_file": "KSHMR_Hype_Vocal_29_Let_Me_See_Your_Hands_Up_Now_Low.wav"
+}

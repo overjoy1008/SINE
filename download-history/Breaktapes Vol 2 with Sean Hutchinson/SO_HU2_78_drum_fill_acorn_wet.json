@@ -1,0 +1,25 @@
+{
+  "sample": "SO_HU2_78_drum_fill_acorn_wet.wav",
+  "key": null,
+  "bpm": 78,
+  "pack": "Breaktapes Vol 2 with Sean Hutchinson",
+  "pack_url": "https://splice.com/sounds/packs/splice-originals/breaktapes-vol-2-with-sean-hutchinson",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "live sounds",
+    "acoustic",
+    "fills",
+    "wet"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/likes/samples?page=6",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 3.109,
+  "captured_at": "2026-12-03T07:34:03.510Z",
+  "audio_file": "SO_HU2_78_drum_fill_acorn_wet.wav"
+}

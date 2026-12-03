@@ -1,0 +1,29 @@
+{
+  "sample": "BS_REAO_fx_glitch_points.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "reathance - aorthal",
+  "pack_url": "https://splice.com/sounds/packs/billegal-sounds/reathance-aorthal",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "edm",
+    "glitch",
+    "idm",
+    "leftfield bass"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "edm",
+    "idm",
+    "leftfield bass"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/vqgc10q8ppjniftoxogp38pkk3g/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 1.802,
+  "captured_at": "2026-12-03T05:19:19.618Z",
+  "audio_file": "BS_REAO_fx_glitch_points.wav"
+}

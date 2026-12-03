@@ -1,0 +1,29 @@
+{
+  "sample": "MWNT_120_pad_distant_Am.wav",
+  "key": "A min",
+  "bpm": 120,
+  "pack": "Mangata Wave and Neo Trap",
+  "pack_url": "https://splice.com/sounds/packs/komorebi-audio/mangata-wave-and-neo-trap",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "pads",
+    "hip hop",
+    "trap",
+    "synthwave"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "hip hop",
+    "trap",
+    "synthwave"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/likes/samples?page=5",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 8.046,
+  "captured_at": "2026-12-03T07:13:34.862Z",
+  "audio_file": "MWNT_120_pad_distant_Am.wav"
+}

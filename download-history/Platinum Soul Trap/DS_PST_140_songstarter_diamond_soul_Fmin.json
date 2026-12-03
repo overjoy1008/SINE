@@ -1,0 +1,26 @@
+{
+  "sample": "DS_PST_140_songstarter_diamond_soul_Fmin.wav",
+  "key": "F min",
+  "bpm": 140,
+  "pack": "Platinum Soul Trap",
+  "pack_url": "https://splice.com/sounds/packs/dropgun-samples/platinum-soul-trap",
+  "sample_type": "loop",
+  "tags": [
+    "soul",
+    "trap",
+    "rnb",
+    "songstarters"
+  ],
+  "instruments": [],
+  "genres": [
+    "soul",
+    "trap",
+    "rnb"
+  ],
+  "duration": "0:27",
+  "source_page": "https://splice.com/sounds/likes/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 27.455,
+  "captured_at": "2026-12-03T07:09:47.649Z",
+  "audio_file": "DS_PST_140_songstarter_diamond_soul_Fmin.wav"
+}

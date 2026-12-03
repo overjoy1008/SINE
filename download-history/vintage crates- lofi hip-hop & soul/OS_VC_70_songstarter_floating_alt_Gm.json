@@ -1,0 +1,27 @@
+{
+  "sample": "OS_VC_70_songstarter_floating_alt_Gm.wav",
+  "key": "G min",
+  "bpm": 70,
+  "pack": "vintage crates- lofi hip-hop & soul",
+  "pack_url": "https://splice.com/sounds/packs/origin-sound/vintage-crates",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "soul",
+    "lo-fi",
+    "lo-fi hip hop",
+    "songstarters"
+  ],
+  "instruments": [],
+  "genres": [
+    "hip hop",
+    "soul",
+    "lo-fi hip hop"
+  ],
+  "duration": "0:27",
+  "source_page": "https://splice.com/sounds/likes/samples?page=6",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 27.456,
+  "captured_at": "2026-12-03T07:33:54.653Z",
+  "audio_file": "OS_VC_70_songstarter_floating_alt_Gm.wav"
+}

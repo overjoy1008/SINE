@@ -1,0 +1,29 @@
+{
+  "sample": "TRKTRN_MC_140_kit_loop_bolan_drums_full_Amin.wav",
+  "key": "A min",
+  "bpm": 140,
+  "pack": "maak - Carnaval",
+  "pack_url": "https://splice.com/sounds/packs/traktrain/maak-carnaval",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "hip hop",
+    "grooves",
+    "trap",
+    "pop"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "hip hop",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:14",
+  "source_page": "https://splice.com/sounds/likes/samples?page=9",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 13.74,
+  "captured_at": "2026-12-03T07:37:56.660Z",
+  "audio_file": "TRKTRN_MC_140_kit_loop_bolan_drums_full_Amin.wav"
+}

@@ -1,0 +1,28 @@
+{
+  "sample": "SO_AU_160_songstarter_guitar_arp_nostalgic_pain_Bmin.wav",
+  "key": "B min",
+  "bpm": 160,
+  "pack": "Aukoustics: Evolving Sounds",
+  "pack_url": "https://splice.com/sounds/packs/splice-originals/so_aukoustics_evolving_sounds",
+  "sample_type": "loop",
+  "tags": [
+    "guitar",
+    "arp",
+    "melody",
+    "pop",
+    "songstarters"
+  ],
+  "instruments": [
+    "guitar",
+    "arp"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:48",
+  "source_page": "https://splice.com/sounds/likes/samples?page=7",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 48.039,
+  "captured_at": "2026-12-03T07:36:27.175Z",
+  "audio_file": "SO_AU_160_songstarter_guitar_arp_nostalgic_pain_Bmin.wav"
+}

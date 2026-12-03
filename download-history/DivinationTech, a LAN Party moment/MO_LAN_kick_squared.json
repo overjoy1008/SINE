@@ -1,0 +1,31 @@
+{
+  "sample": "MO_LAN_kick_squared.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "DivinationTech, a LAN Party moment",
+  "pack_url": "https://splice.com/sounds/packs/moment/divinationtech-a-lan-party-moment",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "kicks",
+    "pop",
+    "indie electronic",
+    "hyperpop",
+    "botanica"
+  ],
+  "instruments": [
+    "drums",
+    "kicks"
+  ],
+  "genres": [
+    "pop",
+    "indie electronic",
+    "hyperpop"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/vqgc10q8ppjniftoxogp38pkk3g/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.235,
+  "captured_at": "2026-12-03T05:19:19.819Z",
+  "audio_file": "MO_LAN_kick_squared.wav"
+}

@@ -1,0 +1,26 @@
+{
+  "sample": "MO_JUK_fx_texture_atmos_lonely_Bmaj.wav",
+  "key": "B maj",
+  "bpm": null,
+  "pack": "In Orbit, a Jukaa moment",
+  "pack_url": "https://splice.com/sounds/packs/moment/in-orbit-a-jukaa-moment",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "atmospheres",
+    "textures",
+    "hyperpop"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "hyperpop"
+  ],
+  "duration": "0:13",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 12.826,
+  "captured_at": "2026-12-03T05:22:58.469Z",
+  "audio_file": "MO_JUK_fx_texture_atmos_lonely_Bmaj.wav"
+}

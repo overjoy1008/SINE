@@ -1,0 +1,29 @@
+{
+  "sample": "OS_LFC2_90_Drum_Loop_12__Full_.wav",
+  "key": null,
+  "bpm": 90,
+  "pack": "Lo-Fi Cuts 2 - Soulful Jazz Beats",
+  "pack_url": "https://splice.com/sounds/packs/origin-sound/lo-fi-cuts-2",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "hip hop",
+    "stripped",
+    "neo soul",
+    "lo-fi hip hop"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "hip hop",
+    "neo soul",
+    "lo-fi hip hop"
+  ],
+  "duration": "0:11",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 10.71,
+  "captured_at": "2026-12-03T05:22:08.411Z",
+  "audio_file": "OS_LFC2_90_Drum_Loop_12__Full_.wav"
+}

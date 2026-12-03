@@ -1,0 +1,26 @@
+{
+  "sample": "RKU_SBS_hat_one_shot_pretty_roll.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Subspace - Drill Trap",
+  "pack_url": "https://splice.com/sounds/packs/renraku/subspace-drill-trap",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "hats",
+    "drill"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "drill"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/likes/samples?page=9",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.34,
+  "captured_at": "2026-12-03T07:37:50.015Z",
+  "audio_file": "RKU_SBS_hat_one_shot_pretty_roll.wav"
+}

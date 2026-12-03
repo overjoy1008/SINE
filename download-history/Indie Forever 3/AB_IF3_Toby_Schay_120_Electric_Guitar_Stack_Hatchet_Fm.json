@@ -1,0 +1,33 @@
+{
+  "sample": "AB_IF3_Toby_Schay_120_Electric_Guitar_Stack_Hatchet_Fm.wav",
+  "key": "F min",
+  "bpm": 120,
+  "pack": "Indie Forever 3",
+  "pack_url": "https://splice.com/sounds/packs/audeobox/indie-forever-3",
+  "sample_type": "loop",
+  "tags": [
+    "electric",
+    "guitar",
+    "electric guitar",
+    "indie electronic",
+    "indie",
+    "indie rock",
+    "indie pop",
+    "melodic stack"
+  ],
+  "instruments": [
+    "guitar",
+    "electric guitar"
+  ],
+  "genres": [
+    "indie electronic",
+    "indie rock",
+    "indie pop"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 16.039,
+  "captured_at": "2026-12-03T05:21:47.949Z",
+  "audio_file": "AB_IF3_Toby_Schay_120_Electric_Guitar_Stack_Hatchet_Fm.wav"
+}

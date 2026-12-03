@@ -1,0 +1,28 @@
+{
+  "sample": "91V_SV_90_vinyl_loop_lose_control_pitched_C#m.wav",
+  "key": "C# min",
+  "bpm": 90,
+  "pack": "Soulmates - Vintage Classics",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/soulmates-vintage-classics",
+  "sample_type": "loop",
+  "tags": [
+    "fx",
+    "hip hop",
+    "soul",
+    "vinyl",
+    "songstarters"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "hip hop",
+    "soul"
+  ],
+  "duration": "0:21",
+  "source_page": "https://splice.com/sounds/likes/samples?page=6",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 21.368,
+  "captured_at": "2026-12-03T07:34:10.230Z",
+  "audio_file": "91V_SV_90_vinyl_loop_lose_control_pitched_C#m.wav"
+}

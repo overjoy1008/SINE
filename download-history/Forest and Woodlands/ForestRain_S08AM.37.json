@@ -1,0 +1,30 @@
+{
+  "sample": "ForestRain_S08AM.37.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Forest and Woodlands",
+  "pack_url": "https://splice.com/sounds/packs/blastwave-fx/bw-forest-and-woodlands",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "cinematic",
+    "ambience",
+    "forest",
+    "rain",
+    "nature",
+    "outdoor",
+    "environment"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "cinematic"
+  ],
+  "duration": "1:51",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 110.76,
+  "captured_at": "2026-12-03T05:22:53.898Z",
+  "audio_file": "ForestRain_S08AM.37.wav"
+}

@@ -1,0 +1,32 @@
+{
+  "sample": "SAK_NOEL_vocal_scream_02.wav",
+  "key": "A# min",
+  "bpm": null,
+  "pack": "Sak Noel Presents the Barnaton Sample Pack",
+  "pack_url": "https://splice.com/sounds/packs/splice/sak-noel",
+  "sample_type": "one-shot",
+  "tags": [
+    "vocals",
+    "edm",
+    "synth",
+    "vocoder",
+    "moombahton",
+    "screams"
+  ],
+  "instruments": [
+    "vocals",
+    "synth",
+    "vocoder",
+    "screams"
+  ],
+  "genres": [
+    "edm",
+    "moombahton"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/likes/samples?page=6",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 1.802,
+  "captured_at": "2026-12-03T07:34:03.279Z",
+  "audio_file": "SAK_NOEL_vocal_scream_02.wav"
+}

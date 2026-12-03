@@ -1,0 +1,25 @@
+{
+  "sample": "SO_EP_90_melodic_stack_sin_agua_noche_Ebmin.wav",
+  "key": "D# min",
+  "bpm": 90,
+  "pack": "El Paisa: Tropical Reggaeton",
+  "pack_url": "https://splice.com/sounds/packs/splice-originals/so_el_paisa_tropical_reggaeton",
+  "sample_type": "loop",
+  "tags": [
+    "music",
+    "chords",
+    "reggaeton",
+    "latin american"
+  ],
+  "instruments": [],
+  "genres": [
+    "reggaeton",
+    "latin american"
+  ],
+  "duration": "0:21",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 21.368,
+  "captured_at": "2026-12-03T05:21:52.022Z",
+  "audio_file": "SO_EP_90_melodic_stack_sin_agua_noche_Ebmin.wav"
+}

@@ -1,0 +1,26 @@
+{
+  "sample": "SNOW_ANGEL_synth_organ_pad_01_grooving_reversed_132_C.wav",
+  "key": "C",
+  "bpm": 132,
+  "pack": "I Am Snow Angel: Dream Pack",
+  "pack_url": "https://splice.com/sounds/packs/splice/i-am-snow-angel-pack",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "pads",
+    "keys",
+    "organ"
+  ],
+  "instruments": [
+    "synth",
+    "keys",
+    "organ"
+  ],
+  "genres": [],
+  "duration": "0:09",
+  "source_page": "https://splice.com/sounds/likes/samples?page=5",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 9.143,
+  "captured_at": "2026-12-03T07:13:26.869Z",
+  "audio_file": "SNOW_ANGEL_synth_organ_pad_01_grooving_reversed_132_C.wav"
+}

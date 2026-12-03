@@ -1,0 +1,29 @@
+{
+  "sample": "DD_BWJAZZ_snare_one_shot_side_stick_medium.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Brad Webb Jazz Grooves",
+  "pack_url": "https://splice.com/sounds/packs/drumdrops/brad-webb-jazz-grooves",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "snares",
+    "live sounds",
+    "acoustic",
+    "jazz",
+    "sidestick"
+  ],
+  "instruments": [
+    "drums",
+    "snares"
+  ],
+  "genres": [
+    "jazz"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/likes/samples?page=8",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 1.123,
+  "captured_at": "2026-12-03T07:37:24.132Z",
+  "audio_file": "DD_BWJAZZ_snare_one_shot_side_stick_medium.wav"
+}

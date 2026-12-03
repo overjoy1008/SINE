@@ -1,0 +1,27 @@
+{
+  "sample": "91V_VHA_vocal_adlib_woah_gritty_belt_rasp_dry_Dm.wav",
+  "key": "D min",
+  "bpm": null,
+  "pack": "Vocal House Anthems",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/vocal-house-anthems-2",
+  "sample_type": "one-shot",
+  "tags": [
+    "vocals",
+    "house",
+    "dry",
+    "adlib",
+    "gritty"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "house"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/likes/samples?page=5",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 5.303,
+  "captured_at": "2026-12-03T07:13:09.997Z",
+  "audio_file": "91V_VHA_vocal_adlib_woah_gritty_belt_rasp_dry_Dm.wav"
+}

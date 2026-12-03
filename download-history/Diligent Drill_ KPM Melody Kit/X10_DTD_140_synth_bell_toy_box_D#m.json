@@ -1,0 +1,31 @@
+{
+  "sample": "X10_DTD_140_synth_bell_toy_box_D#m.wav",
+  "key": "D# min",
+  "bpm": 140,
+  "pack": "Diligent Drill: KPM Melody Kit",
+  "pack_url": "https://splice.com/sounds/packs/x10/diligent-drill-kpm-melody-kit",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "percussion",
+    "bells",
+    "wet",
+    "drill",
+    "uk drill"
+  ],
+  "instruments": [
+    "synth",
+    "percussion",
+    "bells"
+  ],
+  "genres": [
+    "drill",
+    "uk drill"
+  ],
+  "duration": "0:14",
+  "source_page": "https://splice.com/sounds/likes/samples?page=10",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 13.74,
+  "captured_at": "2026-12-03T07:38:35.927Z",
+  "audio_file": "X10_DTD_140_synth_bell_toy_box_D#m.wav"
+}

@@ -1,0 +1,31 @@
+{
+  "sample": "BOS_DSR_125_IllusionOfTime_Synth_Chord_OpenAlt_Dry_A#m.wav",
+  "key": "A# min",
+  "bpm": 125,
+  "pack": "Dennis Sheperd Album Sample Pack",
+  "pack_url": "https://splice.com/sounds/packs/black-octopus/dennis-sheperd-album-sample-pack",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "trance",
+    "arp",
+    "edm",
+    "chords",
+    "dry",
+    "progressive trance"
+  ],
+  "instruments": [
+    "synth",
+    "arp"
+  ],
+  "genres": [
+    "trance",
+    "edm"
+  ],
+  "duration": "0:31",
+  "source_page": "https://splice.com/sounds/likes/samples?page=3",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 30.746,
+  "captured_at": "2026-12-03T07:12:01.995Z",
+  "audio_file": "BOS_DSR_125_IllusionOfTime_Synth_Chord_OpenAlt_Dry_A#m.wav"
+}

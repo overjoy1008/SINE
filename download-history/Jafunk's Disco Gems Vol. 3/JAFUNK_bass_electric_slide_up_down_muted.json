@@ -1,0 +1,27 @@
+{
+  "sample": "JAFUNK_bass_electric_slide_up_down_muted.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Jafunk's Disco Gems Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/splice/jafunks-disco-gems-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "bass",
+    "disco",
+    "muted",
+    "slide",
+    "electric bass"
+  ],
+  "instruments": [
+    "bass"
+  ],
+  "genres": [
+    "disco"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/likes/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 1.306,
+  "captured_at": "2026-12-03T05:23:28.161Z",
+  "audio_file": "JAFUNK_bass_electric_slide_up_down_muted.wav"
+}

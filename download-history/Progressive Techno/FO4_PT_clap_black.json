@@ -1,0 +1,28 @@
+{
+  "sample": "FO4_PT_clap_black.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Progressive Techno",
+  "pack_url": "https://splice.com/sounds/packs/four4/progressive-techno-2",
+  "sample_type": "one-shot",
+  "tags": [
+    "progressive house",
+    "techno",
+    "drums",
+    "claps"
+  ],
+  "instruments": [
+    "drums",
+    "claps"
+  ],
+  "genres": [
+    "progressive house",
+    "techno"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/likes/samples?page=9",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 1.384,
+  "captured_at": "2026-12-03T07:37:35.660Z",
+  "audio_file": "FO4_PT_clap_black.wav"
+}

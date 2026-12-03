@@ -1,0 +1,30 @@
+{
+  "sample": "OS_VV_130_synth_pad_chords_gravity_F#m.wav",
+  "key": "F# min",
+  "bpm": 130,
+  "pack": "VINTAGE VIBES",
+  "pack_url": "https://splice.com/sounds/packs/origin-sound/vintage-vibes",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "pads",
+    "soul",
+    "chords",
+    "rnb",
+    "chillout"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "soul",
+    "rnb",
+    "chillout"
+  ],
+  "duration": "0:15",
+  "source_page": "https://splice.com/sounds/likes/samples?page=6",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 14.811,
+  "captured_at": "2026-12-03T07:34:15.860Z",
+  "audio_file": "OS_VV_130_synth_pad_chords_gravity_F#m.wav"
+}

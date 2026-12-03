@@ -1,0 +1,28 @@
+{
+  "sample": "SS_CY_145_kit_loop_nekter_full_mix_Am.wav",
+  "key": "A min",
+  "bpm": 145,
+  "pack": "Cyber Riddim",
+  "pack_url": "https://splice.com/sounds/packs/samplestar/cyber-riddim",
+  "sample_type": "loop",
+  "tags": [
+    "layered",
+    "future bass",
+    "tearout dubstep",
+    "bass music",
+    "songstarters",
+    "riddim dubstep"
+  ],
+  "instruments": [],
+  "genres": [
+    "future bass",
+    "tearout dubstep",
+    "bass music"
+  ],
+  "duration": "0:43",
+  "source_page": "https://splice.com/sounds/likes/samples?page=3",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 43.076,
+  "captured_at": "2026-12-03T07:12:09.793Z",
+  "audio_file": "SS_CY_145_kit_loop_nekter_full_mix_Am.wav"
+}

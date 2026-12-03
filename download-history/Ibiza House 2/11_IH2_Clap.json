@@ -1,0 +1,26 @@
+{
+  "sample": "11_IH2_Clap.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Ibiza House 2",
+  "pack_url": "https://splice.com/sounds/packs/sample-tools-by-cr2/sample-tools-by-cr2-ibiza-house-2",
+  "sample_type": "one-shot",
+  "tags": [
+    "deep house",
+    "drums",
+    "claps"
+  ],
+  "instruments": [
+    "drums",
+    "claps"
+  ],
+  "genres": [
+    "deep house"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/likes/samples?page=8",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.522,
+  "captured_at": "2026-12-03T07:37:27.664Z",
+  "audio_file": "11_IH2_Clap.wav"
+}

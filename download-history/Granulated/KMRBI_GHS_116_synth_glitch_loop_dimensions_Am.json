@@ -1,0 +1,30 @@
+{
+  "sample": "KMRBI_GHS_116_synth_glitch_loop_dimensions_Am.wav",
+  "key": "A min",
+  "bpm": 116,
+  "pack": "Granulated",
+  "pack_url": "https://splice.com/sounds/packs/komorebi-audio/granulated",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "fx",
+    "glitch",
+    "pop",
+    "granular",
+    "hyperpop"
+  ],
+  "instruments": [
+    "synth",
+    "fx"
+  ],
+  "genres": [
+    "pop",
+    "hyperpop"
+  ],
+  "duration": "0:17",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 16.588,
+  "captured_at": "2026-12-03T05:21:43.606Z",
+  "audio_file": "KMRBI_GHS_116_synth_glitch_loop_dimensions_Am.wav"
+}

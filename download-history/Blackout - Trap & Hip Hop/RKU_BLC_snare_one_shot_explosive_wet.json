@@ -1,0 +1,29 @@
+{
+  "sample": "RKU_BLC_snare_one_shot_explosive_wet.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Blackout - Trap & Hip Hop",
+  "pack_url": "https://splice.com/sounds/packs/renraku/blackout-trap-and-hip-hop",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "snares",
+    "hip hop",
+    "trap",
+    "wet"
+  ],
+  "instruments": [
+    "drums",
+    "snares"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/likes/samples?page=6",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 3.264,
+  "captured_at": "2026-12-03T07:33:53.584Z",
+  "audio_file": "RKU_BLC_snare_one_shot_explosive_wet.wav"
+}

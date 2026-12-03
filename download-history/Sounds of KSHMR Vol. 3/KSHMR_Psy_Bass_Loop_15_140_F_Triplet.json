@@ -1,0 +1,34 @@
+{
+  "sample": "KSHMR_Psy_Bass_Loop_15_140_F_Triplet.wav",
+  "key": "F",
+  "bpm": 140,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "bass",
+    "cinematic",
+    "edm",
+    "psy trance",
+    "pop",
+    "sidechained",
+    "kshmr"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "psy trance",
+    "pop"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=75",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 3.474,
+  "captured_at": "2026-12-03T08:19:28.470Z",
+  "audio_file": "KSHMR_Psy_Bass_Loop_15_140_F_Triplet.wav"
+}

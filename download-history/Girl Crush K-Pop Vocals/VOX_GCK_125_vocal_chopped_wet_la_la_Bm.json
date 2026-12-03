@@ -1,0 +1,34 @@
+{
+  "sample": "VOX_GCK_125_vocal_chopped_wet_la_la_Bm.wav",
+  "key": "B min",
+  "bpm": 125,
+  "pack": "Girl Crush K-Pop Vocals",
+  "pack_url": "https://splice.com/sounds/packs/vox/girl-crush-kpop-vocals",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "hip hop",
+    "female",
+    "wet",
+    "rnb",
+    "pop",
+    "chops",
+    "pitched",
+    "k-pop"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "hip hop",
+    "rnb",
+    "pop",
+    "k-pop"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/likes/samples?page=3",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 7.706,
+  "captured_at": "2026-12-03T07:12:14.116Z",
+  "audio_file": "VOX_GCK_125_vocal_chopped_wet_la_la_Bm.wav"
+}

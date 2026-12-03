@@ -1,0 +1,36 @@
+{
+  "sample": "BOS_OWVA_110_Vocal_Atmosphere_Loop_FullStack_F#m.wav",
+  "key": "F# min",
+  "bpm": 110,
+  "pack": "Dawdio - Otherwordly Vocal Atmospheres",
+  "pack_url": "https://splice.com/sounds/packs/black-octopus/dawdio-otherwordly-vocal-atmospheres",
+  "sample_type": "loop",
+  "tags": [
+    "drum and bass",
+    "synth",
+    "pads",
+    "fx",
+    "vocals",
+    "cinematic",
+    "trance",
+    "atmospheres",
+    "female",
+    "layered"
+  ],
+  "instruments": [
+    "synth",
+    "fx",
+    "vocals"
+  ],
+  "genres": [
+    "drum and bass",
+    "cinematic",
+    "trance"
+  ],
+  "duration": "1:16",
+  "source_page": "https://splice.com/sounds/likes/samples?page=10",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 76.408,
+  "captured_at": "2026-12-03T07:38:38.647Z",
+  "audio_file": "BOS_OWVA_110_Vocal_Atmosphere_Loop_FullStack_F#m.wav"
+}

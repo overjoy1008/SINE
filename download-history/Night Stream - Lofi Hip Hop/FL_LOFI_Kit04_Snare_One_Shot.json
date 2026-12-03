@@ -1,0 +1,30 @@
+{
+  "sample": "FL_LOFI_Kit04_Snare_One_Shot.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Night Stream - Lofi Hip Hop",
+  "pack_url": "https://splice.com/sounds/packs/function-loops/night-stream-lofi-hip-hop",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "snares",
+    "hip hop",
+    "lo-fi hip hop",
+    "boom bap"
+  ],
+  "instruments": [
+    "drums",
+    "snares"
+  ],
+  "genres": [
+    "hip hop",
+    "lo-fi hip hop",
+    "boom bap"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/likes/samples?page=8",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.758,
+  "captured_at": "2026-12-03T07:37:23.904Z",
+  "audio_file": "FL_LOFI_Kit04_Snare_One_Shot.wav"
+}

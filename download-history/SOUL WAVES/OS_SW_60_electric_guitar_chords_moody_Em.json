@@ -1,0 +1,31 @@
+{
+  "sample": "OS_SW_60_electric_guitar_chords_moody_Em.wav",
+  "key": "E min",
+  "bpm": 60,
+  "pack": "SOUL WAVES",
+  "pack_url": "https://splice.com/sounds/packs/origin-sound/soul-waves",
+  "sample_type": "loop",
+  "tags": [
+    "soul",
+    "chords",
+    "trap",
+    "rnb",
+    "guitar",
+    "electric guitar"
+  ],
+  "instruments": [
+    "guitar",
+    "electric guitar"
+  ],
+  "genres": [
+    "soul",
+    "trap",
+    "rnb"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/likes/samples?page=7",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 16.039,
+  "captured_at": "2026-12-03T07:36:26.177Z",
+  "audio_file": "OS_SW_60_electric_guitar_chords_moody_Em.wav"
+}

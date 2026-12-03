@@ -1,0 +1,32 @@
+{
+  "sample": "ZEDD_303_Stache.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "bass",
+    "cinematic",
+    "edm",
+    "pop",
+    "synth",
+    "303",
+    "kshmr"
+  ],
+  "instruments": [
+    "bass",
+    "synth"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=74",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 3.788,
+  "captured_at": "2026-12-03T08:18:56.355Z",
+  "audio_file": "ZEDD_303_Stache.wav"
+}

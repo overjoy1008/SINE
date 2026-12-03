@@ -1,0 +1,26 @@
+{
+  "sample": "VOX_RFD_120_synth_staying_up_all_night_Ebm.wav",
+  "key": "D# min",
+  "bpm": 120,
+  "pack": "Retro Funk & Nu-Disco",
+  "pack_url": "https://splice.com/sounds/packs/vox/retro-funk-and-nu-disco",
+  "sample_type": "loop",
+  "tags": [
+    "funk",
+    "pop",
+    "nu disco",
+    "melodic stack"
+  ],
+  "instruments": [],
+  "genres": [
+    "funk",
+    "pop",
+    "nu disco"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/likes/samples?page=6",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 16.039,
+  "captured_at": "2026-12-03T07:34:10.939Z",
+  "audio_file": "VOX_RFD_120_synth_staying_up_all_night_Ebm.wav"
+}

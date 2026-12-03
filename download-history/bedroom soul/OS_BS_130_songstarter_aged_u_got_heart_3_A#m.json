@@ -1,0 +1,24 @@
+{
+  "sample": "OS_BS_130_songstarter_aged_u_got_heart_3_A#m.wav",
+  "key": "A# min",
+  "bpm": 130,
+  "pack": "bedroom soul. ",
+  "pack_url": "https://splice.com/sounds/packs/origin-sound/bedroom-soul",
+  "sample_type": "loop",
+  "tags": [
+    "soul",
+    "rnb",
+    "songstarters"
+  ],
+  "instruments": [],
+  "genres": [
+    "soul",
+    "rnb"
+  ],
+  "duration": "0:15",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 14.811,
+  "captured_at": "2026-12-03T05:21:52.761Z",
+  "audio_file": "OS_BS_130_songstarter_aged_u_got_heart_3_A#m.wav"
+}

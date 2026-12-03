@@ -1,0 +1,24 @@
+{
+  "sample": "Connector_120_Fmin_OrchestralTexture01.wav",
+  "key": "F min",
+  "bpm": 120,
+  "pack": "Celestial - Organic Texture Loops",
+  "pack_url": "https://splice.com/sounds/packs/modeaudio/celestial-organic-texture-loops",
+  "sample_type": "loop",
+  "tags": [
+    "ambient",
+    "atmospheres",
+    "orchestral",
+    "textures"
+  ],
+  "instruments": [],
+  "genres": [
+    "ambient"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 16.039,
+  "captured_at": "2026-12-03T05:23:05.509Z",
+  "audio_file": "Connector_120_Fmin_OrchestralTexture01.wav"
+}

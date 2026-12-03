@@ -1,0 +1,31 @@
+{
+  "sample": "KSHMR_Middle_East_GTR_Guitar_Ambiance_E_Arabic.wav",
+  "key": "E",
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "strings",
+    "cinematic",
+    "guitar",
+    "edm",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "strings",
+    "guitar"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:37",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=68",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 37.068,
+  "captured_at": "2026-12-03T08:16:44.074Z",
+  "audio_file": "KSHMR_Middle_East_GTR_Guitar_Ambiance_E_Arabic.wav"
+}

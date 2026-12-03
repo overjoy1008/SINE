@@ -1,0 +1,32 @@
+{
+  "sample": "SO_HC_clap_masacre_virtual_thick.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Helado - Caribbean Rhythm",
+  "pack_url": "https://splice.com/sounds/packs/splice-originals/so_helado_caribbean_rhythm",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "claps",
+    "dancehall",
+    "caribbean",
+    "reggaeton",
+    "latin american"
+  ],
+  "instruments": [
+    "drums",
+    "claps"
+  ],
+  "genres": [
+    "dancehall",
+    "caribbean",
+    "reggaeton",
+    "latin american"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/likes/samples?page=9",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.627,
+  "captured_at": "2026-12-03T07:37:36.790Z",
+  "audio_file": "SO_HC_clap_masacre_virtual_thick.wav"
+}

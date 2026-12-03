@@ -1,0 +1,28 @@
+{
+  "sample": "MO_SKRRT_142_synth_loop_id_stack_Amaj.wav",
+  "key": "A maj",
+  "bpm": 142,
+  "pack": "Splinter Fragments, a Yung Skrrt Moment",
+  "pack_url": "https://splice.com/sounds/packs/moment/splinter-fragments-a-yung-skrrt-moment",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "rnb",
+    "layered",
+    "hyperpop",
+    "melodic stack"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "rnb",
+    "hyperpop"
+  ],
+  "duration": "0:15",
+  "source_page": "https://splice.com/sounds/likes/samples?page=3",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 15.255,
+  "captured_at": "2026-12-03T07:12:04.369Z",
+  "audio_file": "MO_SKRRT_142_synth_loop_id_stack_Amaj.wav"
+}

@@ -1,0 +1,29 @@
+{
+  "sample": "AB_IF3_Toby_Schay_Synth_Wash_One_Shot_Touch_D#.wav",
+  "key": "D#",
+  "bpm": null,
+  "pack": "Indie Forever 3",
+  "pack_url": "https://splice.com/sounds/packs/audeobox/indie-forever-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "indie electronic",
+    "indie",
+    "indie rock",
+    "indie pop"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "indie electronic",
+    "indie rock",
+    "indie pop"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 8.046,
+  "captured_at": "2026-12-03T05:21:44.123Z",
+  "audio_file": "AB_IF3_Toby_Schay_Synth_Wash_One_Shot_Touch_D#.wav"
+}

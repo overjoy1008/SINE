@@ -1,0 +1,25 @@
+{
+  "sample": "HOSN_Braam_One_Shot_18_D.wav",
+  "key": "D",
+  "bpm": null,
+  "pack": "Nemesis - War of the Gods",
+  "pack_url": "https://splice.com/sounds/packs/production-master/production-master-nemesis-war-of-the-gods",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "cinematic",
+    "atmospheres"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "cinematic"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 8.072,
+  "captured_at": "2026-12-03T05:22:58.900Z",
+  "audio_file": "HOSN_Braam_One_Shot_18_D.wav"
+}

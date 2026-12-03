@@ -1,0 +1,32 @@
+{
+  "sample": "KSHMR_Hip_Hop_Drum_Loop_02_85.wav",
+  "key": null,
+  "bpm": 85,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "cinematic",
+    "hip hop",
+    "grooves",
+    "edm",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "cinematic",
+    "hip hop",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=58",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 5.695,
+  "captured_at": "2026-12-03T08:13:37.073Z",
+  "audio_file": "KSHMR_Hip_Hop_Drum_Loop_02_85.wav"
+}

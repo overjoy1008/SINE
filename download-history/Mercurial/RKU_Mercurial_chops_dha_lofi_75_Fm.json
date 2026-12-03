@@ -1,0 +1,26 @@
+{
+  "sample": "RKU_Mercurial_chops_dha_lofi_75_Fm.wav",
+  "key": "F min",
+  "bpm": 75,
+  "pack": "Mercurial",
+  "pack_url": "https://splice.com/sounds/packs/renraku/mercurial",
+  "sample_type": "loop",
+  "tags": [
+    "trap",
+    "layered",
+    "chops",
+    "drill",
+    "resampled"
+  ],
+  "instruments": [],
+  "genres": [
+    "trap",
+    "drill"
+  ],
+  "duration": "0:13",
+  "source_page": "https://splice.com/sounds/likes/samples?page=6",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 12.826,
+  "captured_at": "2026-12-03T07:33:52.808Z",
+  "audio_file": "RKU_Mercurial_chops_dha_lofi_75_Fm.wav"
+}

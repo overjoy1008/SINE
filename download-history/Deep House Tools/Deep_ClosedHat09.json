@@ -1,0 +1,33 @@
+{
+  "sample": "Deep_ClosedHat09.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Deep House Tools",
+  "pack_url": "https://splice.com/sounds/packs/prime-loops/deep-house-tools",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "hats",
+    "deep house",
+    "house",
+    "tech house",
+    "disco",
+    "closed"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "deep house",
+    "house",
+    "tech house",
+    "disco"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/likes/samples?page=8",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.287,
+  "captured_at": "2026-12-03T07:37:22.048Z",
+  "audio_file": "Deep_ClosedHat09.wav"
+}

@@ -1,0 +1,31 @@
+{
+  "sample": "MRBLACK_Top_Kick_.wav",
+  "key": null,
+  "bpm": 128,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "kicks",
+    "cinematic",
+    "edm",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "drums",
+    "kicks"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=43",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 7.549,
+  "captured_at": "2026-12-03T08:09:02.571Z",
+  "audio_file": "MRBLACK_Top_Kick_.wav"
+}

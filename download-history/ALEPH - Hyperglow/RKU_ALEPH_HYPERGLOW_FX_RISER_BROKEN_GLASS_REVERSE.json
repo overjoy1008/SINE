@@ -1,0 +1,31 @@
+{
+  "sample": "RKU_ALEPH_HYPERGLOW_FX_RISER_BROKEN_GLASS_REVERSE.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "ALEPH - Hyperglow",
+  "pack_url": "https://splice.com/sounds/packs/renraku/aleph-hyperglow",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "reverse",
+    "edm",
+    "risers",
+    "idm",
+    "foley",
+    "leftfield bass"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "edm",
+    "idm",
+    "leftfield bass"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/vqgc10q8ppjniftoxogp38pkk3g/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 9.9,
+  "captured_at": "2026-12-03T05:19:15.470Z",
+  "audio_file": "RKU_ALEPH_HYPERGLOW_FX_RISER_BROKEN_GLASS_REVERSE.wav"
+}

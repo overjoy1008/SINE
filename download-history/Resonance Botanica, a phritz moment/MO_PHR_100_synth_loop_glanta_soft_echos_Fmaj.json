@@ -1,0 +1,33 @@
+{
+  "sample": "MO_PHR_100_synth_loop_glanta_soft_echos_Fmaj.wav",
+  "key": "F maj",
+  "bpm": 100,
+  "pack": "Resonance Botanica, a phritz moment",
+  "pack_url": "https://splice.com/sounds/packs/moment/resonance-botanica-a-phritz-moment",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "arp",
+    "plucks",
+    "delay",
+    "soft",
+    "indie electronic",
+    "hyperpop",
+    "botanica"
+  ],
+  "instruments": [
+    "synth",
+    "arp",
+    "plucks"
+  ],
+  "genres": [
+    "indie electronic",
+    "hyperpop"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/likes/samples?page=8",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 9.624,
+  "captured_at": "2026-12-03T07:37:09.950Z",
+  "audio_file": "MO_PHR_100_synth_loop_glanta_soft_echos_Fmaj.wav"
+}

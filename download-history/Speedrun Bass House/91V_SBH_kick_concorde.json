@@ -1,0 +1,30 @@
+{
+  "sample": "91V_SBH_kick_concorde.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Speedrun Bass House",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/speedrun-bass-house",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "kicks",
+    "house",
+    "tech house",
+    "bass house"
+  ],
+  "instruments": [
+    "drums",
+    "kicks"
+  ],
+  "genres": [
+    "house",
+    "tech house",
+    "bass house"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/likes/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.34,
+  "captured_at": "2026-12-03T07:10:07.139Z",
+  "audio_file": "91V_SBH_kick_concorde.wav"
+}

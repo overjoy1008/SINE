@@ -1,0 +1,29 @@
+{
+  "sample": "arb_60_guitar_loop_oaf_full_Cmaj.wav",
+  "key": "C maj",
+  "bpm": 60,
+  "pack": "Alternative R&B",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/sm-alternative-rnb",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "guitar",
+    "electric",
+    "rnb",
+    "neo soul"
+  ],
+  "instruments": [
+    "guitar"
+  ],
+  "genres": [
+    "hip hop",
+    "rnb",
+    "neo soul"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/likes/samples?page=5",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 16.039,
+  "captured_at": "2026-12-03T07:13:19.916Z",
+  "audio_file": "arb_60_guitar_loop_oaf_full_Cmaj.wav"
+}

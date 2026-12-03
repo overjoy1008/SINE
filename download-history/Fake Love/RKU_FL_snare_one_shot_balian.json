@@ -1,0 +1,28 @@
+{
+  "sample": "RKU_FL_snare_one_shot_balian.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Fake Love",
+  "pack_url": "https://splice.com/sounds/packs/renraku/fake-love",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "snares",
+    "rnb",
+    "pop"
+  ],
+  "instruments": [
+    "drums",
+    "snares"
+  ],
+  "genres": [
+    "rnb",
+    "pop"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/likes/samples?page=8",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 1.149,
+  "captured_at": "2026-12-03T07:37:26.480Z",
+  "audio_file": "RKU_FL_snare_one_shot_balian.wav"
+}

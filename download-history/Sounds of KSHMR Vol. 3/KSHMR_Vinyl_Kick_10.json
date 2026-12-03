@@ -1,0 +1,34 @@
+{
+  "sample": "KSHMR_Vinyl_Kick_10.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "kicks",
+    "fx",
+    "cinematic",
+    "edm",
+    "vinyl",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "drums",
+    "kicks",
+    "fx"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=66",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.627,
+  "captured_at": "2026-12-03T08:16:16.702Z",
+  "audio_file": "KSHMR_Vinyl_Kick_10.wav"
+}

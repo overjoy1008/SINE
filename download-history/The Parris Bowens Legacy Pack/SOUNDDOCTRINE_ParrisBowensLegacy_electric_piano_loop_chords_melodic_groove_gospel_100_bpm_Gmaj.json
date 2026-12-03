@@ -1,0 +1,28 @@
+{
+  "sample": "SOUNDDOCTRINE_ParrisBowensLegacy_electric_piano_loop_chords_melodic_groove_gospel_100_bpm_Gmaj.wav",
+  "key": "G maj",
+  "bpm": 100,
+  "pack": "The Parris Bowens Legacy Pack",
+  "pack_url": "https://splice.com/sounds/packs/sound-doctrine/the-parris-bowens-legacy-pack",
+  "sample_type": "loop",
+  "tags": [
+    "live sounds",
+    "chords",
+    "keys",
+    "electric piano",
+    "gospel"
+  ],
+  "instruments": [
+    "keys",
+    "electric piano"
+  ],
+  "genres": [
+    "gospel"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/likes/samples?page=9",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 9.639,
+  "captured_at": "2026-12-03T07:37:41.441Z",
+  "audio_file": "SOUNDDOCTRINE_ParrisBowensLegacy_electric_piano_loop_chords_melodic_groove_gospel_100_bpm_Gmaj.wav"
+}

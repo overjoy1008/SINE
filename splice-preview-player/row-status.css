@@ -1,0 +1,46 @@
+#asset-list-sample .sine-save-status {
+  box-sizing: border-box;
+  display: inline-grid;
+  flex: 0 0 20px;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border: 1px solid #727278;
+  margin-inline-start: 3px;
+  color: #c3c3c8;
+  vertical-align: middle;
+}
+
+#asset-list-sample .sine-save-status::before {
+  content: "";
+  width: 8px;
+  height: 1px;
+  background: currentColor;
+}
+
+#asset-list-sample .sine-save-status[data-state="new"] {
+  border-color: #a36565;
+  color: #ffaaaa;
+}
+
+#asset-list-sample .sine-save-status[data-state="new"]::before {
+  width: 6px;
+  height: 6px;
+  background: transparent;
+  border: 1px solid currentColor;
+}
+
+#asset-list-sample .sine-save-status[data-state="saved"] {
+  border-color: #a22e2e;
+  background: #491515;
+  color: #fff;
+}
+
+#asset-list-sample .sine-save-status[data-state="saved"]::before {
+  width: 6px;
+  height: 9px;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  background: transparent;
+  transform: translateY(-1px) rotate(45deg);
+}

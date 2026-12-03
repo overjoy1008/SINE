@@ -1,0 +1,33 @@
+{
+  "sample": "MO_AP_122_vocal_loop_sky_blushing_F#maj.wav",
+  "key": "F# maj",
+  "bpm": 122,
+  "pack": "Lakeshore Afterimage, an Alexander Panos moment",
+  "pack_url": "https://splice.com/sounds/packs/moment/lakeshore-afterimage-an-alexander-panos-moment",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "synth",
+    "vocoder",
+    "idm",
+    "chops",
+    "processed",
+    "indie electronic",
+    "botanica"
+  ],
+  "instruments": [
+    "vocals",
+    "synth",
+    "vocoder"
+  ],
+  "genres": [
+    "idm",
+    "indie electronic"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/vqgc10q8ppjniftoxogp38pkk3g/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 15.778,
+  "captured_at": "2026-12-03T05:19:11.303Z",
+  "audio_file": "MO_AP_122_vocal_loop_sky_blushing_F#maj.wav"
+}

@@ -1,0 +1,28 @@
+{
+  "sample": "nw_nocturnal_130_synth_loop_snowing_at_sunrise_Em.wav",
+  "key": "E min",
+  "bpm": 130,
+  "pack": "Nocturnal: Trap Melodics",
+  "pack_url": "https://splice.com/sounds/packs/nu-wav/nocturnal-trap-melodics",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "trap",
+    "layered",
+    "lo-fi hip hop",
+    "melodic stack"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "trap",
+    "lo-fi hip hop"
+  ],
+  "duration": "0:30",
+  "source_page": "https://splice.com/sounds/likes/samples?page=5",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 29.568,
+  "captured_at": "2026-12-03T07:13:25.504Z",
+  "audio_file": "nw_nocturnal_130_synth_loop_snowing_at_sunrise_Em.wav"
+}

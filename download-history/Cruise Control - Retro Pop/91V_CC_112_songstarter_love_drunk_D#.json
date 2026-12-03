@@ -1,0 +1,28 @@
+{
+  "sample": "91V_CC_112_songstarter_love_drunk_D#.wav",
+  "key": "D#",
+  "bpm": 112,
+  "pack": "Cruise Control - Retro Pop",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/cruise-control-retro-pop",
+  "sample_type": "loop",
+  "tags": [
+    "pop",
+    "synthwave",
+    "synth-pop",
+    "songstarters",
+    "dream pop"
+  ],
+  "instruments": [],
+  "genres": [
+    "pop",
+    "synthwave",
+    "synth-pop",
+    "dream pop"
+  ],
+  "duration": "0:17",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 17.189,
+  "captured_at": "2026-12-03T05:20:39.029Z",
+  "audio_file": "91V_CC_112_songstarter_love_drunk_D#.wav"
+}

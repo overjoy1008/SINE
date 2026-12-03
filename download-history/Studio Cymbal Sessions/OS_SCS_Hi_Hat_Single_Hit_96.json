@@ -1,0 +1,35 @@
+{
+  "sample": "OS_SCS_Hi_Hat_Single_Hit_96.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Studio Cymbal Sessions",
+  "pack_url": "https://splice.com/sounds/packs/origin-sound/origin-sound-studio-cymbal-sessions",
+  "sample_type": "one-shot",
+  "tags": [
+    "drum and bass",
+    "drums",
+    "hats",
+    "live sounds",
+    "downtempo",
+    "hip hop",
+    "jazz",
+    "rnb"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "drum and bass",
+    "downtempo",
+    "hip hop",
+    "jazz",
+    "rnb"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/likes/samples?page=8",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.341,
+  "captured_at": "2026-12-03T07:37:19.674Z",
+  "audio_file": "OS_SCS_Hi_Hat_Single_Hit_96.wav"
+}

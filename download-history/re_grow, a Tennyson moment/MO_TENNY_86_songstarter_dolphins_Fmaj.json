@@ -1,0 +1,27 @@
+{
+  "sample": "MO_TENNY_86_songstarter_dolphins_Fmaj.wav",
+  "key": "F maj",
+  "bpm": 86,
+  "pack": "re:grow, a Tennyson moment",
+  "pack_url": "https://splice.com/sounds/packs/moment/re-grow-a-tennyson-moment",
+  "sample_type": "loop",
+  "tags": [
+    "indie electronic",
+    "hyperpop",
+    "songstarters",
+    "botanica",
+    "bedroom pop"
+  ],
+  "instruments": [],
+  "genres": [
+    "indie electronic",
+    "hyperpop",
+    "bedroom pop"
+  ],
+  "duration": "0:11",
+  "source_page": "https://splice.com/sounds/likes/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 11.207,
+  "captured_at": "2026-12-03T05:23:28.656Z",
+  "audio_file": "MO_TENNY_86_songstarter_dolphins_Fmaj.wav"
+}

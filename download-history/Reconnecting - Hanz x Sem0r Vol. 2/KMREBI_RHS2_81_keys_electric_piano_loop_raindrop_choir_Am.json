@@ -1,0 +1,28 @@
+{
+  "sample": "KMREBI_RHS2_81_keys_electric_piano_loop_raindrop_choir_Am.wav",
+  "key": "A min",
+  "bpm": 81,
+  "pack": "Reconnecting - Hanz x Sem0r Vol. 2",
+  "pack_url": "https://splice.com/sounds/packs/komorebi-audio/reconnecting-hanz-x-sem0r-vol-2",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "trap",
+    "rnb",
+    "lo-fi hip hop",
+    "melodic stack"
+  ],
+  "instruments": [],
+  "genres": [
+    "hip hop",
+    "trap",
+    "rnb",
+    "lo-fi hip hop"
+  ],
+  "duration": "0:24",
+  "source_page": "https://splice.com/sounds/likes/samples?page=9",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 23.745,
+  "captured_at": "2026-12-03T07:37:42.320Z",
+  "audio_file": "KMREBI_RHS2_81_keys_electric_piano_loop_raindrop_choir_Am.wav"
+}

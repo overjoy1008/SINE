@@ -1,0 +1,29 @@
+{
+  "sample": "KSHMR_India_MX_Santoor_Dance_118_Cm.wav",
+  "key": "C min",
+  "bpm": 118,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "music",
+    "cinematic",
+    "edm",
+    "indian",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [],
+  "genres": [
+    "cinematic",
+    "edm",
+    "indian",
+    "pop"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=51",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 16.3,
+  "captured_at": "2026-12-03T08:11:17.087Z",
+  "audio_file": "KSHMR_India_MX_Santoor_Dance_118_Cm.wav"
+}

@@ -1,0 +1,31 @@
+{
+  "sample": "SDT_LAL_85_piano_chords_gospel_good_Emin.wav",
+  "key": "E min",
+  "bpm": 85,
+  "pack": "The Life in Love Pack",
+  "pack_url": "https://splice.com/sounds/packs/sound-doctrine/the-life-in-love-pack",
+  "sample_type": "loop",
+  "tags": [
+    "keys",
+    "piano",
+    "soul",
+    "chords",
+    "rnb",
+    "gospel"
+  ],
+  "instruments": [
+    "keys",
+    "piano"
+  ],
+  "genres": [
+    "soul",
+    "rnb",
+    "gospel"
+  ],
+  "duration": "0:23",
+  "source_page": "https://splice.com/sounds/likes/samples?page=8",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 22.622,
+  "captured_at": "2026-12-03T07:37:13.936Z",
+  "audio_file": "SDT_LAL_85_piano_chords_gospel_good_Emin.wav"
+}

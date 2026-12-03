@@ -1,0 +1,35 @@
+{
+  "sample": "st2_vocal_one_shot_cut1_F#.wav",
+  "key": "F#",
+  "bpm": null,
+  "pack": "Soulful Trap 2",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/sm223-soulful-trap-2",
+  "sample_type": "one-shot",
+  "tags": [
+    "vocals",
+    "hip hop",
+    "soul",
+    "female",
+    "trap",
+    "rnb",
+    "chops",
+    "pitched",
+    "neo soul"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "hip hop",
+    "soul",
+    "trap",
+    "rnb",
+    "neo soul"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/likes/samples?page=4",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.496,
+  "captured_at": "2026-12-03T07:12:46.800Z",
+  "audio_file": "st2_vocal_one_shot_cut1_F#.wav"
+}

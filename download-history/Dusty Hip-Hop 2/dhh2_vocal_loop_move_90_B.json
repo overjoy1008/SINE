@@ -1,0 +1,35 @@
+{
+  "sample": "dhh2_vocal_loop_move_90_B.wav",
+  "key": "B",
+  "bpm": 90,
+  "pack": "Dusty Hip-Hop 2",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/dusty-hip-hop-2",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "hip hop",
+    "soul",
+    "female",
+    "funk",
+    "chops",
+    "processed",
+    "lo-fi hip hop",
+    "boom bap"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "hip hop",
+    "soul",
+    "funk",
+    "lo-fi hip hop",
+    "boom bap"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/likes/samples?page=4",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 5.381,
+  "captured_at": "2026-12-03T07:12:47.265Z",
+  "audio_file": "dhh2_vocal_loop_move_90_B.wav"
+}

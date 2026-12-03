@@ -1,0 +1,28 @@
+{
+  "sample": "gh_bs100_whomp_Em.wav",
+  "key": "E min",
+  "bpm": 100,
+  "pack": "Glitch Hop",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/glitch-hop-3",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "bass",
+    "glitch hop",
+    "tearout dubstep"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "glitch hop",
+    "tearout dubstep"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/likes/samples?page=3",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 4.833,
+  "captured_at": "2026-12-03T07:12:03.836Z",
+  "audio_file": "gh_bs100_whomp_Em.wav"
+}

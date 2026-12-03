@@ -1,0 +1,24 @@
+{
+  "sample": "DS_SFR_130_Loop_Songstarter_Forever_G#min.wav",
+  "key": "G# min",
+  "bpm": 130,
+  "pack": "Sagan Future Rave",
+  "pack_url": "https://splice.com/sounds/packs/dropgun-samples/sagan-future-rave",
+  "sample_type": "loop",
+  "tags": [
+    "music",
+    "edm",
+    "rave"
+  ],
+  "instruments": [],
+  "genres": [
+    "edm",
+    "rave"
+  ],
+  "duration": "0:33",
+  "source_page": "https://splice.com/sounds/likes/samples?page=5",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 33.28,
+  "captured_at": "2026-12-03T07:13:33.200Z",
+  "audio_file": "DS_SFR_130_Loop_Songstarter_Forever_G#min.wav"
+}

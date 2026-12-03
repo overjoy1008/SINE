@@ -1,0 +1,28 @@
+{
+  "sample": "FO4_EGH_clap_high_grab.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Electric Garage House",
+  "pack_url": "https://splice.com/sounds/packs/four4/electric-garage-house",
+  "sample_type": "one-shot",
+  "tags": [
+    "house",
+    "drums",
+    "claps",
+    "uk garage"
+  ],
+  "instruments": [
+    "drums",
+    "claps"
+  ],
+  "genres": [
+    "house",
+    "uk garage"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/likes/samples?page=8",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.183,
+  "captured_at": "2026-12-03T07:37:27.280Z",
+  "audio_file": "FO4_EGH_clap_high_grab.wav"
+}

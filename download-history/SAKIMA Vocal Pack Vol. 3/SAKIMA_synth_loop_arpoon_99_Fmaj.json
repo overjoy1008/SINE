@@ -1,0 +1,26 @@
+{
+  "sample": "SAKIMA_synth_loop_arpoon_99_Fmaj.wav",
+  "key": "F maj",
+  "bpm": 99,
+  "pack": "SAKIMA Vocal Pack Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/splice/sakima-vol-3-pack",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "leads",
+    "pop"
+  ],
+  "instruments": [
+    "synth",
+    "leads"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/likes/samples?page=8",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 9.744,
+  "captured_at": "2026-12-03T07:37:08.684Z",
+  "audio_file": "SAKIMA_synth_loop_arpoon_99_Fmaj.wav"
+}

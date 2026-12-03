@@ -1,0 +1,31 @@
+{
+  "sample": "KRANE_bass_808_fuzz_top_layer_C.wav",
+  "key": "C",
+  "bpm": null,
+  "pack": "KRANE Samples Vol. 5",
+  "pack_url": "https://splice.com/sounds/packs/splice/krane-samples-vol-5",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "bass",
+    "tops",
+    "808",
+    "future bass",
+    "trap edm"
+  ],
+  "instruments": [
+    "synth",
+    "bass",
+    "808"
+  ],
+  "genres": [
+    "future bass",
+    "trap edm"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/likes/samples?page=3",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 4.728,
+  "captured_at": "2026-12-03T07:12:12.107Z",
+  "audio_file": "KRANE_bass_808_fuzz_top_layer_C.wav"
+}

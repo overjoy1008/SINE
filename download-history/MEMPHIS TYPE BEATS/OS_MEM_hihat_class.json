@@ -1,0 +1,29 @@
+{
+  "sample": "OS_MEM_hihat_class.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "MEMPHIS TYPE BEATS",
+  "pack_url": "https://splice.com/sounds/packs/origin-sound/memphis-type-beats",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "hats",
+    "hip hop",
+    "trap",
+    "close"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/likes/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.072,
+  "captured_at": "2026-12-03T07:09:41.384Z",
+  "audio_file": "OS_MEM_hihat_class.wav"
+}

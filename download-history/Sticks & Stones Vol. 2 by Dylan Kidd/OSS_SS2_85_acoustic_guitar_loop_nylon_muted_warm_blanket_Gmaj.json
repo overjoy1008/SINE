@@ -1,0 +1,33 @@
+{
+  "sample": "OSS_SS2_85_acoustic_guitar_loop_nylon_muted_warm_blanket_Gmaj.wav",
+  "key": "G maj",
+  "bpm": 85,
+  "pack": "Sticks & Stones Vol. 2 by Dylan Kidd",
+  "pack_url": "https://splice.com/sounds/packs/one-stop-shop/sticks-and-stones-vol-2-by-dylan-kidd",
+  "sample_type": "loop",
+  "tags": [
+    "acoustic",
+    "guitar",
+    "folk",
+    "rnb",
+    "pop",
+    "muted",
+    "indie",
+    "indie pop"
+  ],
+  "instruments": [
+    "guitar"
+  ],
+  "genres": [
+    "folk",
+    "rnb",
+    "pop",
+    "indie pop"
+  ],
+  "duration": "0:23",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 22.632,
+  "captured_at": "2026-12-03T05:22:19.462Z",
+  "audio_file": "OSS_SS2_85_acoustic_guitar_loop_nylon_muted_warm_blanket_Gmaj.wav"
+}

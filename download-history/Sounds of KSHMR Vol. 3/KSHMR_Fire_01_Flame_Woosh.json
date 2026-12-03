@@ -1,0 +1,30 @@
+{
+  "sample": "KSHMR_Fire_01_Flame_Woosh.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "cinematic",
+    "edm",
+    "pop",
+    "kshmr",
+    "outdoor"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 1.62,
+  "captured_at": "2026-12-03T07:39:51.045Z",
+  "audio_file": "KSHMR_Fire_01_Flame_Woosh.wav"
+}

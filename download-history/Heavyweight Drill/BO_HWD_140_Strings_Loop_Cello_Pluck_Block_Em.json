@@ -1,0 +1,33 @@
+{
+  "sample": "BO_HWD_140_Strings_Loop_Cello_Pluck_Block_Em.wav",
+  "key": "E min",
+  "bpm": 140,
+  "pack": "Heavyweight Drill",
+  "pack_url": "https://splice.com/sounds/packs/black-octopus/heavyweight-drill",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "strings",
+    "cello",
+    "orchestral",
+    "plucks",
+    "drill",
+    "uk drill"
+  ],
+  "instruments": [
+    "synth",
+    "strings",
+    "cello",
+    "plucks"
+  ],
+  "genres": [
+    "drill",
+    "uk drill"
+  ],
+  "duration": "0:14",
+  "source_page": "https://splice.com/sounds/likes/samples?page=9",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 13.74,
+  "captured_at": "2026-12-03T07:37:46.702Z",
+  "audio_file": "BO_HWD_140_Strings_Loop_Cello_Pluck_Block_Em.wav"
+}

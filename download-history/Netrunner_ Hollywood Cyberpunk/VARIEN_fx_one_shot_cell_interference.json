@@ -1,0 +1,25 @@
+{
+  "sample": "VARIEN_fx_one_shot_cell_interference.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Netrunner: Hollywood Cyberpunk",
+  "pack_url": "https://splice.com/sounds/packs/splice/netrunner-varien-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "cinematic",
+    "textures"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "cinematic"
+  ],
+  "duration": "0:21",
+  "source_page": "https://splice.com/sounds/likes/samples?page=3",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 21.368,
+  "captured_at": "2026-12-03T07:12:08.454Z",
+  "audio_file": "VARIEN_fx_one_shot_cell_interference.wav"
+}

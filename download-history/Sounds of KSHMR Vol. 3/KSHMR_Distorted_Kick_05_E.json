@@ -1,0 +1,32 @@
+{
+  "sample": "KSHMR_Distorted_Kick_05_E.wav",
+  "key": "E",
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "kicks",
+    "cinematic",
+    "edm",
+    "distorted",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "drums",
+    "kicks"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=45",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.47,
+  "captured_at": "2026-12-03T08:09:27.131Z",
+  "audio_file": "KSHMR_Distorted_Kick_05_E.wav"
+}

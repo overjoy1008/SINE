@@ -1,0 +1,28 @@
+{
+  "sample": "VOX_SSF_120_vocal_filtered_never_leave_radio_Cm.wav",
+  "key": "C min",
+  "bpm": 120,
+  "pack": "Solace: Soulful Vocal Flows",
+  "pack_url": "https://splice.com/sounds/packs/vox/solace-soulful-vocal-flows",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "female",
+    "rnb",
+    "filtered",
+    "neo soul"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "rnb",
+    "neo soul"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/likes/samples?page=6",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 16.039,
+  "captured_at": "2026-12-03T07:33:58.181Z",
+  "audio_file": "VOX_SSF_120_vocal_filtered_never_leave_radio_Cm.wav"
+}

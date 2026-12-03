@@ -1,0 +1,32 @@
+{
+  "sample": "MO_PHR_132_percussion_loop_randomized_foley.wav",
+  "key": null,
+  "bpm": 132,
+  "pack": "Resonance Botanica, a phritz moment",
+  "pack_url": "https://splice.com/sounds/packs/moment/resonance-botanica-a-phritz-moment",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "fx",
+    "glass",
+    "metallic",
+    "foley",
+    "indie electronic",
+    "hyperpop",
+    "botanica"
+  ],
+  "instruments": [
+    "percussion",
+    "fx"
+  ],
+  "genres": [
+    "indie electronic",
+    "hyperpop"
+  ],
+  "duration": "0:15",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/vqgc10q8ppjniftoxogp38pkk3g/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 14.576,
+  "captured_at": "2026-12-03T05:19:25.421Z",
+  "audio_file": "MO_PHR_132_percussion_loop_randomized_foley.wav"
+}

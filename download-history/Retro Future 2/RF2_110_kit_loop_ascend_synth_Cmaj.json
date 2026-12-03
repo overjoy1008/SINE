@@ -1,0 +1,27 @@
+{
+  "sample": "RF2_110_kit_loop_ascend_synth_Cmaj.wav",
+  "key": "C maj",
+  "bpm": 110,
+  "pack": "Retro Future 2",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/retro-future-2",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "pads",
+    "synthwave",
+    "synth-pop"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "synthwave",
+    "synth-pop"
+  ],
+  "duration": "0:17",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 17.502,
+  "captured_at": "2026-12-03T05:21:54.164Z",
+  "audio_file": "RF2_110_kit_loop_ascend_synth_Cmaj.wav"
+}

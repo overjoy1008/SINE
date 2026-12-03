@@ -1,0 +1,29 @@
+{
+  "sample": "at2_80_drum_loop_warm_percussion.wav",
+  "key": null,
+  "bpm": 80,
+  "pack": "Ambient Textures 2",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/sample-magic-ambient-textures-2",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "ambient",
+    "cinematic",
+    "downtempo",
+    "electronica"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "ambient",
+    "cinematic",
+    "downtempo"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/collections/user-6352633149/73xilpfirii8l9u6sfrgkxmicio/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 6.034,
+  "captured_at": "2026-12-03T05:22:57.480Z",
+  "audio_file": "at2_80_drum_loop_warm_percussion.wav"
+}

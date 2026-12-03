@@ -1,0 +1,28 @@
+{
+  "sample": "JSB_VB_96_drum_loop_full_dimes.wav",
+  "key": null,
+  "bpm": 96,
+  "pack": "Jazzfeezy X Sikky Beats - Verified Bounce",
+  "pack_url": "https://splice.com/sounds/packs/jazzfeezy/jazzfeezy-x-sikky-beats-verified-bounce",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "hip hop",
+    "grooves",
+    "rnb",
+    "2000s"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "hip hop",
+    "rnb"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/likes/samples?page=9",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 10.031,
+  "captured_at": "2026-12-03T07:37:43.615Z",
+  "audio_file": "JSB_VB_96_drum_loop_full_dimes.wav"
+}

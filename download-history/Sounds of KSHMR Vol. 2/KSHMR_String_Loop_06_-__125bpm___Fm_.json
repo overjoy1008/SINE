@@ -1,0 +1,27 @@
+{
+  "sample": "KSHMR_String_Loop_06_-__125bpm___Fm_.wav",
+  "key": null,
+  "bpm": 125,
+  "pack": "Sounds of KSHMR Vol. 2",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-2",
+  "sample_type": "loop",
+  "tags": [
+    "live sounds",
+    "strings",
+    "edm",
+    "orchestral",
+    "kshmr"
+  ],
+  "instruments": [
+    "strings"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/likes/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 3.866,
+  "captured_at": "2026-12-03T07:10:16.481Z",
+  "audio_file": "KSHMR_String_Loop_06_-__125bpm___Fm_.wav"
+}

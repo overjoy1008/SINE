@@ -1,0 +1,28 @@
+{
+  "sample": "KMRBI_MK_110_songstarter_loop_dancewithme_G#m.wav",
+  "key": "G# min",
+  "bpm": 110,
+  "pack": "Eclipse - max & kyle",
+  "pack_url": "https://splice.com/sounds/packs/komorebi-audio/eclipse-max-and-kyle",
+  "sample_type": "loop",
+  "tags": [
+    "ambient",
+    "hip hop",
+    "trap",
+    "rnb",
+    "songstarters"
+  ],
+  "instruments": [],
+  "genres": [
+    "ambient",
+    "hip hop",
+    "trap",
+    "rnb"
+  ],
+  "duration": "0:17",
+  "source_page": "https://splice.com/sounds/likes/samples?page=5",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 17.502,
+  "captured_at": "2026-12-03T07:13:36.875Z",
+  "audio_file": "KMRBI_MK_110_songstarter_loop_dancewithme_G#m.wav"
+}

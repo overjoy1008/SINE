@@ -1,0 +1,26 @@
+{
+  "sample": "SS_SS_94_SONGSTARTER_CHORUS_TALKERS_FMIN.wav",
+  "key": "F min",
+  "bpm": 94,
+  "pack": "Serene Soul",
+  "pack_url": "https://splice.com/sounds/packs/soundsmiths/serene-soul",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "neo soul",
+    "future soul",
+    "songstarters"
+  ],
+  "instruments": [],
+  "genres": [
+    "hip hop",
+    "neo soul",
+    "future soul"
+  ],
+  "duration": "0:20",
+  "source_page": "https://splice.com/sounds/likes/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 20.454,
+  "captured_at": "2026-12-03T07:09:44.435Z",
+  "audio_file": "SS_SS_94_SONGSTARTER_CHORUS_TALKERS_FMIN.wav"
+}
