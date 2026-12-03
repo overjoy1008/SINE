@@ -1,0 +1,29 @@
+{
+  "sample": "OLIVER_101_percussion_loop_acoustic_triangle_F#.wav",
+  "key": "F#",
+  "bpm": 101,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "acoustic",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=20",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 4.78,
+  "captured_at": "2026-12-03T22:36:05.231Z",
+  "audio_file": "OLIVER_101_percussion_loop_acoustic_triangle_F#.wav"
+}

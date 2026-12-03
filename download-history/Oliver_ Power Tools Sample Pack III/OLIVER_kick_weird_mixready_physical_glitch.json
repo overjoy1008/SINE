@@ -1,0 +1,31 @@
+{
+  "sample": "OLIVER_kick_weird_mixready_physical_glitch.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "kicks",
+    "disco",
+    "funk",
+    "pop",
+    "weird"
+  ],
+  "instruments": [
+    "drums",
+    "kicks"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=17",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 3.788,
+  "captured_at": "2026-12-03T22:31:48.872Z",
+  "audio_file": "OLIVER_kick_weird_mixready_physical_glitch.wav"
+}

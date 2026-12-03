@@ -1,0 +1,29 @@
+{
+  "sample": "OLIVER_118_drum_fill_electronic_mixready_obligatary.wav",
+  "key": null,
+  "bpm": 118,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "fills",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=17",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 8.176,
+  "captured_at": "2026-12-03T22:31:53.528Z",
+  "audio_file": "OLIVER_118_drum_fill_electronic_mixready_obligatary.wav"
+}

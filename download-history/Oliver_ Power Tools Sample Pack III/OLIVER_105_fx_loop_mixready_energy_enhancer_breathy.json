@@ -1,0 +1,28 @@
+{
+  "sample": "OLIVER_105_fx_loop_mixready_energy_enhancer_breathy.wav",
+  "key": null,
+  "bpm": 105,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "fx",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:09",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=15",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 9.169,
+  "captured_at": "2026-12-03T22:28:14.897Z",
+  "audio_file": "OLIVER_105_fx_loop_mixready_energy_enhancer_breathy.wav"
+}

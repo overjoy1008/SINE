@@ -1,0 +1,29 @@
+{
+  "sample": "OLIVER_156_guitar_loop_rylands_far_away_chords_Dmaj.wav",
+  "key": "D maj",
+  "bpm": 156,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "guitar",
+    "chords",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "guitar"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:12",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=20",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 12.356,
+  "captured_at": "2026-12-03T22:36:25.940Z",
+  "audio_file": "OLIVER_156_guitar_loop_rylands_far_away_chords_Dmaj.wav"
+}

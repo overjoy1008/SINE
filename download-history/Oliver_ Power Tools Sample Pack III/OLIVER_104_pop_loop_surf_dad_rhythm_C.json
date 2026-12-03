@@ -1,0 +1,30 @@
+{
+  "sample": "OLIVER_104_pop_loop_surf_dad_rhythm_C.wav",
+  "key": "C",
+  "bpm": 104,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "guitar",
+    "electric",
+    "chords",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "guitar"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:09",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=5",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 9.273,
+  "captured_at": "2026-12-03T22:14:39.834Z",
+  "audio_file": "OLIVER_104_pop_loop_surf_dad_rhythm_C.wav"
+}

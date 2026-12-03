@@ -1,0 +1,28 @@
+{
+  "sample": "OLIVER_100_guitar_loop_tools_rylands_harmonics_eighth_notes_D.wav",
+  "key": "D",
+  "bpm": 100,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "guitar",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "guitar"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=20",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 9.639,
+  "captured_at": "2026-12-03T22:37:10.938Z",
+  "audio_file": "OLIVER_100_guitar_loop_tools_rylands_harmonics_eighth_notes_D.wav"
+}

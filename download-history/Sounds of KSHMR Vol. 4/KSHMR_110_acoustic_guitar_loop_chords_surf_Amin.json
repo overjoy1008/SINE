@@ -1,0 +1,27 @@
+{
+  "sample": "KSHMR_110_acoustic_guitar_loop_chords_surf_Amin.wav",
+  "key": "A min",
+  "bpm": 110,
+  "pack": "Sounds of KSHMR Vol. 4",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack",
+  "sample_type": "loop",
+  "tags": [
+    "acoustic",
+    "guitar",
+    "edm",
+    "chords",
+    "kshmr"
+  ],
+  "instruments": [
+    "guitar"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:09",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack/samples?page=13",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 8.777,
+  "captured_at": "2026-12-03T21:55:07.380Z",
+  "audio_file": "KSHMR_110_acoustic_guitar_loop_chords_surf_Amin.wav"
+}

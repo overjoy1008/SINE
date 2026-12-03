@@ -1,0 +1,30 @@
+{
+  "sample": "OLIVER_fx_vocal_ouch_tape.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "vocals",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "fx",
+    "vocals"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=12",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 7.027,
+  "captured_at": "2026-12-03T22:24:55.731Z",
+  "audio_file": "OLIVER_fx_vocal_ouch_tape.wav"
+}

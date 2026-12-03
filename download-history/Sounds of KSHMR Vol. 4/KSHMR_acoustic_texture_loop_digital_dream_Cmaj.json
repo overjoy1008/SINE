@@ -1,0 +1,27 @@
+{
+  "sample": "KSHMR_acoustic_texture_loop_digital_dream_Cmaj.wav",
+  "key": "C maj",
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 4",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "pads",
+    "acoustic",
+    "edm",
+    "kshmr"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:11",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack/samples?page=7",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 10.71,
+  "captured_at": "2026-12-03T21:47:39.799Z",
+  "audio_file": "KSHMR_acoustic_texture_loop_digital_dream_Cmaj.wav"
+}

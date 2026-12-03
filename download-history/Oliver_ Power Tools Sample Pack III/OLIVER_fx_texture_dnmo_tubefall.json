@@ -1,0 +1,29 @@
+{
+  "sample": "OLIVER_fx_texture_dnmo_tubefall.wav",
+  "key": null,
+  "bpm": 91,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "disco",
+    "funk",
+    "textures",
+    "pop"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=15",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 7.863,
+  "captured_at": "2026-12-03T22:28:43.794Z",
+  "audio_file": "OLIVER_fx_texture_dnmo_tubefall.wav"
+}

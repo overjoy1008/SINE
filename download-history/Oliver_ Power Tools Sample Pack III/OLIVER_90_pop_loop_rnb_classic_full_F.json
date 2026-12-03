@@ -1,0 +1,25 @@
+{
+  "sample": "OLIVER_90_pop_loop_rnb_classic_full_F.wav",
+  "key": "F",
+  "bpm": 90,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:11",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=7",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 10.71,
+  "captured_at": "2026-12-03T22:17:02.458Z",
+  "audio_file": "OLIVER_90_pop_loop_rnb_classic_full_F.wav"
+}

@@ -1,0 +1,29 @@
+{
+  "sample": "OLIVER_125_fx_loop_dnmo_sidechain_noise.wav",
+  "key": null,
+  "bpm": 125,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "fx",
+    "disco",
+    "funk",
+    "pop",
+    "sidechained"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=11",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 3.866,
+  "captured_at": "2026-12-03T22:22:52.215Z",
+  "audio_file": "OLIVER_125_fx_loop_dnmo_sidechain_noise.wav"
+}

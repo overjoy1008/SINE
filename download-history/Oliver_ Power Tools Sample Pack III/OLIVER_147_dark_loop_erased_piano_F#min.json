@@ -1,0 +1,31 @@
+{
+  "sample": "OLIVER_147_dark_loop_erased_piano_F#min.wav",
+  "key": "F# min",
+  "bpm": 147,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "dark",
+    "keys",
+    "piano",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "keys",
+    "piano"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:13",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=20",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 13.087,
+  "captured_at": "2026-12-03T22:37:36.349Z",
+  "audio_file": "OLIVER_147_dark_loop_erased_piano_F#min.wav"
+}

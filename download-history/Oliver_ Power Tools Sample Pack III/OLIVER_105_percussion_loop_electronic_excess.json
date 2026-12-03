@@ -1,0 +1,28 @@
+{
+  "sample": "OLIVER_105_percussion_loop_electronic_excess.wav",
+  "key": null,
+  "bpm": 105,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=10",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 4.598,
+  "captured_at": "2026-12-03T22:20:55.258Z",
+  "audio_file": "OLIVER_105_percussion_loop_electronic_excess.wav"
+}

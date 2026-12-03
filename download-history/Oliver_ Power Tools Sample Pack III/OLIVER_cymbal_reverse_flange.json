@@ -1,0 +1,33 @@
+{
+  "sample": "OLIVER_cymbal_reverse_flange.wav",
+  "key": null,
+  "bpm": 72,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "percussion",
+    "drums",
+    "cymbals",
+    "reverse",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "percussion",
+    "drums",
+    "cymbals"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=8",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 6.713,
+  "captured_at": "2026-12-03T22:19:10.029Z",
+  "audio_file": "OLIVER_cymbal_reverse_flange.wav"
+}

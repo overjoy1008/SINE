@@ -1,0 +1,28 @@
+{
+  "sample": "KSHMR_130_synth_loop_desert_riff_Fmin.wav",
+  "key": "F min",
+  "bpm": 130,
+  "pack": "Sounds of KSHMR Vol. 4",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "bass",
+    "edm",
+    "riffs",
+    "kshmr"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack/samples?page=7",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 7.419,
+  "captured_at": "2026-12-03T21:46:44.765Z",
+  "audio_file": "KSHMR_130_synth_loop_desert_riff_Fmin.wav"
+}

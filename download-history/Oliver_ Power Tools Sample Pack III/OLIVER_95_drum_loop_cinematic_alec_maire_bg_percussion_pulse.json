@@ -1,0 +1,30 @@
+{
+  "sample": "OLIVER_95_drum_loop_cinematic_alec_maire_bg_percussion_pulse.wav",
+  "key": null,
+  "bpm": 95,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "cinematic",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "cinematic",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=9",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 5.094,
+  "captured_at": "2026-12-03T22:20:06.974Z",
+  "audio_file": "OLIVER_95_drum_loop_cinematic_alec_maire_bg_percussion_pulse.wav"
+}

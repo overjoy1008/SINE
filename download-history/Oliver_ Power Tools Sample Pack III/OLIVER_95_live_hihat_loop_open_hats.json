@@ -1,0 +1,33 @@
+{
+  "sample": "OLIVER_95_live_hihat_loop_open_hats.wav",
+  "key": null,
+  "bpm": 95,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "drums",
+    "hats",
+    "live sounds",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "percussion",
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=4",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 2.56,
+  "captured_at": "2026-12-03T22:14:08.085Z",
+  "audio_file": "OLIVER_95_live_hihat_loop_open_hats.wav"
+}

@@ -1,0 +1,28 @@
+{
+  "sample": "OLIVER_144_guitar_loop_rylands_morning_Dmaj.wav",
+  "key": "D maj",
+  "bpm": 144,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "guitar",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "guitar"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:13",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=12",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 13.375,
+  "captured_at": "2026-12-03T22:23:41.190Z",
+  "audio_file": "OLIVER_144_guitar_loop_rylands_morning_Dmaj.wav"
+}

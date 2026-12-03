@@ -1,0 +1,30 @@
+{
+  "sample": "OLIVER_snare_short_so_clean.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "snares",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "drums",
+    "snares"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=7",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.366,
+  "captured_at": "2026-12-03T22:16:51.703Z",
+  "audio_file": "OLIVER_snare_short_so_clean.wav"
+}

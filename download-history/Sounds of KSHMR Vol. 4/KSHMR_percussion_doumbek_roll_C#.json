@@ -1,0 +1,29 @@
+{
+  "sample": "KSHMR_percussion_doumbek_roll_C#.wav",
+  "key": "C#",
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 4",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "edm",
+    "rolls",
+    "percussion",
+    "doumbek",
+    "kshmr"
+  ],
+  "instruments": [
+    "drums",
+    "percussion"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack/samples?page=7",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.627,
+  "captured_at": "2026-12-03T21:47:46.414Z",
+  "audio_file": "KSHMR_percussion_doumbek_roll_C#.wav"
+}

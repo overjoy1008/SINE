@@ -1,0 +1,30 @@
+{
+  "sample": "OLIVER_100_cinematic_loop_alec_maire_dark_minimal_A#.wav",
+  "key": "A#",
+  "bpm": 100,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "cinematic",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "cinematic",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:19",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=16",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 19.226,
+  "captured_at": "2026-12-03T22:31:31.728Z",
+  "audio_file": "OLIVER_100_cinematic_loop_alec_maire_dark_minimal_A#.wav"
+}

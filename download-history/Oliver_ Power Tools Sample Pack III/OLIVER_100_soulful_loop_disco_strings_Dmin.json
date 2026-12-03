@@ -1,0 +1,29 @@
+{
+  "sample": "OLIVER_100_soulful_loop_disco_strings_Dmin.wav",
+  "key": "D min",
+  "bpm": 100,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "pads",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:19",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 19.226,
+  "captured_at": "2026-12-03T22:12:16.486Z",
+  "audio_file": "OLIVER_100_soulful_loop_disco_strings_Dmin.wav"
+}

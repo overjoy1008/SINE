@@ -1,0 +1,30 @@
+{
+  "sample": "OLIVER_100_drum_loop_cinematic_alec_maire_cairo_street_race_full.wav",
+  "key": null,
+  "bpm": 100,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "cinematic",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "cinematic",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 9.639,
+  "captured_at": "2026-12-03T22:11:41.461Z",
+  "audio_file": "OLIVER_100_drum_loop_cinematic_alec_maire_cairo_street_race_full.wav"
+}

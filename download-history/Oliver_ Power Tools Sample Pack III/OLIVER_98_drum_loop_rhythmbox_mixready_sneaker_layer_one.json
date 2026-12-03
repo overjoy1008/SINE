@@ -1,0 +1,29 @@
+{
+  "sample": "OLIVER_98_drum_loop_rhythmbox_mixready_sneaker_layer_one.wav",
+  "key": null,
+  "bpm": 98,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "grooves",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:20",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=18",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 19.618,
+  "captured_at": "2026-12-03T22:33:42.558Z",
+  "audio_file": "OLIVER_98_drum_loop_rhythmbox_mixready_sneaker_layer_one.wav"
+}

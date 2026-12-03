@@ -1,0 +1,27 @@
+{
+  "sample": "OLIVER_130_cinematic_loop_alec_maire_marvelish_Cmin.wav",
+  "key": "C min",
+  "bpm": 130,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "cinematic",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [],
+  "genres": [
+    "cinematic",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:15",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=13",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 14.811,
+  "captured_at": "2026-12-03T22:25:18.469Z",
+  "audio_file": "OLIVER_130_cinematic_loop_alec_maire_marvelish_Cmin.wav"
+}

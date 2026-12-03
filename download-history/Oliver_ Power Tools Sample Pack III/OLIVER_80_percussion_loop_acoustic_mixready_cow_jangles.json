@@ -1,0 +1,29 @@
+{
+  "sample": "OLIVER_80_percussion_loop_acoustic_mixready_cow_jangles.wav",
+  "key": null,
+  "bpm": 80,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "acoustic",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:12",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 12.042,
+  "captured_at": "2026-12-03T22:12:23.368Z",
+  "audio_file": "OLIVER_80_percussion_loop_acoustic_mixready_cow_jangles.wav"
+}

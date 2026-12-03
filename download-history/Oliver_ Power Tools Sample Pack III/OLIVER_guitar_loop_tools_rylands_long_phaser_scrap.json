@@ -1,0 +1,31 @@
+{
+  "sample": "OLIVER_guitar_loop_tools_rylands_long_phaser_scrap.wav",
+  "key": null,
+  "bpm": 100,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "fx",
+    "guitar",
+    "noise",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "fx",
+    "guitar"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=20",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 4.833,
+  "captured_at": "2026-12-03T22:37:37.611Z",
+  "audio_file": "OLIVER_guitar_loop_tools_rylands_long_phaser_scrap.wav"
+}

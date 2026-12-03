@@ -1,0 +1,32 @@
+{
+  "sample": "KSHMR_drum_transition_tambourine.wav",
+  "key": null,
+  "bpm": 185,
+  "pack": "Sounds of KSHMR Vol. 4",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "fx",
+    "transitions",
+    "edm",
+    "percussion",
+    "tambourine",
+    "kshmr"
+  ],
+  "instruments": [
+    "drums",
+    "fx",
+    "percussion",
+    "tambourine"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack/samples?page=9",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 5.224,
+  "captured_at": "2026-12-03T21:49:39.588Z",
+  "audio_file": "KSHMR_drum_transition_tambourine.wav"
+}

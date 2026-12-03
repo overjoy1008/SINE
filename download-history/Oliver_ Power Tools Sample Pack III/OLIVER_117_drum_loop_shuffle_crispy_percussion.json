@@ -1,0 +1,30 @@
+{
+  "sample": "OLIVER_117_drum_loop_shuffle_crispy_percussion.wav",
+  "key": null,
+  "bpm": 117,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "disco",
+    "funk",
+    "pop",
+    "music theory",
+    "shuffle"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=10",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 16.457,
+  "captured_at": "2026-12-03T22:21:56.213Z",
+  "audio_file": "OLIVER_117_drum_loop_shuffle_crispy_percussion.wav"
+}

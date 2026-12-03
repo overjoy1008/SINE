@@ -1,0 +1,30 @@
+{
+  "sample": "OLIVER_cinematic_fx_alec_maire_drone_guitar_long_C#.wav",
+  "key": "C#",
+  "bpm": null,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "cinematic",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "cinematic",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:12",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=20",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 12.408,
+  "captured_at": "2026-12-03T22:36:17.711Z",
+  "audio_file": "OLIVER_cinematic_fx_alec_maire_drone_guitar_long_C#.wav"
+}

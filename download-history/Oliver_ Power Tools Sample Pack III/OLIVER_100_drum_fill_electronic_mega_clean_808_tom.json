@@ -1,0 +1,29 @@
+{
+  "sample": "OLIVER_100_drum_fill_electronic_mega_clean_808_tom.wav",
+  "key": null,
+  "bpm": 100,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "fills",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=15",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 2.429,
+  "captured_at": "2026-12-03T22:29:14.715Z",
+  "audio_file": "OLIVER_100_drum_fill_electronic_mega_clean_808_tom.wav"
+}

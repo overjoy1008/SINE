@@ -1,0 +1,29 @@
+{
+  "sample": "OLIVER_84_top_loop_mixready_crust_hip.wav",
+  "key": null,
+  "bpm": 84,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "tops",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:11",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=7",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 11.468,
+  "captured_at": "2026-12-03T22:17:22.069Z",
+  "audio_file": "OLIVER_84_top_loop_mixready_crust_hip.wav"
+}

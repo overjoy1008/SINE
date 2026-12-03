@@ -1,0 +1,31 @@
+{
+  "sample": "OLIVER_fx_vocal_vocal_impact.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "vocals",
+    "impacts",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "fx",
+    "vocals"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=20",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 7.393,
+  "captured_at": "2026-12-03T22:36:55.183Z",
+  "audio_file": "OLIVER_fx_vocal_vocal_impact.wav"
+}

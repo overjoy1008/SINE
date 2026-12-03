@@ -1,0 +1,28 @@
+{
+  "sample": "OLIVER_112_drum_loop_disco_mixready_funk_top.wav",
+  "key": null,
+  "bpm": 112,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:09",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=4",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 8.62,
+  "captured_at": "2026-12-03T22:14:23.307Z",
+  "audio_file": "OLIVER_112_drum_loop_disco_mixready_funk_top.wav"
+}

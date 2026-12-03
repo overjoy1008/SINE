@@ -1,0 +1,33 @@
+{
+  "sample": "OLIVER_92_retro_loop_nightwave_arpeggio_F#min.wav",
+  "key": "F# min",
+  "bpm": 92,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "bass",
+    "arp",
+    "disco",
+    "funk",
+    "pop",
+    "retro"
+  ],
+  "instruments": [
+    "synth",
+    "bass",
+    "arp"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=14",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 10.475,
+  "captured_at": "2026-12-03T22:27:48.395Z",
+  "audio_file": "OLIVER_92_retro_loop_nightwave_arpeggio_F#min.wav"
+}

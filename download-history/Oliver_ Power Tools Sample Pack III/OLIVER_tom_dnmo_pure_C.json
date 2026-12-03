@@ -1,0 +1,33 @@
+{
+  "sample": "OLIVER_tom_dnmo_pure_C.wav",
+  "key": "C",
+  "bpm": null,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "kicks",
+    "toms",
+    "disco",
+    "funk",
+    "pop",
+    "punchy"
+  ],
+  "instruments": [
+    "drums",
+    "kicks",
+    "toms"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=11",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.679,
+  "captured_at": "2026-12-03T22:22:41.618Z",
+  "audio_file": "OLIVER_tom_dnmo_pure_C.wav"
+}

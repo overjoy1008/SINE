@@ -1,0 +1,29 @@
+{
+  "sample": "OLIVER_107_fx_texture_mixready_glitch_hivemind.wav",
+  "key": null,
+  "bpm": 107,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "disco",
+    "funk",
+    "textures",
+    "pop"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:18",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=17",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 17.972,
+  "captured_at": "2026-12-03T22:32:47.404Z",
+  "audio_file": "OLIVER_107_fx_texture_mixready_glitch_hivemind.wav"
+}

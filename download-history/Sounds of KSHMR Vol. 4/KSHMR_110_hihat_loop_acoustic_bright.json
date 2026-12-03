@@ -1,0 +1,29 @@
+{
+  "sample": "KSHMR_110_hihat_loop_acoustic_bright.wav",
+  "key": null,
+  "bpm": 110,
+  "pack": "Sounds of KSHMR Vol. 4",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "hats",
+    "acoustic",
+    "edm",
+    "kshmr",
+    "bright"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack/samples?page=8",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 4.415,
+  "captured_at": "2026-12-03T21:48:31.404Z",
+  "audio_file": "KSHMR_110_hihat_loop_acoustic_bright.wav"
+}

@@ -1,0 +1,27 @@
+{
+  "sample": "KSHMR_140_assorted_loop_erhu_vintage_Fmin.wav",
+  "key": "F min",
+  "bpm": 140,
+  "pack": "Sounds of KSHMR Vol. 4",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack",
+  "sample_type": "loop",
+  "tags": [
+    "edm",
+    "melody",
+    "kshmr",
+    "strings",
+    "erhu"
+  ],
+  "instruments": [
+    "strings"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack/samples?page=11",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 6.896,
+  "captured_at": "2026-12-03T21:52:28.787Z",
+  "audio_file": "KSHMR_140_assorted_loop_erhu_vintage_Fmin.wav"
+}

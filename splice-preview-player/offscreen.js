@@ -38,21 +38,15 @@ async function readFile(directory, name) {
   }
 }
 
-async function validNotes(file) {
-  if (!file?.size) return false;
+async function hasSavedNotes(directory, base) {
+  if (!directory) return false;
   try {
-    const metadata = JSON.parse(await file.text());
-    return Boolean(metadata && metadata.capture_method !== "preview-response");
+    await directory.getFileHandle(base + ".json");
+    return true;
   } catch (error) {
-    if (error instanceof SyntaxError) return false;
+    if (error.name === "NotFoundError" || error.name === "TypeMismatchError") return false;
     throw error;
   }
-}
-
-async function savedPair(directory, base) {
-  if (!directory) return false;
-  const audio = await readFile(directory, base + ".wav");
-  return audio?.size >= 45 && await validNotes(await readFile(directory, base + ".json"));
 }
 
 async function* legacyPackFolders(runs, pack) {
@@ -93,9 +87,9 @@ async function findSavedSamples(samples) {
   const decisions = await Promise.all(targets.map(async ({ pack, base }) => {
     if (!byPack.has(pack)) byPack.set(pack, foldersForPack(pack));
     const folders = byPack.get(pack);
-    if (await savedPair(await folders.direct, base)) return true;
+    if (await hasSavedNotes(await folders.direct, base)) return true;
     for (const directory of await folders.legacy()) {
-      if (await savedPair(directory, base)) return true;
+      if (await hasSavedNotes(directory, base)) return true;
     }
     return false;
   }));
@@ -142,9 +136,8 @@ async function saveSample({ data, metadata, folderId }) {
     const notesMetadata = { ...metadata, audio_file: audioFile };
     try {
       const directory = await handle.getDirectoryHandle(pack, { create: true });
+      if (await hasSavedNotes(directory, base)) return { skipped: true };
       const oldAudio = await readFile(directory, audioFile);
-      const oldNotes = await readFile(directory, notesFile);
-      if (oldAudio?.size >= 45 && await validNotes(oldNotes)) return { skipped: true };
 
       const recording = await fetch(data).then((response) => response.blob());
       const context = new OfflineAudioContext(2, 1, 48000);
@@ -156,7 +149,7 @@ async function saveSample({ data, metadata, folderId }) {
       await writeFile(directory, audioFile, wav, oldAudio);
 
       try {
-        await writeFile(directory, notesFile, notes, oldNotes);
+        await writeFile(directory, notesFile, notes, null);
       } catch (error) {
         if (backup) {
           await writeFile(directory, audioFile, backup, oldAudio).catch(() => {

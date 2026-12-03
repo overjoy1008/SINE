@@ -1,0 +1,29 @@
+{
+  "sample": "OLIVER_fx_texture_solar_drone.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "disco",
+    "funk",
+    "textures",
+    "pop"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:18",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=17",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 18.39,
+  "captured_at": "2026-12-03T22:32:11.024Z",
+  "audio_file": "OLIVER_fx_texture_solar_drone.wav"
+}

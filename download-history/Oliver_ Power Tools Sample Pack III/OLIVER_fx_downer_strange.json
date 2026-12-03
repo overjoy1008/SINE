@@ -1,0 +1,29 @@
+{
+  "sample": "OLIVER_fx_downer_strange.wav",
+  "key": null,
+  "bpm": 199,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "disco",
+    "funk",
+    "downers",
+    "pop"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=18",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 4.859,
+  "captured_at": "2026-12-03T22:33:47.197Z",
+  "audio_file": "OLIVER_fx_downer_strange.wav"
+}

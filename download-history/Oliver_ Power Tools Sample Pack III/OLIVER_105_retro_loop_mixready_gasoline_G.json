@@ -1,0 +1,26 @@
+{
+  "sample": "OLIVER_105_retro_loop_mixready_gasoline_G.wav",
+  "key": "G",
+  "bpm": 105,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "disco",
+    "funk",
+    "pop",
+    "retro"
+  ],
+  "instruments": [],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:37",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=13",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 36.598,
+  "captured_at": "2026-12-03T22:25:32.841Z",
+  "audio_file": "OLIVER_105_retro_loop_mixready_gasoline_G.wav"
+}

@@ -1,0 +1,31 @@
+{
+  "sample": "OLIVER_fx_misc_sub_drop_short_F.wav",
+  "key": "F",
+  "bpm": null,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "sub",
+    "disco",
+    "funk",
+    "pop",
+    "drop"
+  ],
+  "instruments": [
+    "fx",
+    "sub"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 2.273,
+  "captured_at": "2026-12-03T22:10:38.493Z",
+  "audio_file": "OLIVER_fx_misc_sub_drop_short_F.wav"
+}

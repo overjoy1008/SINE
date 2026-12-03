@@ -1,0 +1,30 @@
+{
+  "sample": "OLIVER_130_cinematic_loop_alec_maire_approaching_jupiter_brass_Fmin.wav",
+  "key": "F min",
+  "bpm": 130,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "brass & woodwinds",
+    "cinematic",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "brass & woodwinds"
+  ],
+  "genres": [
+    "cinematic",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:30",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=12",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 29.571,
+  "captured_at": "2026-12-03T22:24:00.964Z",
+  "audio_file": "OLIVER_130_cinematic_loop_alec_maire_approaching_jupiter_brass_Fmin.wav"
+}

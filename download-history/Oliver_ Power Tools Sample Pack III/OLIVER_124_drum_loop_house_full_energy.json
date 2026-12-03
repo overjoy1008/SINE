@@ -1,0 +1,30 @@
+{
+  "sample": "OLIVER_124_drum_loop_house_full_energy.wav",
+  "key": null,
+  "bpm": 124,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "house",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "house",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=2",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 1.985,
+  "captured_at": "2026-12-03T22:12:19.878Z",
+  "audio_file": "OLIVER_124_drum_loop_house_full_energy.wav"
+}

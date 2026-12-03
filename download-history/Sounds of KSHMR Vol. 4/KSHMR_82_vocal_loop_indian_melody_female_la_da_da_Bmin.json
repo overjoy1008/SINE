@@ -1,0 +1,29 @@
+{
+  "sample": "KSHMR_82_vocal_loop_indian_melody_female_la_da_da_Bmin.wav",
+  "key": "B min",
+  "bpm": 82,
+  "pack": "Sounds of KSHMR Vol. 4",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "edm",
+    "female",
+    "melody",
+    "indian",
+    "kshmr"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "edm",
+    "indian"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack/samples?page=13",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 5.904,
+  "captured_at": "2026-12-03T21:55:36.850Z",
+  "audio_file": "KSHMR_82_vocal_loop_indian_melody_female_la_da_da_Bmin.wav"
+}

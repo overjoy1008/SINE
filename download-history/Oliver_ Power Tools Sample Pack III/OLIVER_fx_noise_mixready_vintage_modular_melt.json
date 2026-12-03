@@ -1,0 +1,29 @@
+{
+  "sample": "OLIVER_fx_noise_mixready_vintage_modular_melt.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "noise",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:38",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=16",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 38.452,
+  "captured_at": "2026-12-03T22:30:28.604Z",
+  "audio_file": "OLIVER_fx_noise_mixready_vintage_modular_melt.wav"
+}

@@ -1,0 +1,31 @@
+{
+  "sample": "OLIVER_kick_warm_mixready_hip_bumper.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "kicks",
+    "disco",
+    "funk",
+    "pop",
+    "warm"
+  ],
+  "instruments": [
+    "drums",
+    "kicks"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=4",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.444,
+  "captured_at": "2026-12-03T22:14:10.357Z",
+  "audio_file": "OLIVER_kick_warm_mixready_hip_bumper.wav"
+}

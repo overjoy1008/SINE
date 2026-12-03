@@ -1,0 +1,27 @@
+{
+  "sample": "OLIVER_96_cinematic_loop_alec_maire_dystopic_scape_Cmin.wav",
+  "key": "C min",
+  "bpm": 96,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "cinematic",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [],
+  "genres": [
+    "cinematic",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:20",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=17",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 20.036,
+  "captured_at": "2026-12-03T22:32:30.504Z",
+  "audio_file": "OLIVER_96_cinematic_loop_alec_maire_dystopic_scape_Cmin.wav"
+}

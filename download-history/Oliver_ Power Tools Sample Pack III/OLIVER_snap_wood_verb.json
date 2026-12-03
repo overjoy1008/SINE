@@ -1,0 +1,29 @@
+{
+  "sample": "OLIVER_snap_wood_verb.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "percussion",
+    "disco",
+    "funk",
+    "pop",
+    "snap"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=6",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 6.635,
+  "captured_at": "2026-12-03T22:15:49.376Z",
+  "audio_file": "OLIVER_snap_wood_verb.wav"
+}

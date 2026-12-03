@@ -1,0 +1,32 @@
+{
+  "sample": "OLIVER_155_cinematic_loop_alec_maire_organ_rock_12_bar_Dmin.wav",
+  "key": "D min",
+  "bpm": 155,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "cinematic",
+    "disco",
+    "keys",
+    "organ",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "keys",
+    "organ"
+  ],
+  "genres": [
+    "cinematic",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:19",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=19",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 18.625,
+  "captured_at": "2026-12-03T22:34:27.966Z",
+  "audio_file": "OLIVER_155_cinematic_loop_alec_maire_organ_rock_12_bar_Dmin.wav"
+}

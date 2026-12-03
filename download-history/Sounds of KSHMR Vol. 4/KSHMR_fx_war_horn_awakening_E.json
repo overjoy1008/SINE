@@ -1,0 +1,29 @@
+{
+  "sample": "KSHMR_fx_war_horn_awakening_E.wav",
+  "key": "E",
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 4",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack",
+  "sample_type": "loop",
+  "tags": [
+    "brass & woodwinds",
+    "horns",
+    "fx",
+    "edm",
+    "low",
+    "kshmr"
+  ],
+  "instruments": [
+    "brass & woodwinds",
+    "fx"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack/samples?page=7",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 8.229,
+  "captured_at": "2026-12-03T21:47:31.807Z",
+  "audio_file": "KSHMR_fx_war_horn_awakening_E.wav"
+}

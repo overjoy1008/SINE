@@ -1,0 +1,30 @@
+{
+  "sample": "OLIVER_127_dark_loop_mixready_baron_basic_C#min.wav",
+  "key": "C# min",
+  "bpm": 127,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "brass & woodwinds",
+    "dark",
+    "chords",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "brass & woodwinds"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:15",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=12",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 15.151,
+  "captured_at": "2026-12-03T22:24:03.623Z",
+  "audio_file": "OLIVER_127_dark_loop_mixready_baron_basic_C#min.wav"
+}

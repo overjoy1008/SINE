@@ -1,0 +1,33 @@
+{
+  "sample": "KSHMR_95_songstarter_loop_love_in_the_city_C#min.wav",
+  "key": "C# min",
+  "bpm": 95,
+  "pack": "Sounds of KSHMR Vol. 4",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack",
+  "sample_type": "loop",
+  "tags": [
+    "brass & woodwinds",
+    "horns",
+    "keys",
+    "piano",
+    "edm",
+    "chords",
+    "melody",
+    "kshmr",
+    "songstarters"
+  ],
+  "instruments": [
+    "brass & woodwinds",
+    "keys",
+    "piano"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:20",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack/samples?page=8",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 20.245,
+  "captured_at": "2026-12-03T21:48:39.976Z",
+  "audio_file": "KSHMR_95_songstarter_loop_love_in_the_city_C#min.wav"
+}

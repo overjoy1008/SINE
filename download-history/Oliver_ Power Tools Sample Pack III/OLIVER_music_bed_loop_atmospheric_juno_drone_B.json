@@ -1,0 +1,30 @@
+{
+  "sample": "OLIVER_music_bed_loop_atmospheric_juno_drone_B.wav",
+  "key": "B",
+  "bpm": 102,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "disco",
+    "drones",
+    "funk",
+    "synth",
+    "juno",
+    "pop"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=7",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 4.754,
+  "captured_at": "2026-12-03T22:16:38.439Z",
+  "audio_file": "OLIVER_music_bed_loop_atmospheric_juno_drone_B.wav"
+}

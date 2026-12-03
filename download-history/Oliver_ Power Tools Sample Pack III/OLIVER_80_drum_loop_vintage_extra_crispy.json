@@ -1,0 +1,29 @@
+{
+  "sample": "OLIVER_80_drum_loop_vintage_extra_crispy.wav",
+  "key": null,
+  "bpm": 80,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "disco",
+    "funk",
+    "pop",
+    "vintage"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=5",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 6.034,
+  "captured_at": "2026-12-03T22:14:54.375Z",
+  "audio_file": "OLIVER_80_drum_loop_vintage_extra_crispy.wav"
+}

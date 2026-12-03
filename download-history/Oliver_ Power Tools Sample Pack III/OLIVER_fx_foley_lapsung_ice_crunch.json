@@ -1,0 +1,29 @@
+{
+  "sample": "OLIVER_fx_foley_lapsung_ice_crunch.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "disco",
+    "funk",
+    "pop",
+    "foley"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=6",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 0.914,
+  "captured_at": "2026-12-03T22:15:45.387Z",
+  "audio_file": "OLIVER_fx_foley_lapsung_ice_crunch.wav"
+}

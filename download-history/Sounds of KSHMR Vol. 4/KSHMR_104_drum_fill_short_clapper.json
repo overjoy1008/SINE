@@ -1,0 +1,27 @@
+{
+  "sample": "KSHMR_104_drum_fill_short_clapper.wav",
+  "key": null,
+  "bpm": 104,
+  "pack": "Sounds of KSHMR Vol. 4",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "acoustic",
+    "edm",
+    "fills",
+    "kshmr"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack/samples?page=11",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 2.351,
+  "captured_at": "2026-12-03T21:52:18.354Z",
+  "audio_file": "KSHMR_104_drum_fill_short_clapper.wav"
+}

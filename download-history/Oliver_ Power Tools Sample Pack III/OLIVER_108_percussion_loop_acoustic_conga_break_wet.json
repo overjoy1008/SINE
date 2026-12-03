@@ -1,0 +1,29 @@
+{
+  "sample": "OLIVER_108_percussion_loop_acoustic_conga_break_wet.wav",
+  "key": null,
+  "bpm": 108,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "acoustic",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:09",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=12",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 8.934,
+  "captured_at": "2026-12-03T22:24:34.111Z",
+  "audio_file": "OLIVER_108_percussion_loop_acoustic_conga_break_wet.wav"
+}

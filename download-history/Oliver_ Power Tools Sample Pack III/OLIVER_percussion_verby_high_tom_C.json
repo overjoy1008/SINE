@@ -1,0 +1,28 @@
+{
+  "sample": "OLIVER_percussion_verby_high_tom_C.wav",
+  "key": "C",
+  "bpm": null,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "percussion",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=10",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 1.698,
+  "captured_at": "2026-12-03T22:20:59.610Z",
+  "audio_file": "OLIVER_percussion_verby_high_tom_C.wav"
+}

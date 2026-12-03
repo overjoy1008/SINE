@@ -1,0 +1,31 @@
+{
+  "sample": "OLIVER_95_drum_loop_rhythmic_enhancer_mixready_qubit.wav",
+  "key": null,
+  "bpm": 95,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "tops",
+    "grooves",
+    "disco",
+    "funk",
+    "rhythm",
+    "pop"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=16",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 10.136,
+  "captured_at": "2026-12-03T22:31:18.502Z",
+  "audio_file": "OLIVER_95_drum_loop_rhythmic_enhancer_mixready_qubit.wav"
+}

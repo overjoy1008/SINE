@@ -1,0 +1,26 @@
+{
+  "sample": "OLIVER_94_retro_loop_round_trip_Cmaj.wav",
+  "key": "C maj",
+  "bpm": 94,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "disco",
+    "funk",
+    "pop",
+    "retro"
+  ],
+  "instruments": [],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:41",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=8",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 40.882,
+  "captured_at": "2026-12-03T22:18:52.708Z",
+  "audio_file": "OLIVER_94_retro_loop_round_trip_Cmaj.wav"
+}

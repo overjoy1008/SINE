@@ -1,0 +1,32 @@
+{
+  "sample": "KSHMR_90_drum_loop_moombah_topper.wav",
+  "key": null,
+  "bpm": 90,
+  "pack": "Sounds of KSHMR Vol. 4",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "snares",
+    "hats",
+    "edm",
+    "moombahton",
+    "kshmr",
+    "no kick"
+  ],
+  "instruments": [
+    "drums",
+    "snares",
+    "hats"
+  ],
+  "genres": [
+    "edm",
+    "moombahton"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack/samples?page=11",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 5.381,
+  "captured_at": "2026-12-03T21:52:51.745Z",
+  "audio_file": "KSHMR_90_drum_loop_moombah_topper.wav"
+}

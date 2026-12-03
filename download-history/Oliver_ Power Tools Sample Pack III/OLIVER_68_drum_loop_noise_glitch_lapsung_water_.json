@@ -1,0 +1,30 @@
+{
+  "sample": "OLIVER_68_drum_loop_noise_glitch_lapsung_water_.wav",
+  "key": null,
+  "bpm": 68,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "noise",
+    "disco",
+    "funk",
+    "glitch",
+    "pop"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=19",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 7.34,
+  "captured_at": "2026-12-03T22:35:42.893Z",
+  "audio_file": "OLIVER_68_drum_loop_noise_glitch_lapsung_water_.wav"
+}

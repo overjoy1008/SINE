@@ -1,0 +1,27 @@
+{
+  "sample": "OLIVER_115_cinematic_loop_alec_maire_path_to_glory_12_bar_F#min.wav",
+  "key": "F# min",
+  "bpm": 115,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "cinematic",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [],
+  "genres": [
+    "cinematic",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:25",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=20",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 25.078,
+  "captured_at": "2026-12-03T22:36:50.391Z",
+  "audio_file": "OLIVER_115_cinematic_loop_alec_maire_path_to_glory_12_bar_F#min.wav"
+}

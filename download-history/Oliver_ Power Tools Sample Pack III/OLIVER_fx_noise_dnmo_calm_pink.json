@@ -1,0 +1,29 @@
+{
+  "sample": "OLIVER_fx_noise_dnmo_calm_pink.wav",
+  "key": null,
+  "bpm": 120,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "noise",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=7",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 8.046,
+  "captured_at": "2026-12-03T22:17:25.121Z",
+  "audio_file": "OLIVER_fx_noise_dnmo_calm_pink.wav"
+}

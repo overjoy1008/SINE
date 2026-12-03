@@ -1,0 +1,30 @@
+{
+  "sample": "OLIVER_91_pop_loop_mixready_cold_streets_arpeggio_G#min.wav",
+  "key": "G# min",
+  "bpm": 91,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "arp",
+    "disco",
+    "funk",
+    "plucks",
+    "pop"
+  ],
+  "instruments": [
+    "arp",
+    "plucks"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:11",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=14",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 10.58,
+  "captured_at": "2026-12-03T22:27:06.643Z",
+  "audio_file": "OLIVER_91_pop_loop_mixready_cold_streets_arpeggio_G#min.wav"
+}

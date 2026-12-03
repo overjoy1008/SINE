@@ -1,0 +1,29 @@
+{
+  "sample": "OLIVER_88_cinematic_loop_alec_maire_orchestral_ambient_pulse_Cmin.wav",
+  "key": "C min",
+  "bpm": 88,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "ambient",
+    "cinematic",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [],
+  "genres": [
+    "ambient",
+    "cinematic",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:11",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=20",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 10.945,
+  "captured_at": "2026-12-03T22:37:01.749Z",
+  "audio_file": "OLIVER_88_cinematic_loop_alec_maire_orchestral_ambient_pulse_Cmin.wav"
+}

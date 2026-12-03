@@ -1,0 +1,25 @@
+{
+  "sample": "OLIVER_music_bed_loop_mixready_dusty_stringer_D.wav",
+  "key": "D",
+  "bpm": null,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:49",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=16",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 48.64,
+  "captured_at": "2026-12-03T22:30:15.216Z",
+  "audio_file": "OLIVER_music_bed_loop_mixready_dusty_stringer_D.wav"
+}

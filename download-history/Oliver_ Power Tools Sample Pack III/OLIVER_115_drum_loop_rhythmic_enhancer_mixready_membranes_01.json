@@ -1,0 +1,31 @@
+{
+  "sample": "OLIVER_115_drum_loop_rhythmic_enhancer_mixready_membranes_01.wav",
+  "key": null,
+  "bpm": 115,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "tops",
+    "grooves",
+    "disco",
+    "funk",
+    "rhythm",
+    "pop"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=12",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 8.385,
+  "captured_at": "2026-12-03T22:24:22.280Z",
+  "audio_file": "OLIVER_115_drum_loop_rhythmic_enhancer_mixready_membranes_01.wav"
+}

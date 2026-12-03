@@ -1,0 +1,30 @@
+{
+  "sample": "OLIVER_cinematic_fx_alec_maire_whoosh_mach_one.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "cinematic",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "cinematic",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=18",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 4.519,
+  "captured_at": "2026-12-03T22:33:43.185Z",
+  "audio_file": "OLIVER_cinematic_fx_alec_maire_whoosh_mach_one.wav"
+}

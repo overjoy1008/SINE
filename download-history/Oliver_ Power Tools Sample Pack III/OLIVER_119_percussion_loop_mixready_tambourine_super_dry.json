@@ -1,0 +1,30 @@
+{
+  "sample": "OLIVER_119_percussion_loop_mixready_tambourine_super_dry.wav",
+  "key": null,
+  "bpm": 119,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "disco",
+    "percussion",
+    "tambourine",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "percussion",
+    "tambourine"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=13",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 4.075,
+  "captured_at": "2026-12-03T22:26:06.463Z",
+  "audio_file": "OLIVER_119_percussion_loop_mixready_tambourine_super_dry.wav"
+}

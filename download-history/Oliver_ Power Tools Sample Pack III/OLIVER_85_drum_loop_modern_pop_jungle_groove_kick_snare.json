@@ -1,0 +1,28 @@
+{
+  "sample": "OLIVER_85_drum_loop_modern_pop_jungle_groove_kick_snare.wav",
+  "key": null,
+  "bpm": 85,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:11",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=11",
+  "capture_method": "decoded-preview",
+  "preview_duration_seconds": 11.337,
+  "captured_at": "2026-12-03T22:22:06.034Z",
+  "audio_file": "OLIVER_85_drum_loop_modern_pop_jungle_groove_kick_snare.wav"
+}
