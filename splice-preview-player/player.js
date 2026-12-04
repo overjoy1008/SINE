@@ -232,7 +232,7 @@
     <section class="console" data-state="idle" aria-label="SINE 샘플 저장">
       <header class="identity">
         <strong class="wordmark">SINE</strong>
-        <span class="format">16-BIT WAV</span>
+        <span class="format">WAV 4824</span>
       </header>
       <div class="monitor">
         <div class="queue">
@@ -626,8 +626,7 @@
         if (event.source !== window || event.origin !== location.origin) return;
         const { data } = event;
         if (data?.type !== "sine:preview-result" || data.id !== id) return;
-        if (data.blob instanceof Blob && data.blob.type === "audio/wav" &&
-            data.blob.size > 44 && data.blob.size <= 32 * 1024 * 1024 &&
+        if (sineWav.isPreviewBlob(data.blob) &&
             Number.isFinite(data.duration) && Math.abs(data.duration - expectedSeconds) <= 1.25) {
           const row = liveSampleRow(sample);
           const isCurrent = row && (row.getAttribute("aria-selected") === "true" || isPlaying(playbackButton(row)));

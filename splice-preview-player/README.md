@@ -1,6 +1,6 @@
 # SINE Splice Preview Player
 
-Splice 검색 결과에서 현재 페이지의 미리 듣기를 선택한 순번부터 개별 WAV로 저장하는 Chrome 확장 프로그램입니다.
+Splice 검색 결과에서 현재 페이지의 미리 듣기를 선택한 순번부터 개별 48 kHz / 24비트 PCM WAV로 저장하는 Chrome 확장 프로그램입니다.
 
 ## 설치와 사용
 
@@ -21,44 +21,46 @@ sequenceDiagram
     participant S as Splice 페이지
     participant F as fetch 후킹
     participant D as decodeAudioData
-    participant A as AudioBuffer
-    participant W as SINE WAV 변환기
+    participant W as SINE 변환기 (페이지)
+    participant C as SINE 컨트롤 패널
     participant O as Offscreen 저장소
     participant P as 지정 폴더
 
-    U->>S: 감지 시작 클릭
-    S->>S: 샘플 재생 버튼 클릭
+    U->>C: 페이지 다운로드 클릭
+    C->>S: 샘플 재생 버튼 클릭
     S->>F: 미리듣기 MP3 요청
     F->>F: Splice 미리듣기 URL 확인
     F-->>S: 원래 fetch 응답 반환
     S->>D: MP3 데이터 디코딩
-    D-->>A: 디코딩된 AudioBuffer 생성
-    D->>W: AudioBuffer 전달
-    W->>W: Float32 PCM → 16-bit PCM 변환
-    W->>W: WAV 헤더 생성
-    W-->>O: audio/wav Blob 전달
+    D-->>W: Float32 AudioBuffer 전달
+    W->>W: 필요하면 Float32 상태에서 48 kHz로 리샘플링
+    W->>W: 24비트 정수 PCM WAV로 인코딩
+    W-->>C: WAV Blob 전달
+    C->>O: WAV와 샘플 메타데이터 전달
     O->>O: 패키지·샘플 파일명 결정
     O->>P: 샘플 WAV 저장
     O->>P: 메타데이터 JSON 저장
     P-->>U: 저장 완료 상태 표시
 ```
 
-핵심 경로는 `미리듣기 MP3 → decodeAudioData() → AudioBuffer → WAV Blob → WAV·JSON 파일`입니다. 네트워크 응답 MP3를 그대로 저장하는 것이 아니라 브라우저의 디코딩 결과를 16비트 PCM WAV로 패키징합니다.
+감지 모드는 필요할 때 Float32 상태에서 48 kHz로 리샘플링한 뒤, 디코딩된 파형을 24비트 PCM으로 한 번만 양자화합니다. 녹음 모드는 탭 오디오를 디코딩해 같은 WAV 규격으로 저장합니다.
 
 **다운로드 현황**은 현재 페이지의 전체 샘플 수와 저장된 샘플 수를 표시합니다. 작업 중에는 시작 번호와 파일명이 현재 샘플로 함께 이동합니다. 중지 후 다시 시작하면 중지 당시의 샘플부터 확인합니다.
 
 패널의 `절약한 크레딧`은 선택한 저장 폴더 안의 JSON 메타데이터 파일 수를 기준으로 계산합니다. Splice는 샘플 하나를 1크레딧으로 안내하므로 JSON 1개를 1크레딧으로 셉니다. 예상 금액은 Splice Sounds 플랜의 월 $12.99·약 100크레딧을 기준으로 `$0.1299/크레딧`을 적용한 참고값이며, 실제 구독 플랜·프로모션·환율에 따라 달라질 수 있습니다. [Splice 요금 안내](https://splice.com/plans)
 
-감지로 새 WAV를 저장하면 JSON의 `duration`에 Splice 목록 길이를, `preview_duration_seconds`에 플레이어가 실제 재생하는 오디오 길이를 기록합니다. 이전 감지 모드가 저장한 짧은 WAV는 저장 상태 확인 시 다시 처리합니다.
+감지로 새 WAV를 저장하면 JSON의 `duration`에 Splice 목록 길이를, `preview_duration_seconds`에 저장된 미리 듣기의 오디오 길이를 기록합니다.
 
 ## 저장 파일
 
-선택한 폴더 아래의 `<팩 이름>/`에 각 샘플의 16비트 PCM WAV와 같은 기본 이름의 JSON을 저장합니다.
+선택한 폴더 아래의 `<팩 이름>/`에 각 샘플의 48 kHz / 24비트 PCM WAV와 같은 기본 이름의 JSON을 저장합니다. 패널에는 `WAV 4824`로 표시합니다.
 
 JSON에는 Splice에 표시된 원래 파일명, Key, BPM, 팩 이름과 링크, One-Shot/Loop, 길이, 태그, 악기, 장르, 검색 페이지와 녹음 시각이 포함됩니다. 화면에서 확인할 수 없는 단일 값은 `null`입니다. 악기와 장르는 Splice 분류와 일치하는 태그를 사용하며, 원래 태그는 그대로 보존합니다.
 
 ## 중복 확인
 
 선택한 폴더에서 `<팩 이름>/<샘플 기본 이름>.json`이 있으면 다운로드 완료로 표시하고 건너뜁니다. 이전 버전의 날짜 폴더에 저장된 JSON도 인식합니다. 같은 이름의 샘플도 팩이 다르면 별도로 처리합니다. 샘플을 다시 저장하려면 해당 JSON을 이동하거나 삭제한 뒤 다시 시작합니다.
+
+48 kHz / 24비트 형식은 새로 저장하는 WAV에 적용됩니다. 기존 16비트 WAV를 이 규격으로 다시 받으려면 미리 듣기를 다시 감지해 저장합니다.
 
 다른 OS에서 내역을 이어 쓰려면 저장소의 `download-history` 안에 있는 팩별 폴더를 각 OS에서 선택한 저장 폴더에 복사합니다. 예를 들어 Windows에서는 `Downloads\SINE\<팩 이름>\<샘플 기본 이름>.json`에 둡니다.

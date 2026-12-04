@@ -1,12 +1,12 @@
 {
   "manifest_version": 3,
   "name": "SINE Splice Preview Player",
-  "version": "0.7.7",
+  "version": "0.7.8",
   "description": "Save Splice previews as individual WAV files with metadata.",
   "content_scripts": [
     {
       "matches": ["https://splice.com/*", "https://www.splice.com/*"],
-      "js": ["preview-response.js"],
+      "js": ["wav.js", "preview-response.js"],
       "run_at": "document_start",
       "world": "MAIN"
     },
@@ -16,6 +16,7 @@
         "https://www.splice.com/*"
       ],
       "js": [
+        "wav.js",
         "metadata.js",
         "player.js"
       ],

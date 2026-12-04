@@ -153,9 +153,10 @@ async function saveSample({ data, metadata, folderId }) {
       const oldAudio = await readFile(directory, audioFile);
 
       const recording = await fetch(data).then((response) => response.blob());
-      const context = new OfflineAudioContext(2, 1, 48000);
       const fromPreview = metadata.capture_method === "decoded-preview";
-      const { wav, duration } = await decodeWav(recording, context, fromPreview);
+      const { wav, duration } = fromPreview
+        ? { wav: recording, duration: await sineWav.previewDuration(recording) }
+        : await decodeWav(recording);
       if (fromPreview) notesMetadata.preview_duration_seconds = Number(duration.toFixed(3));
       const notes = new Blob([JSON.stringify(notesMetadata, null, 2) + "\n"], { type: "application/json" });
       const backup = oldAudio && await oldAudio.arrayBuffer();

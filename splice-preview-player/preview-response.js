@@ -3,7 +3,6 @@
 
   const previewOrigin = "https://spliceproduction.s3.us-west-1.amazonaws.com";
   const previewPath = /^\/audio_samples\/[^/]+\/[^/]+\.mp3$/i;
-  const maxWavBytes = 32 * 1024 * 1024;
   let capture;
 
   function isPreviewUrl(value) {
@@ -39,56 +38,14 @@
     }
   }
 
-  function wavFromAudioBuffer(audio) {
-    const channels = audio.numberOfChannels;
-    const frames = audio.length;
-    const sampleRate = audio.sampleRate;
-    const dataBytes = frames * channels * 2;
-    if (!channels || !frames || !Number.isFinite(sampleRate) ||
-        !Number.isSafeInteger(dataBytes) || dataBytes + 44 > maxWavBytes) {
-      throw new Error("재생용 오디오 데이터의 크기가 올바르지 않습니다.");
-    }
-
-    const bytes = new ArrayBuffer(dataBytes + 44);
-    const view = new DataView(bytes);
-    function tag(offset, value) {
-      for (let index = 0; index < value.length; index++) view.setUint8(offset + index, value.charCodeAt(index));
-    }
-    tag(0, "RIFF");
-    view.setUint32(4, dataBytes + 36, true);
-    tag(8, "WAVE");
-    tag(12, "fmt ");
-    view.setUint32(16, 16, true);
-    view.setUint16(20, 1, true);
-    view.setUint16(22, channels, true);
-    view.setUint32(24, sampleRate, true);
-    view.setUint32(28, sampleRate * channels * 2, true);
-    view.setUint16(32, channels * 2, true);
-    view.setUint16(34, 16, true);
-    tag(36, "data");
-    view.setUint32(40, dataBytes, true);
-
-    const channelData = Array.from({ length: channels }, (_, index) => audio.getChannelData(index));
-    let offset = 44;
-    for (let frame = 0; frame < frames; frame++) {
-      for (const channel of channelData) {
-        const value = Math.max(-1, Math.min(1, channel[frame]));
-        view.setInt16(offset, Math.round(value * (value < 0 ? 32768 : 32767)), true);
-        offset += 2;
-      }
-    }
-    return new Blob([bytes], { type: "audio/wav" });
-  }
-
   function observeDecoded(active, audio) {
     if (capture !== active || !active.claimed || active.delivered) return;
     if (!audio || Math.abs(audio.duration - active.expectedSeconds) > 1.25) return;
     active.delivered = true;
-    try {
-      finish(active, { blob: wavFromAudioBuffer(audio), duration: audio.duration });
-    } catch (error) {
-      finish(active, { error: error.message });
-    }
+    sineWav.fromPreview(audio).then(
+      (result) => finish(active, result),
+      (error) => finish(active, { error: error.message }),
+    );
   }
 
   document.addEventListener("sine:preview-arm", ({ detail }) => {
