@@ -1,0 +1,48 @@
+{
+  "manifest_version": 3,
+  "name": "splice-downloader",
+  "version": "0.7.9",
+  "description": "Save Splice previews as individual WAV files with metadata.",
+  "content_scripts": [
+    {
+      "matches": ["https://splice.com/*", "https://www.splice.com/*"],
+      "js": ["wav.js", "preview-response.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://splice.com/*",
+        "https://www.splice.com/*"
+      ],
+      "js": [
+        "wav.js",
+        "metadata.js",
+        "player.js"
+      ],
+      "run_at": "document_idle",
+      "css": [
+        "row-status.css"
+      ]
+    }
+  ],
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "offscreen"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "fonts/*.woff2"
+      ],
+      "matches": [
+        "https://splice.com/*",
+        "https://www.splice.com/*"
+      ]
+    }
+  ]
+}

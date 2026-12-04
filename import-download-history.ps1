@@ -11,7 +11,8 @@ $downloadedArchive = $null
 try {
     if (!$ArchivePath) {
         $downloadedArchive = [IO.Path]::GetTempFileName()
-        Invoke-WebRequest -UseBasicParsing -Uri 'https://codeload.github.com/overjoy1008/SINE/zip/refs/heads/main' -OutFile $downloadedArchive
+        # The legacy 48 kHz / 16-bit history is available in this snapshot.
+        Invoke-WebRequest -UseBasicParsing -Uri 'https://codeload.github.com/overjoy1008/SINE/zip/06b6f56c2465f817a4457ba7d549450e0034c0db' -OutFile $downloadedArchive
         $ArchivePath = $downloadedArchive
     }
 
