@@ -11,6 +11,40 @@ Splice 검색 결과에서 현재 페이지의 미리 듣기를 선택한 순번
 
 **페이지 다운로드**는 탭 공유 없이 선택한 샘플의 재생을 시작합니다. Splice 플레이어가 미리 듣기 응답을 복원하고 디코딩한 재생용 오디오 버퍼가 준비되면 WAV와 JSON을 저장하고 다음 샘플로 넘어갑니다. 응답이 없거나, 부분 응답이거나, 재생용 버퍼를 확인할 수 없으면 해당 샘플을 건너뜁니다. 이미 플레이어에 캐시된 샘플은 탭을 새로고침해야 다시 감지할 수 있습니다. 이 모드에서 저장된 JSON의 `capture_method`는 `decoded-preview`입니다.
 
+### 감지 모드 데이터 흐름
+
+페이지 다운로드는 스피커에서 나는 소리를 다시 녹음하지 않습니다. Splice가 브라우저 내부에서 디코딩한 `AudioBuffer`를 받아 WAV로 변환합니다. 따라서 OS 볼륨, 시스템 음소거, 스피커 출력 여부와 무관하며 다른 프로그램의 소리도 포함하지 않습니다.
+
+```mermaid
+sequenceDiagram
+    participant U as 사용자
+    participant S as Splice 페이지
+    participant F as fetch 후킹
+    participant D as decodeAudioData
+    participant A as AudioBuffer
+    participant W as SINE WAV 변환기
+    participant O as Offscreen 저장소
+    participant P as 지정 폴더
+
+    U->>S: 감지 시작 클릭
+    S->>S: 샘플 재생 버튼 클릭
+    S->>F: 미리듣기 MP3 요청
+    F->>F: Splice 미리듣기 URL 확인
+    F-->>S: 원래 fetch 응답 반환
+    S->>D: MP3 데이터 디코딩
+    D-->>A: 디코딩된 AudioBuffer 생성
+    D->>W: AudioBuffer 전달
+    W->>W: Float32 PCM → 16-bit PCM 변환
+    W->>W: WAV 헤더 생성
+    W-->>O: audio/wav Blob 전달
+    O->>O: 패키지·샘플 파일명 결정
+    O->>P: 샘플 WAV 저장
+    O->>P: 메타데이터 JSON 저장
+    P-->>U: 저장 완료 상태 표시
+```
+
+핵심 경로는 `미리듣기 MP3 → decodeAudioData() → AudioBuffer → WAV Blob → WAV·JSON 파일`입니다. 네트워크 응답 MP3를 그대로 저장하는 것이 아니라 브라우저의 디코딩 결과를 16비트 PCM WAV로 패키징합니다.
+
 **다운로드 현황**은 현재 페이지의 전체 샘플 수와 저장된 샘플 수를 표시합니다. 작업 중에는 시작 번호와 파일명이 현재 샘플로 함께 이동합니다. 중지 후 다시 시작하면 중지 당시의 샘플부터 확인합니다.
 
 감지로 새 WAV를 저장하면 JSON의 `duration`에 Splice 목록 길이를, `preview_duration_seconds`에 플레이어가 실제 재생하는 오디오 길이를 기록합니다. 이전 감지 모드가 저장한 짧은 WAV는 저장 상태 확인 시 다시 처리합니다.
