@@ -1,0 +1,29 @@
+{
+  "sample": "OLIVER_97_perc_mixready_pilgrim.wav",
+  "key": null,
+  "bpm": 97,
+  "pack": "Oliver: Power Tools Decades - 90's",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "pop",
+    "90s"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:27:29.506Z",
+  "audio_file": "OLIVER_97_perc_mixready_pilgrim.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.50775,
+  "preview_duration_seconds": 2.508
+}

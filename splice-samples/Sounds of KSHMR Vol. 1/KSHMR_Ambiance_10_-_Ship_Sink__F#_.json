@@ -1,0 +1,30 @@
+{
+  "sample": "KSHMR_Ambiance_10_-_Ship_Sink__F#_.aif",
+  "key": "F#",
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-1",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "edm",
+    "ambience",
+    "kshmr"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-1/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:05:10.880Z",
+  "audio_file": "KSHMR_Ambiance_10_-_Ship_Sink__F#_.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.96325,
+  "preview_duration_seconds": 4.963
+}

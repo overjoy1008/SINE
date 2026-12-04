@@ -1,0 +1,30 @@
+{
+  "sample": "OLIVER_music_loop_vhs_alchemy_60_G.wav",
+  "key": "G",
+  "bpm": 60,
+  "pack": "Oliver: Power Tools Sample Pack",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools",
+  "sample_type": "loop",
+  "tags": [
+    "music",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:32",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:30:15.416Z",
+  "audio_file": "OLIVER_music_loop_vhs_alchemy_60_G.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 32.02610416666667,
+  "preview_duration_seconds": 32.026
+}

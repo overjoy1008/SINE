@@ -1,0 +1,29 @@
+{
+  "sample": "DECAP_DTKX_vocal_adlib_ohhh_shout.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "DECAP - Drums That Knock X",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-x",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "vocals",
+    "shouts",
+    "adlib"
+  ],
+  "instruments": [
+    "drums",
+    "vocals"
+  ],
+  "genres": [],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-x/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:01:49.756Z",
+  "audio_file": "DECAP_DTKX_vocal_adlib_ohhh_shout.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.0897916666666667,
+  "preview_duration_seconds": 2.09
+}

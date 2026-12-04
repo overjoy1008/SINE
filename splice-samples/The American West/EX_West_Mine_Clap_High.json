@@ -1,0 +1,34 @@
+{
+  "sample": "EX_West_Mine_Clap_High.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "The American West",
+  "pack_url": "https://splice.com/sounds/packs/splice-soundscapes/splice-explores-american-west",
+  "sample_type": "one-shot",
+  "tags": [
+    "percussion",
+    "cinematic",
+    "drums",
+    "claps",
+    "experimental"
+  ],
+  "instruments": [
+    "percussion",
+    "drums",
+    "claps"
+  ],
+  "genres": [
+    "cinematic",
+    "experimental"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/splice-soundscapes/splice-explores-american-west/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:03:02.914Z",
+  "audio_file": "EX_West_Mine_Clap_High.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.7052916666666667,
+  "preview_duration_seconds": 0.705
+}

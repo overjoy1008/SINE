@@ -1,0 +1,41 @@
+{
+  "sample": "dp_kick_live_old.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Dream Pop",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/dream-pop",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "kicks",
+    "pop",
+    "indie electronic",
+    "indie",
+    "shoegaze",
+    "chillwave",
+    "indie pop",
+    "dream pop"
+  ],
+  "instruments": [
+    "drums",
+    "kicks"
+  ],
+  "genres": [
+    "pop",
+    "indie electronic",
+    "shoegaze",
+    "chillwave",
+    "indie pop",
+    "dream pop"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/dream-pop/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:09:20.581Z",
+  "audio_file": "dp_kick_live_old.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.5485625,
+  "preview_duration_seconds": 0.549
+}

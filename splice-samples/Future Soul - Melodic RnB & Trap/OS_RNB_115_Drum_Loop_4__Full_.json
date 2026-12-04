@@ -1,0 +1,31 @@
+{
+  "sample": "OS_RNB_115_Drum_Loop_4__Full_.wav",
+  "key": null,
+  "bpm": 115,
+  "pack": "Future Soul - Melodic RnB & Trap",
+  "pack_url": "https://splice.com/sounds/packs/origin-sound/origin-sound-future-soul",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "grooves",
+    "trap",
+    "rnb"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "trap",
+    "rnb"
+  ],
+  "duration": "0:17",
+  "source_page": "https://splice.com/sounds/packs/origin-sound/origin-sound-future-soul/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:21:52.213Z",
+  "audio_file": "OS_RNB_115_Drum_Loop_4__Full_.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 16.744479166666668,
+  "preview_duration_seconds": 16.744
+}

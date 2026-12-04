@@ -1,0 +1,32 @@
+{
+  "sample": "DECAP_DTKX_86_percussion_loop_rich_clap_clean.wav",
+  "key": null,
+  "bpm": 86,
+  "pack": "DECAP - Drums That Knock X",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-x",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "hip hop",
+    "drums",
+    "claps"
+  ],
+  "instruments": [
+    "percussion",
+    "drums",
+    "claps"
+  ],
+  "genres": [
+    "hip hop"
+  ],
+  "duration": "0:11",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-x/samples?page=8",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:02:37.547Z",
+  "audio_file": "DECAP_DTKX_86_percussion_loop_rich_clap_clean.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 11.206520833333334,
+  "preview_duration_seconds": 11.207
+}

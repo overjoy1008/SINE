@@ -1,0 +1,41 @@
+{
+  "sample": "dp_guitar_electric_tape_harmonic_B.wav",
+  "key": "B",
+  "bpm": null,
+  "pack": "Dream Pop",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/dream-pop",
+  "sample_type": "one-shot",
+  "tags": [
+    "guitar",
+    "electric",
+    "pop",
+    "indie electronic",
+    "indie",
+    "shoegaze",
+    "chillwave",
+    "notes",
+    "indie pop",
+    "dream pop"
+  ],
+  "instruments": [
+    "guitar"
+  ],
+  "genres": [
+    "pop",
+    "indie electronic",
+    "shoegaze",
+    "chillwave",
+    "indie pop",
+    "dream pop"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/dream-pop/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:10:27.324Z",
+  "audio_file": "dp_guitar_electric_tape_harmonic_B.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.048979166666666,
+  "preview_duration_seconds": 4.049
+}

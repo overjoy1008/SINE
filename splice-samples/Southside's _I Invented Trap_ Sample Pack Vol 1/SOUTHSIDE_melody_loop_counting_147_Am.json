@@ -1,0 +1,38 @@
+{
+  "sample": "SOUTHSIDE_melody_loop_counting_147_Am.wav",
+  "key": "A min",
+  "bpm": 147,
+  "pack": "Southside's \"I Invented Trap\" Sample Pack Vol 1.",
+  "pack_url": "https://splice.com/sounds/packs/splice/southside-pack",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "leads",
+    "hip hop",
+    "melody",
+    "mallets",
+    "vibraphone",
+    "plucks",
+    "trap",
+    "layered"
+  ],
+  "instruments": [
+    "synth",
+    "leads",
+    "plucks"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:26",
+  "source_page": "https://splice.com/sounds/packs/splice/southside-pack/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:55:33.329Z",
+  "audio_file": "SOUTHSIDE_melody_loop_counting_147_Am.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 26.1485625,
+  "preview_duration_seconds": 26.149
+}

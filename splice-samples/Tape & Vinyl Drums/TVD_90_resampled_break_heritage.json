@@ -1,0 +1,36 @@
+{
+  "sample": "TVD_90_resampled_break_heritage.wav",
+  "key": null,
+  "bpm": 90,
+  "pack": "Tape & Vinyl Drums",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/tape-and-vinyl-drums",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "breaks",
+    "acoustic",
+    "soul",
+    "grooves",
+    "funk",
+    "tape",
+    "resampled"
+  ],
+  "instruments": [
+    "drums",
+    "breaks"
+  ],
+  "genres": [
+    "soul",
+    "funk"
+  ],
+  "duration": "0:11",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/tape-and-vinyl-drums/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:36:53.917Z",
+  "audio_file": "TVD_90_resampled_break_heritage.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 10.7101875,
+  "preview_duration_seconds": 10.71
+}

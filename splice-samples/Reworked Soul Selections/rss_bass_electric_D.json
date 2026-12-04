@@ -1,0 +1,33 @@
+{
+  "sample": "rss_bass_electric_D.wav",
+  "key": "D",
+  "bpm": null,
+  "pack": "Reworked Soul Selections",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/reworked-soul-selections",
+  "sample_type": "one-shot",
+  "tags": [
+    "bass",
+    "hip hop",
+    "soul",
+    "electric",
+    "boom bap"
+  ],
+  "instruments": [
+    "bass"
+  ],
+  "genres": [
+    "hip hop",
+    "soul",
+    "boom bap"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/reworked-soul-selections/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:07:05.404Z",
+  "audio_file": "rss_bass_electric_D.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.8881458333333333,
+  "preview_duration_seconds": 0.888
+}

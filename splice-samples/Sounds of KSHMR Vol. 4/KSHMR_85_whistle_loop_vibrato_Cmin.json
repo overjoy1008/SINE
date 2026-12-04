@@ -1,0 +1,31 @@
+{
+  "sample": "KSHMR_85_whistle_loop_vibrato_Cmin.wav",
+  "key": "C min",
+  "bpm": 85,
+  "pack": "Sounds of KSHMR Vol. 4",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "edm",
+    "vibrato",
+    "kshmr",
+    "whistle"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack/samples?page=9",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T04:46:45.966Z",
+  "audio_file": "KSHMR_85_whistle_loop_vibrato_Cmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 5.6946875,
+  "preview_duration_seconds": 5.695
+}

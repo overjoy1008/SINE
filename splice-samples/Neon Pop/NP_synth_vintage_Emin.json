@@ -1,0 +1,35 @@
+{
+  "sample": "NP_synth_vintage_Emin.wav",
+  "key": "E min",
+  "bpm": null,
+  "pack": "Neon Pop  ",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/neon-pop",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "chords",
+    "keys",
+    "pop",
+    "synthwave",
+    "synth-pop"
+  ],
+  "instruments": [
+    "synth",
+    "keys"
+  ],
+  "genres": [
+    "pop",
+    "synthwave",
+    "synth-pop"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/neon-pop/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:18:38.125Z",
+  "audio_file": "NP_synth_vintage_Emin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.519166666666667,
+  "preview_duration_seconds": 4.519
+}

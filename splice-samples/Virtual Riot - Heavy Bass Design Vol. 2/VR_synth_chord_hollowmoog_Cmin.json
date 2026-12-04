@@ -1,0 +1,31 @@
+{
+  "sample": "VR_synth_chord_hollowmoog_Cmin.wav",
+  "key": "C min",
+  "bpm": null,
+  "pack": "Virtual Riot - Heavy Bass Design Vol. 2",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/virtual-riot-heavy-bass-design-vol-2",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "edm",
+    "chords",
+    "tearout dubstep"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "edm",
+    "tearout dubstep"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/disciple-samples/virtual-riot-heavy-bass-design-vol-2/samples?page=8",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:32:34.302Z",
+  "audio_file": "VR_synth_chord_hollowmoog_Cmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.911,
+  "preview_duration_seconds": 4.911
+}

@@ -1,0 +1,41 @@
+{
+  "sample": "dp_117_guitar_loop_inyou_rhythm_Amaj.wav",
+  "key": "A maj",
+  "bpm": 117,
+  "pack": "Dream Pop",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/dream-pop",
+  "sample_type": "loop",
+  "tags": [
+    "guitar",
+    "electric",
+    "chords",
+    "pop",
+    "indie electronic",
+    "indie",
+    "shoegaze",
+    "chillwave",
+    "indie pop",
+    "dream pop"
+  ],
+  "instruments": [
+    "guitar"
+  ],
+  "genres": [
+    "pop",
+    "indie electronic",
+    "shoegaze",
+    "chillwave",
+    "indie pop",
+    "dream pop"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/dream-pop/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:09:23.698Z",
+  "audio_file": "dp_117_guitar_loop_inyou_rhythm_Amaj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 16.457125,
+  "preview_duration_seconds": 16.457
+}

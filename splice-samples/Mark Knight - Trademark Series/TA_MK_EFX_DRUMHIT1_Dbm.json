@@ -1,0 +1,34 @@
+{
+  "sample": "TA_MK_EFX_DRUMHIT1_Dbm.wav",
+  "key": "C# min",
+  "bpm": null,
+  "pack": "Mark Knight - Trademark Series",
+  "pack_url": "https://splice.com/sounds/packs/toolroom-records/toolroom-trademark-series-mark-knight",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "fx",
+    "house",
+    "techno",
+    "tech house"
+  ],
+  "instruments": [
+    "drums",
+    "fx"
+  ],
+  "genres": [
+    "house",
+    "techno",
+    "tech house"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/toolroom-records/toolroom-trademark-series-mark-knight/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:58:14.843Z",
+  "audio_file": "TA_MK_EFX_DRUMHIT1_Dbm.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 6.321625,
+  "preview_duration_seconds": 6.322
+}

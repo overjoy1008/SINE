@@ -1,0 +1,36 @@
+{
+  "sample": "BOI1DA_melodic_loop_pad_4bar_110_G#min.wav",
+  "key": "G# min",
+  "bpm": 110,
+  "pack": "Boi-1da Soundkit: Bare Sounds for Your Headtop",
+  "pack_url": "https://splice.com/sounds/packs/splice/boi-1da-soundkit-bare-sounds-for-your-headtop",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "pads",
+    "hip hop",
+    "melody",
+    "dancehall",
+    "trap",
+    "pop"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "hip hop",
+    "dancehall",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:09",
+  "source_page": "https://splice.com/sounds/packs/splice/boi-1da-soundkit-bare-sounds-for-your-headtop/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:12:15.262Z",
+  "audio_file": "BOI1DA_melodic_loop_pad_4bar_110_G#min.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 8.751,
+  "preview_duration_seconds": 8.751
+}

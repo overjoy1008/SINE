@@ -1,0 +1,32 @@
+{
+  "sample": "ELIMINATE_bass_hit_kickinit2_Bmin.wav",
+  "key": "B min",
+  "bpm": null,
+  "pack": "Eliminate - Cyber Trap Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/eliminate-cyber-trap-vol-1",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "bass",
+    "trap edm",
+    "bass music"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "trap edm",
+    "bass music"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/disciple-samples/eliminate-cyber-trap-vol-1/samples?page=14",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:20:44.931Z",
+  "audio_file": "ELIMINATE_bass_hit_kickinit2_Bmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.6457083333333333,
+  "preview_duration_seconds": 1.646
+}

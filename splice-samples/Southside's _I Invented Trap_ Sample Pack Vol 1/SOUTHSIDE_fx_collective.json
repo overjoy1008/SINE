@@ -1,0 +1,34 @@
+{
+  "sample": "SOUTHSIDE_fx_collective.wav",
+  "key": "E",
+  "bpm": null,
+  "pack": "Southside's \"I Invented Trap\" Sample Pack Vol 1.",
+  "pack_url": "https://splice.com/sounds/packs/splice/southside-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "vocals",
+    "hip hop",
+    "male",
+    "trap",
+    "chants"
+  ],
+  "instruments": [
+    "fx",
+    "vocals"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/splice/southside-pack/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:56:16.886Z",
+  "audio_file": "SOUTHSIDE_fx_collective.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.9591666666666667,
+  "preview_duration_seconds": 1.959
+}

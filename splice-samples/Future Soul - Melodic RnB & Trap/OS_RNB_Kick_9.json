@@ -1,0 +1,32 @@
+{
+  "sample": "OS_RNB_Kick_9.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Future Soul - Melodic RnB & Trap",
+  "pack_url": "https://splice.com/sounds/packs/origin-sound/origin-sound-future-soul",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "kicks",
+    "trap",
+    "rnb"
+  ],
+  "instruments": [
+    "drums",
+    "kicks"
+  ],
+  "genres": [
+    "trap",
+    "rnb"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/origin-sound/origin-sound-future-soul/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:21:57.324Z",
+  "audio_file": "OS_RNB_Kick_9.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.5746875,
+  "preview_duration_seconds": 0.575
+}

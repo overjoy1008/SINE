@@ -1,0 +1,32 @@
+{
+  "sample": "OLIVER_80_drum_fill_kick_scratch_fill.wav",
+  "key": null,
+  "bpm": 80,
+  "pack": "Oliver: Power Tools Decades - 90's",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "kicks",
+    "fills",
+    "pop",
+    "90s"
+  ],
+  "instruments": [
+    "drums",
+    "kicks"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:27:22.882Z",
+  "audio_file": "OLIVER_80_drum_fill_kick_scratch_fill.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.5412083333333333,
+  "preview_duration_seconds": 1.541
+}

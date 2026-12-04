@@ -1,0 +1,35 @@
+{
+  "sample": "EX_West_Yosemite_Woodpecker_Call_Phrase.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "The American West",
+  "pack_url": "https://splice.com/sounds/packs/splice-soundscapes/splice-explores-american-west",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "cinematic",
+    "textures",
+    "foley",
+    "birds",
+    "experimental",
+    "animals",
+    "found sounds"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "cinematic",
+    "experimental"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/splice-soundscapes/splice-explores-american-west/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:03:56.492Z",
+  "audio_file": "EX_West_Yosemite_Woodpecker_Call_Phrase.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.205708333333333,
+  "preview_duration_seconds": 4.206
+}

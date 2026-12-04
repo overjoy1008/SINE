@@ -1,0 +1,30 @@
+{
+  "sample": "OLIVER_music_loop_ill_be_shore_100.wav",
+  "key": null,
+  "bpm": 100,
+  "pack": "Oliver: Power Tools Sample Pack",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools",
+  "sample_type": "loop",
+  "tags": [
+    "music",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:19",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools/samples?page=12",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:31:03.164Z",
+  "audio_file": "OLIVER_music_loop_ill_be_shore_100.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 19.226104166666666,
+  "preview_duration_seconds": 19.226
+}

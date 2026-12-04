@@ -1,0 +1,40 @@
+{
+  "sample": "SOUTHSIDE_808_biggie_biggs_C#.wav",
+  "key": "C#",
+  "bpm": null,
+  "pack": "Southside's \"I Invented Trap\" Sample Pack Vol 1.",
+  "pack_url": "https://splice.com/sounds/packs/splice/southside-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "bass",
+    "drums",
+    "kicks",
+    "hip hop",
+    "sub",
+    "808",
+    "trap"
+  ],
+  "instruments": [
+    "synth",
+    "bass",
+    "drums",
+    "kicks",
+    "sub",
+    "808"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/splice/southside-pack/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:54:48.617Z",
+  "audio_file": "SOUTHSIDE_808_biggie_biggs_C#.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.4106041666666667,
+  "preview_duration_seconds": 1.411
+}

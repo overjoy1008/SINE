@@ -1,0 +1,33 @@
+{
+  "sample": "OLIVER_fx_m1_wind_drop.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Oliver: Power Tools Sample Pack",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "disco",
+    "funk",
+    "downers",
+    "pop"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:27:24.380Z",
+  "audio_file": "OLIVER_fx_m1_wind_drop.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.754270833333333,
+  "preview_duration_seconds": 4.754
+}

@@ -1,0 +1,35 @@
+{
+  "sample": "NP_synth_chaos_Dmin.wav",
+  "key": "D min",
+  "bpm": null,
+  "pack": "Neon Pop  ",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/neon-pop",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "fx",
+    "textures",
+    "pop",
+    "synthwave",
+    "synth-pop"
+  ],
+  "instruments": [
+    "synth",
+    "fx"
+  ],
+  "genres": [
+    "pop",
+    "synthwave",
+    "synth-pop"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/neon-pop/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:17:27.116Z",
+  "audio_file": "NP_synth_chaos_Dmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.40325,
+  "preview_duration_seconds": 2.403
+}

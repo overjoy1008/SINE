@@ -1,0 +1,36 @@
+{
+  "sample": "SS_MA_102_sax_rip_evora_Dbmaj.wav",
+  "key": "C# maj",
+  "bpm": 102,
+  "pack": "Modern Afrobeat with ISS 814",
+  "pack_url": "https://splice.com/sounds/packs/splice-sessions/ss_modern_afrobeat_iss814",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "brass & woodwinds",
+    "trumpet",
+    "leads",
+    "afropop & afrobeats",
+    "west african",
+    "senegalese"
+  ],
+  "instruments": [
+    "synth",
+    "brass & woodwinds",
+    "trumpet",
+    "leads"
+  ],
+  "genres": [
+    "afropop & afrobeats"
+  ],
+  "duration": "0:19",
+  "source_page": "https://splice.com/sounds/packs/splice-sessions/ss_modern_afrobeat_iss814/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:07:44.679Z",
+  "audio_file": "SS_MA_102_sax_rip_evora_Dbmaj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 18.86039583333333,
+  "preview_duration_seconds": 18.86
+}

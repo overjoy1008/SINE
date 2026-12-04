@@ -1,0 +1,32 @@
+{
+  "sample": "KSHMR_100_arabic_guitar_loop_dark_riff_Bmin.wav",
+  "key": "B min",
+  "bpm": 100,
+  "pack": "Sounds of KSHMR Vol. 4",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack",
+  "sample_type": "loop",
+  "tags": [
+    "acoustic",
+    "guitar",
+    "edm",
+    "low",
+    "riffs",
+    "kshmr"
+  ],
+  "instruments": [
+    "guitar"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack/samples?page=13",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T04:48:33.597Z",
+  "audio_file": "KSHMR_100_arabic_guitar_loop_dark_riff_Bmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 9.639166666666666,
+  "preview_duration_seconds": 9.639
+}

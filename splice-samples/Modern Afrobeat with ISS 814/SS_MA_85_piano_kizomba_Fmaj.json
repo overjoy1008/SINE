@@ -1,0 +1,33 @@
+{
+  "sample": "SS_MA_85_piano_kizomba_Fmaj.wav",
+  "key": "F maj",
+  "bpm": 85,
+  "pack": "Modern Afrobeat with ISS 814",
+  "pack_url": "https://splice.com/sounds/packs/splice-sessions/ss_modern_afrobeat_iss814",
+  "sample_type": "loop",
+  "tags": [
+    "keys",
+    "piano",
+    "chords",
+    "afropop & afrobeats",
+    "west african",
+    "senegalese"
+  ],
+  "instruments": [
+    "keys",
+    "piano"
+  ],
+  "genres": [
+    "afropop & afrobeats"
+  ],
+  "duration": "0:23",
+  "source_page": "https://splice.com/sounds/packs/splice-sessions/ss_modern_afrobeat_iss814/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:06:19.683Z",
+  "audio_file": "SS_MA_85_piano_kizomba_Fmaj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 22.622020833333334,
+  "preview_duration_seconds": 22.622
+}

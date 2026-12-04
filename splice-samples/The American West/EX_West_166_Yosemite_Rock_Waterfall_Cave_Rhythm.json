@@ -1,0 +1,32 @@
+{
+  "sample": "EX_West_166_Yosemite_Rock_Waterfall_Cave_Rhythm.wav",
+  "key": null,
+  "bpm": 166,
+  "pack": "The American West",
+  "pack_url": "https://splice.com/sounds/packs/splice-soundscapes/splice-explores-american-west",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "drums",
+    "cinematic",
+    "experimental"
+  ],
+  "instruments": [
+    "percussion",
+    "drums"
+  ],
+  "genres": [
+    "cinematic",
+    "experimental"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/splice-soundscapes/splice-explores-american-west/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:03:52.100Z",
+  "audio_file": "EX_West_166_Yosemite_Rock_Waterfall_Cave_Rhythm.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 5.825291666666667,
+  "preview_duration_seconds": 5.825
+}

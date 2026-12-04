@@ -1,0 +1,33 @@
+{
+  "sample": "rss_fx_dark_Emin.wav",
+  "key": "E min",
+  "bpm": null,
+  "pack": "Reworked Soul Selections",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/reworked-soul-selections",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "hip hop",
+    "soul",
+    "sweeps",
+    "boom bap"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "hip hop",
+    "soul",
+    "boom bap"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/reworked-soul-selections/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:07:33.956Z",
+  "audio_file": "rss_fx_dark_Emin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.5787708333333335,
+  "preview_duration_seconds": 3.579
+}

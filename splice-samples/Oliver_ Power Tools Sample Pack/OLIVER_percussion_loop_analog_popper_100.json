@@ -1,0 +1,38 @@
+{
+  "sample": "OLIVER_percussion_loop_analog_popper_100.wav",
+  "key": null,
+  "bpm": 100,
+  "pack": "Oliver: Power Tools Sample Pack",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "percussion",
+    "drums",
+    "tops",
+    "disco",
+    "analog",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "synth",
+    "percussion",
+    "drums"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools/samples?page=13",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:31:20.461Z",
+  "audio_file": "OLIVER_percussion_loop_analog_popper_100.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.429375,
+  "preview_duration_seconds": 2.429
+}

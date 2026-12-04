@@ -1,0 +1,37 @@
+{
+  "sample": "KSHMR_104_drum_loop_disco_party_down.wav",
+  "key": null,
+  "bpm": 104,
+  "pack": "Sounds of KSHMR Vol. 4",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "kicks",
+    "snares",
+    "fx",
+    "edm",
+    "disco",
+    "kshmr"
+  ],
+  "instruments": [
+    "drums",
+    "kicks",
+    "snares",
+    "fx"
+  ],
+  "genres": [
+    "edm",
+    "disco"
+  ],
+  "duration": "0:09",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T04:44:58.461Z",
+  "audio_file": "KSHMR_104_drum_loop_disco_party_down.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 9.273458333333334,
+  "preview_duration_seconds": 9.273
+}

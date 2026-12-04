@@ -1,0 +1,34 @@
+{
+  "sample": "KSHMR_Adlib_17_F#m.wav",
+  "key": "F# min",
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "vocals",
+    "cinematic",
+    "edm",
+    "pop",
+    "kshmr",
+    "adlib"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=70",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T02:48:49.537Z",
+  "audio_file": "KSHMR_Adlib_17_F#m.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.205708333333333,
+  "preview_duration_seconds": 4.206
+}

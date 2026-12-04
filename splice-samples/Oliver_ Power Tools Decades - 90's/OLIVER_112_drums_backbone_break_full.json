@@ -1,0 +1,32 @@
+{
+  "sample": "OLIVER_112_drums_backbone_break_full.wav",
+  "key": null,
+  "bpm": 112,
+  "pack": "Oliver: Power Tools Decades - 90's",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "breaks",
+    "grooves",
+    "pop",
+    "90s"
+  ],
+  "instruments": [
+    "drums",
+    "breaks"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:09",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:26:51.534Z",
+  "audio_file": "OLIVER_112_drums_backbone_break_full.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 8.620395833333333,
+  "preview_duration_seconds": 8.62
+}

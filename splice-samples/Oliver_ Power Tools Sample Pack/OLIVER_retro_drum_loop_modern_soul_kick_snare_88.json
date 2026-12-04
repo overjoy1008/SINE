@@ -1,0 +1,39 @@
+{
+  "sample": "OLIVER_retro_drum_loop_modern_soul_kick_snare_88.wav",
+  "key": null,
+  "bpm": 88,
+  "pack": "Oliver: Power Tools Sample Pack",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "kicks",
+    "snares",
+    "soul",
+    "grooves",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "drums",
+    "kicks",
+    "snares"
+  ],
+  "genres": [
+    "soul",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:11",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:27:32.970Z",
+  "audio_file": "OLIVER_retro_drum_loop_modern_soul_kick_snare_88.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 10.945291666666666,
+  "preview_duration_seconds": 10.945
+}

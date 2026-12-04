@@ -1,0 +1,36 @@
+{
+  "sample": "OLIVER_guitar_loop_pocket_groove_key_100_Fmaj.wav",
+  "key": "F maj",
+  "bpm": 100,
+  "pack": "Oliver: Power Tools Sample Pack II",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-2-pack",
+  "sample_type": "loop",
+  "tags": [
+    "guitar",
+    "grooves",
+    "electric",
+    "disco",
+    "keys",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "guitar",
+    "keys"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:19",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-2-pack/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:18:37.143Z",
+  "audio_file": "OLIVER_guitar_loop_pocket_groove_key_100_Fmaj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 19.226104166666666,
+  "preview_duration_seconds": 19.226
+}

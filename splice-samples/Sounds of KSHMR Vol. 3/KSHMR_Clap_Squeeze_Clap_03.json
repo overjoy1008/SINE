@@ -1,0 +1,35 @@
+{
+  "sample": "KSHMR_Clap_Squeeze_Clap_03.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "cinematic",
+    "drums",
+    "claps",
+    "edm",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "drums",
+    "claps"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=46",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T02:40:06.434Z",
+  "audio_file": "KSHMR_Clap_Squeeze_Clap_03.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.6791666666666667,
+  "preview_duration_seconds": 0.679
+}

@@ -1,0 +1,32 @@
+{
+  "sample": "OLIVER_95_fx_loop_mixready_talkative_computations.wav",
+  "key": null,
+  "bpm": 95,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "fx",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:08:35.406Z",
+  "audio_file": "OLIVER_95_fx_loop_mixready_talkative_computations.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 10.1355,
+  "preview_duration_seconds": 10.136
+}

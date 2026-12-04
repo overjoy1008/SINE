@@ -1,0 +1,36 @@
+{
+  "sample": "KSHMR_Flute_25_Melody_118_F.wav",
+  "key": "F",
+  "bpm": 118,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "cinematic",
+    "edm",
+    "brass & woodwinds",
+    "flute",
+    "melody",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "brass & woodwinds",
+    "flute"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=72",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T02:49:35.173Z",
+  "audio_file": "KSHMR_Flute_25_Melody_118_F.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 16.300395833333333,
+  "preview_duration_seconds": 16.3
+}

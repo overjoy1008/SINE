@@ -1,0 +1,35 @@
+{
+  "sample": "OLIVER_percussion_loop_live_tom_groove_110.wav",
+  "key": null,
+  "bpm": 110,
+  "pack": "Oliver: Power Tools Sample Pack",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools",
+  "sample_type": "loop",
+  "tags": [
+    "tops",
+    "drums",
+    "toms",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "drums",
+    "toms"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:09",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools/samples?page=16",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:32:31.539Z",
+  "audio_file": "OLIVER_percussion_loop_live_tom_groove_110.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 8.777125,
+  "preview_duration_seconds": 8.777
+}

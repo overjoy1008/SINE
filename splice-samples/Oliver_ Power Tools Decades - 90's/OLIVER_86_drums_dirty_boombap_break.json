@@ -1,0 +1,34 @@
+{
+  "sample": "OLIVER_86_drums_dirty_boombap_break.wav",
+  "key": null,
+  "bpm": 86,
+  "pack": "Oliver: Power Tools Decades - 90's",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "breaks",
+    "hip hop",
+    "dirty",
+    "boom bap",
+    "90s"
+  ],
+  "instruments": [
+    "drums",
+    "breaks"
+  ],
+  "genres": [
+    "hip hop",
+    "boom bap"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:26:55.369Z",
+  "audio_file": "OLIVER_86_drums_dirty_boombap_break.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 5.6163125,
+  "preview_duration_seconds": 5.616
+}

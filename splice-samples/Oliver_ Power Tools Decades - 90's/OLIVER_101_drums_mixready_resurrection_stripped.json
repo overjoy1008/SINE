@@ -1,0 +1,31 @@
+{
+  "sample": "OLIVER_101_drums_mixready_resurrection_stripped.wav",
+  "key": null,
+  "bpm": 101,
+  "pack": "Oliver: Power Tools Decades - 90's",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "grooves",
+    "pop",
+    "stripped",
+    "90s"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:28:03.872Z",
+  "audio_file": "OLIVER_101_drums_mixready_resurrection_stripped.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 9.5346875,
+  "preview_duration_seconds": 9.535
+}

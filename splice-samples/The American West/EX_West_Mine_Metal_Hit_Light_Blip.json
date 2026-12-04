@@ -1,0 +1,35 @@
+{
+  "sample": "EX_West_Mine_Metal_Hit_Light_Blip.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "The American West",
+  "pack_url": "https://splice.com/sounds/packs/splice-soundscapes/splice-explores-american-west",
+  "sample_type": "one-shot",
+  "tags": [
+    "percussion",
+    "fx",
+    "cinematic",
+    "metallic",
+    "light",
+    "experimental",
+    "found sounds"
+  ],
+  "instruments": [
+    "percussion",
+    "fx"
+  ],
+  "genres": [
+    "cinematic",
+    "experimental"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/splice-soundscapes/splice-explores-american-west/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:04:00.294Z",
+  "audio_file": "EX_West_Mine_Metal_Hit_Light_Blip.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.36570833333333336,
+  "preview_duration_seconds": 0.366
+}

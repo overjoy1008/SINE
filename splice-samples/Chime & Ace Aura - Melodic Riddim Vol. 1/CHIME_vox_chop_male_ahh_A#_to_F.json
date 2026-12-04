@@ -1,0 +1,32 @@
+{
+  "sample": "CHIME_vox_chop_male_ahh_A#_to_F.wav",
+  "key": "F",
+  "bpm": null,
+  "pack": "Chime & Ace Aura - Melodic Riddim Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/disciple-samples-chime-ace-aura-melodic-riddim-vol-1",
+  "sample_type": "one-shot",
+  "tags": [
+    "vocals",
+    "male",
+    "chops",
+    "tearout dubstep",
+    "color bass",
+    "riddim dubstep"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "tearout dubstep"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/disciple-samples/disciple-samples-chime-ace-aura-melodic-riddim-vol-1/samples?page=29",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:15:05.571Z",
+  "audio_file": "CHIME_vox_chop_male_ahh_A#_to_F.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.201625,
+  "preview_duration_seconds": 1.202
+}

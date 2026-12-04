@@ -1,0 +1,33 @@
+{
+  "sample": "ELIMINATE_ride_angryperson.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Eliminate - Cyber Trap Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/eliminate-cyber-trap-vol-1",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "cymbals",
+    "rides",
+    "trap edm",
+    "bass music"
+  ],
+  "instruments": [
+    "drums",
+    "cymbals"
+  ],
+  "genres": [
+    "trap edm",
+    "bass music"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/disciple-samples/eliminate-cyber-trap-vol-1/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:19:09.177Z",
+  "audio_file": "ELIMINATE_ride_angryperson.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.6457083333333333,
+  "preview_duration_seconds": 1.646
+}

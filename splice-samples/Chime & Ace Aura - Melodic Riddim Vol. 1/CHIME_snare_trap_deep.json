@@ -1,0 +1,32 @@
+{
+  "sample": "CHIME_snare_trap_deep.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Chime & Ace Aura - Melodic Riddim Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/disciple-samples-chime-ace-aura-melodic-riddim-vol-1",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "snares",
+    "tearout dubstep",
+    "color bass",
+    "riddim dubstep"
+  ],
+  "instruments": [
+    "drums",
+    "snares"
+  ],
+  "genres": [
+    "tearout dubstep"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/disciple-samples/disciple-samples-chime-ace-aura-melodic-riddim-vol-1/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:06:44.669Z",
+  "audio_file": "CHIME_snare_trap_deep.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.8359166666666666,
+  "preview_duration_seconds": 0.836
+}

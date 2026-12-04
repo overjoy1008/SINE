@@ -1,0 +1,31 @@
+{
+  "sample": "OLIVER_perc_bell_D#.wav",
+  "key": "D#",
+  "bpm": null,
+  "pack": "Oliver: Power Tools Decades - 90's",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s",
+  "sample_type": "one-shot",
+  "tags": [
+    "percussion",
+    "bells",
+    "pop",
+    "90s"
+  ],
+  "instruments": [
+    "percussion",
+    "bells"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:28:11.270Z",
+  "audio_file": "OLIVER_perc_bell_D#.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.9926458333333333,
+  "preview_duration_seconds": 0.993
+}

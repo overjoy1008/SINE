@@ -1,0 +1,34 @@
+{
+  "sample": "OLIVER_retro_drum_loop_white_glove_funk_79.wav",
+  "key": null,
+  "bpm": 79,
+  "pack": "Oliver: Power Tools Sample Pack II",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-2-pack",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "grooves",
+    "disco",
+    "funk",
+    "pop",
+    "retro"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-2-pack/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:19:57.311Z",
+  "audio_file": "OLIVER_retro_drum_loop_white_glove_funk_79.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 6.112645833333334,
+  "preview_duration_seconds": 6.113
+}

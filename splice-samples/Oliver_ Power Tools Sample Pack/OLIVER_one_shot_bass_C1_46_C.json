@@ -1,0 +1,34 @@
+{
+  "sample": "OLIVER_one_shot_bass_C1_46_C.wav",
+  "key": "C",
+  "bpm": null,
+  "pack": "Oliver: Power Tools Sample Pack",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "bass",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools/samples?page=11",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:30:39.762Z",
+  "audio_file": "OLIVER_one_shot_bass_C1_46_C.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.9779583333333335,
+  "preview_duration_seconds": 2.978
+}

@@ -1,0 +1,29 @@
+{
+  "sample": "DECAP_DTKX_melodic_electronic_tuba_long_gritty_noisy_C.wav",
+  "key": "C",
+  "bpm": null,
+  "pack": "DECAP - Drums That Knock X",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-x",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "hip hop",
+    "gritty"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "hip hop"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-x/samples?page=8",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:02:50.995Z",
+  "audio_file": "DECAP_DTKX_melodic_electronic_tuba_long_gritty_noisy_C.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.0187708333333334,
+  "preview_duration_seconds": 1.019
+}

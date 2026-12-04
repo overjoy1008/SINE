@@ -1,0 +1,32 @@
+{
+  "sample": "EX_West_Yosemite_Campfire_Cooking_Atmosphere.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "The American West",
+  "pack_url": "https://splice.com/sounds/packs/splice-soundscapes/splice-explores-american-west",
+  "sample_type": "loop",
+  "tags": [
+    "fx",
+    "cinematic",
+    "atmospheres",
+    "ambience",
+    "experimental"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "cinematic",
+    "experimental"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/packs/splice-soundscapes/splice-explores-american-west/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:04:42.111Z",
+  "audio_file": "EX_West_Yosemite_Campfire_Cooking_Atmosphere.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 15.751833333333334,
+  "preview_duration_seconds": 15.752
+}

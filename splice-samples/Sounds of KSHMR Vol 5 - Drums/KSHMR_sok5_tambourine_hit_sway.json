@@ -1,0 +1,30 @@
+{
+  "sample": "KSHMR_sok5_tambourine_hit_sway.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol 5 - Drums",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-5-drums",
+  "sample_type": "one-shot",
+  "tags": [
+    "percussion",
+    "tambourine",
+    "pop"
+  ],
+  "instruments": [
+    "percussion",
+    "tambourine"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-5-drums/samples?page=9",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:28:07.176Z",
+  "audio_file": "KSHMR_sok5_tambourine_hit_sway.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.744,
+  "preview_duration_seconds": 0.744
+}

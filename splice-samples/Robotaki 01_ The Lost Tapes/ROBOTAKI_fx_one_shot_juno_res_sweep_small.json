@@ -1,0 +1,36 @@
+{
+  "sample": "ROBOTAKI_fx_one_shot_juno_res_sweep_small.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Robotaki 01: The Lost Tapes",
+  "pack_url": "https://splice.com/sounds/packs/splice/robotaki-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "fx",
+    "funk",
+    "sweeps",
+    "synth",
+    "juno",
+    "pop"
+  ],
+  "instruments": [
+    "drums",
+    "fx",
+    "synth"
+  ],
+  "genres": [
+    "funk",
+    "pop"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/splice/robotaki-pack/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:40:42.438Z",
+  "audio_file": "ROBOTAKI_fx_one_shot_juno_res_sweep_small.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.7052916666666667,
+  "preview_duration_seconds": 0.705
+}

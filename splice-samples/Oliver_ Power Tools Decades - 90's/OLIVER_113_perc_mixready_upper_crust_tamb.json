@@ -1,0 +1,31 @@
+{
+  "sample": "OLIVER_113_perc_mixready_upper_crust_tamb.wav",
+  "key": null,
+  "bpm": 113,
+  "pack": "Oliver: Power Tools Decades - 90's",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "tambourine",
+    "pop",
+    "90s"
+  ],
+  "instruments": [
+    "percussion",
+    "tambourine"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:28:10.160Z",
+  "audio_file": "OLIVER_113_perc_mixready_upper_crust_tamb.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.2840625,
+  "preview_duration_seconds": 4.284
+}

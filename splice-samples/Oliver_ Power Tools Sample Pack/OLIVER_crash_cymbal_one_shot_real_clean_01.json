@@ -1,0 +1,36 @@
+{
+  "sample": "OLIVER_crash_cymbal_one_shot_real_clean_01.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Oliver: Power Tools Sample Pack",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "cymbals",
+    "crash",
+    "disco",
+    "funk",
+    "clean",
+    "pop"
+  ],
+  "instruments": [
+    "drums",
+    "cymbals"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:28:15.014Z",
+  "audio_file": "OLIVER_crash_cymbal_one_shot_real_clean_01.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 6.5306041666666665,
+  "preview_duration_seconds": 6.531
+}

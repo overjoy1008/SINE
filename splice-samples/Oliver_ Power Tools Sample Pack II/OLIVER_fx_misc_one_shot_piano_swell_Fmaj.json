@@ -1,0 +1,36 @@
+{
+  "sample": "OLIVER_fx_misc_one_shot_piano_swell_Fmaj.wav",
+  "key": "F maj",
+  "bpm": null,
+  "pack": "Oliver: Power Tools Sample Pack II",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-2-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "keys",
+    "piano",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "fx",
+    "keys",
+    "piano"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-2-pack/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:19:45.577Z",
+  "audio_file": "OLIVER_fx_misc_one_shot_piano_swell_Fmaj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 6.791833333333333,
+  "preview_duration_seconds": 6.792
+}

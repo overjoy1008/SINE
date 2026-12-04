@@ -1,0 +1,30 @@
+{
+  "sample": "DECAP_115_percussion_loop_the_ritual_live_dirty_02.wav",
+  "key": null,
+  "bpm": 115,
+  "pack": "DECAP - Drums That Knock Vol. 9",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-9-pack",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "grooves",
+    "distorted",
+    "trap"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "trap"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-9-pack/samples?page=8",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:10:48.782Z",
+  "audio_file": "DECAP_115_percussion_loop_the_ritual_live_dirty_02.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 8.385291666666667,
+  "preview_duration_seconds": 8.385
+}

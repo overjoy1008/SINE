@@ -1,0 +1,30 @@
+{
+  "sample": "KSHMR_Top_Loop_128BPM_09.wav",
+  "key": null,
+  "bpm": 128,
+  "pack": "Sounds of KSHMR Vol. 2",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-2",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "tops",
+    "edm",
+    "kshmr"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-2/samples?page=17",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:01:06.720Z",
+  "audio_file": "KSHMR_Top_Loop_128BPM_09.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 7.549375,
+  "preview_duration_seconds": 7.549
+}

@@ -1,0 +1,29 @@
+{
+  "sample": "OLIVER_104_percussion_wiggle_it_jungle_noise.wav",
+  "key": null,
+  "bpm": 104,
+  "pack": "Oliver: Power Tools Decades - 00's",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-00s",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "pop",
+    "2000s"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:09",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-00s/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:25:16.639Z",
+  "audio_file": "OLIVER_104_percussion_wiggle_it_jungle_noise.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 9.273458333333334,
+  "preview_duration_seconds": 9.273
+}

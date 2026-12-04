@@ -1,0 +1,31 @@
+{
+  "sample": "OLIVER_percussion_cowbell_A#.wav",
+  "key": "A#",
+  "bpm": null,
+  "pack": "Oliver: Power Tools Decades - 00's",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-00s",
+  "sample_type": "one-shot",
+  "tags": [
+    "percussion",
+    "cowbells",
+    "pop",
+    "2000s"
+  ],
+  "instruments": [
+    "percussion",
+    "cowbells"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-00s/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:26:16.922Z",
+  "audio_file": "OLIVER_percussion_cowbell_A#.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.36570833333333336,
+  "preview_duration_seconds": 0.366
+}

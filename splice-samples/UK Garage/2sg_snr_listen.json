@@ -1,0 +1,35 @@
+{
+  "sample": "2sg_snr_listen.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "UK Garage",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/uk-garage",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "snares",
+    "house",
+    "dubstep",
+    "uk",
+    "uk garage"
+  ],
+  "instruments": [
+    "drums",
+    "snares"
+  ],
+  "genres": [
+    "house",
+    "dubstep",
+    "uk garage"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/uk-garage/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:46:36.351Z",
+  "audio_file": "2sg_snr_listen.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.10447916666666666,
+  "preview_duration_seconds": 0.104
+}

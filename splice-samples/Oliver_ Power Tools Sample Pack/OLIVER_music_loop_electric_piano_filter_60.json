@@ -1,0 +1,35 @@
+{
+  "sample": "OLIVER_music_loop_electric_piano_filter_60.wav",
+  "key": null,
+  "bpm": 60,
+  "pack": "Oliver: Power Tools Sample Pack",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools",
+  "sample_type": "loop",
+  "tags": [
+    "music",
+    "keys",
+    "electric piano",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "keys",
+    "electric piano"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:30:14.410Z",
+  "audio_file": "OLIVER_music_loop_electric_piano_filter_60.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 16.039166666666667,
+  "preview_duration_seconds": 16.039
+}

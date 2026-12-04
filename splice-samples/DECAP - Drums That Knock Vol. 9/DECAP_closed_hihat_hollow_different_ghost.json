@@ -1,0 +1,31 @@
+{
+  "sample": "DECAP_closed_hihat_hollow_different_ghost.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "DECAP - Drums That Knock Vol. 9",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-9-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "hats",
+    "closed",
+    "trap"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "trap"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-9-pack/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:09:44.173Z",
+  "audio_file": "DECAP_closed_hihat_hollow_different_ghost.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.07835416666666667,
+  "preview_duration_seconds": 0.078
+}

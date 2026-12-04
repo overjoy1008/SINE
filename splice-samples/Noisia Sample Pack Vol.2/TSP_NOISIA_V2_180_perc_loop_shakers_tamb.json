@@ -1,0 +1,30 @@
+{
+  "sample": "TSP_NOISIA_V2_180_perc_loop_shakers_tamb.wav",
+  "key": null,
+  "bpm": 180,
+  "pack": "Noisia Sample Pack Vol.2",
+  "pack_url": "https://splice.com/sounds/packs/test-press/noisia-sample-pack-vol-2",
+  "sample_type": "loop",
+  "tags": [
+    "drum and bass",
+    "percussion",
+    "dubstep"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "drum and bass",
+    "dubstep"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/test-press/noisia-sample-pack-vol-2/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:23:17.459Z",
+  "audio_file": "TSP_NOISIA_V2_180_perc_loop_shakers_tamb.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.7167291666666666,
+  "preview_duration_seconds": 2.717
+}

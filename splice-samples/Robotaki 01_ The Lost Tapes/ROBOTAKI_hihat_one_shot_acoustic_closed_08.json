@@ -1,0 +1,35 @@
+{
+  "sample": "ROBOTAKI_hihat_one_shot_acoustic_closed_08.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Robotaki 01: The Lost Tapes",
+  "pack_url": "https://splice.com/sounds/packs/splice/robotaki-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "hats",
+    "acoustic",
+    "closed",
+    "funk",
+    "clean",
+    "pop"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "funk",
+    "pop"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/splice/robotaki-pack/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:39:10.984Z",
+  "audio_file": "ROBOTAKI_hihat_one_shot_acoustic_closed_08.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.18285416666666668,
+  "preview_duration_seconds": 0.183
+}

@@ -1,0 +1,32 @@
+{
+  "sample": "DECAP_DTKX_percussion_cymbal_sharp.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "DECAP - Drums That Knock X",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-x",
+  "sample_type": "one-shot",
+  "tags": [
+    "percussion",
+    "hip hop",
+    "drums",
+    "cymbals"
+  ],
+  "instruments": [
+    "percussion",
+    "drums",
+    "cymbals"
+  ],
+  "genres": [
+    "hip hop"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-x/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:01:00.943Z",
+  "audio_file": "DECAP_DTKX_percussion_cymbal_sharp.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 6.191,
+  "preview_duration_seconds": 6.191
+}

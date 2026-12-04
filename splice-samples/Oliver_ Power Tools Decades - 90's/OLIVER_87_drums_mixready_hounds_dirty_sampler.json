@@ -1,0 +1,31 @@
+{
+  "sample": "OLIVER_87_drums_mixready_hounds_dirty_sampler.wav",
+  "key": null,
+  "bpm": 87,
+  "pack": "Oliver: Power Tools Decades - 90's",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "grooves",
+    "pop",
+    "dirty",
+    "90s"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:27:49.168Z",
+  "audio_file": "OLIVER_87_drums_mixready_hounds_dirty_sampler.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 5.5640625,
+  "preview_duration_seconds": 5.564
+}

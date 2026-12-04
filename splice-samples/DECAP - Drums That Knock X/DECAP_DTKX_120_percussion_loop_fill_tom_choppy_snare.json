@@ -1,0 +1,35 @@
+{
+  "sample": "DECAP_DTKX_120_percussion_loop_fill_tom_choppy_snare.wav",
+  "key": null,
+  "bpm": 120,
+  "pack": "DECAP - Drums That Knock X",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-x",
+  "sample_type": "one-shot",
+  "tags": [
+    "percussion",
+    "drums",
+    "snares",
+    "toms",
+    "hip hop",
+    "fills"
+  ],
+  "instruments": [
+    "percussion",
+    "drums",
+    "snares",
+    "toms"
+  ],
+  "genres": [
+    "hip hop"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-x/samples?page=8",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:02:35.322Z",
+  "audio_file": "DECAP_DTKX_120_percussion_loop_fill_tom_choppy_snare.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.037541666666667,
+  "preview_duration_seconds": 2.038
+}

@@ -1,0 +1,36 @@
+{
+  "sample": "ROBOTAKI_clap_loop_indie_105.wav",
+  "key": null,
+  "bpm": 105,
+  "pack": "Robotaki 01: The Lost Tapes",
+  "pack_url": "https://splice.com/sounds/packs/splice/robotaki-pack",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "claps",
+    "percussion",
+    "shakers",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "drums",
+    "claps",
+    "percussion",
+    "shakers"
+  ],
+  "genres": [
+    "funk",
+    "pop"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/splice/robotaki-pack/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:39:55.638Z",
+  "audio_file": "ROBOTAKI_clap_loop_indie_105.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.597541666666666,
+  "preview_duration_seconds": 4.598
+}

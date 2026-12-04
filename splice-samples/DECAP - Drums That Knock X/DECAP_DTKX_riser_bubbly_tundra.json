@@ -1,0 +1,28 @@
+{
+  "sample": "DECAP_DTKX_riser_bubbly_tundra.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "DECAP - Drums That Knock X",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-x",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "fx",
+    "risers"
+  ],
+  "instruments": [
+    "drums",
+    "fx"
+  ],
+  "genres": [],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-x/samples?page=9",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:03:06.332Z",
+  "audio_file": "DECAP_DTKX_riser_bubbly_tundra.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 6.269375,
+  "preview_duration_seconds": 6.269
+}

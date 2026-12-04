@@ -1,0 +1,32 @@
+{
+  "sample": "KSHMR_vocal_cinematic_female_hi_na_hey_Dmin.wav",
+  "key": "D min",
+  "bpm": 99,
+  "pack": "Sounds of KSHMR Vol. 4",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "cinematic",
+    "edm",
+    "female",
+    "kshmr"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "cinematic",
+    "edm"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack/samples?page=15",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T04:49:11.004Z",
+  "audio_file": "KSHMR_vocal_cinematic_female_hi_na_hey_Dmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.884895833333333,
+  "preview_duration_seconds": 4.885
+}

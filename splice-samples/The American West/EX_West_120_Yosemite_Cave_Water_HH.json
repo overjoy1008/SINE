@@ -1,0 +1,37 @@
+{
+  "sample": "EX_West_120_Yosemite_Cave_Water_HH.wav",
+  "key": null,
+  "bpm": 120,
+  "pack": "The American West",
+  "pack_url": "https://splice.com/sounds/packs/splice-soundscapes/splice-explores-american-west",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "drums",
+    "hats",
+    "fx",
+    "cinematic",
+    "water",
+    "experimental"
+  ],
+  "instruments": [
+    "percussion",
+    "drums",
+    "hats",
+    "fx"
+  ],
+  "genres": [
+    "cinematic",
+    "experimental"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/splice-soundscapes/splice-explores-american-west/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:03:14.096Z",
+  "audio_file": "EX_West_120_Yosemite_Cave_Water_HH.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 8.045708333333334,
+  "preview_duration_seconds": 8.046
+}

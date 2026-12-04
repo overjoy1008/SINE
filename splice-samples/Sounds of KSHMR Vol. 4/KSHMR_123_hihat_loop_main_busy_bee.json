@@ -1,0 +1,33 @@
+{
+  "sample": "KSHMR_123_hihat_loop_main_busy_bee.wav",
+  "key": null,
+  "bpm": 123,
+  "pack": "Sounds of KSHMR Vol. 4",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "hats",
+    "house",
+    "edm",
+    "kshmr"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "house",
+    "edm"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T04:44:20.174Z",
+  "audio_file": "KSHMR_123_hihat_loop_main_busy_bee.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.9444791666666665,
+  "preview_duration_seconds": 3.944
+}

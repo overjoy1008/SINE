@@ -1,0 +1,42 @@
+{
+  "sample": "dp_130_drum_loop_live_clickclack.wav",
+  "key": null,
+  "bpm": 130,
+  "pack": "Dream Pop",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/dream-pop",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "live sounds",
+    "acoustic",
+    "grooves",
+    "pop",
+    "indie electronic",
+    "indie",
+    "shoegaze",
+    "chillwave",
+    "indie pop",
+    "dream pop"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "pop",
+    "indie electronic",
+    "shoegaze",
+    "chillwave",
+    "indie pop",
+    "dream pop"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/dream-pop/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:08:26.117Z",
+  "audio_file": "dp_130_drum_loop_live_clickclack.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.7355,
+  "preview_duration_seconds": 3.736
+}

@@ -1,0 +1,40 @@
+{
+  "sample": "EX_West_Yosemite_Hollow_Wood_Deep_Hit_Snap.wav",
+  "key": "D#",
+  "bpm": null,
+  "pack": "The American West",
+  "pack_url": "https://splice.com/sounds/packs/splice-soundscapes/splice-explores-american-west",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "drums",
+    "toms",
+    "cinematic",
+    "percussion",
+    "snaps",
+    "deep",
+    "wooden",
+    "experimental",
+    "found sounds"
+  ],
+  "instruments": [
+    "fx",
+    "drums",
+    "toms",
+    "percussion"
+  ],
+  "genres": [
+    "cinematic",
+    "experimental"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/splice-soundscapes/splice-explores-american-west/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:03:44.067Z",
+  "audio_file": "EX_West_Yosemite_Hollow_Wood_Deep_Hit_Snap.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.8359166666666666,
+  "preview_duration_seconds": 0.836
+}

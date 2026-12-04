@@ -1,0 +1,32 @@
+{
+  "sample": "hn_vox_goode.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "House Nation",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/house-nation",
+  "sample_type": "one-shot",
+  "tags": [
+    "vocals",
+    "deep house",
+    "house",
+    "tech house"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "deep house",
+    "house",
+    "tech house"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/house-nation/samples?page=23",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:25:21.588Z",
+  "audio_file": "hn_vox_goode.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.3918333333333333,
+  "preview_duration_seconds": 0.392
+}

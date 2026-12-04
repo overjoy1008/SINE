@@ -1,0 +1,35 @@
+{
+  "sample": "EX_West_128_Yosemite_Combo_Drum_Four_Open_HH.wav",
+  "key": null,
+  "bpm": 128,
+  "pack": "The American West",
+  "pack_url": "https://splice.com/sounds/packs/splice-soundscapes/splice-explores-american-west",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "drums",
+    "hats",
+    "cinematic",
+    "open",
+    "experimental"
+  ],
+  "instruments": [
+    "percussion",
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "cinematic",
+    "experimental"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/splice-soundscapes/splice-explores-american-west/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:04:50.673Z",
+  "audio_file": "EX_West_128_Yosemite_Combo_Drum_Four_Open_HH.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 7.549375,
+  "preview_duration_seconds": 7.549
+}

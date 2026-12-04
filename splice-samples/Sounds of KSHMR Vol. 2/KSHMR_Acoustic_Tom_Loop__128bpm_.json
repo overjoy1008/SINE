@@ -1,0 +1,32 @@
+{
+  "sample": "KSHMR_Acoustic_Tom_Loop__128bpm_.wav",
+  "key": null,
+  "bpm": 128,
+  "pack": "Sounds of KSHMR Vol. 2",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-2",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "toms",
+    "acoustic",
+    "edm",
+    "kshmr"
+  ],
+  "instruments": [
+    "drums",
+    "toms"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-2/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T04:57:26.962Z",
+  "audio_file": "KSHMR_Acoustic_Tom_Loop__128bpm_.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.78775,
+  "preview_duration_seconds": 3.788
+}

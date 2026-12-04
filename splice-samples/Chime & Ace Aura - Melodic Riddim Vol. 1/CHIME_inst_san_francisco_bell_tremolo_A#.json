@@ -1,0 +1,35 @@
+{
+  "sample": "CHIME_inst_san_francisco_bell_tremolo_A#.wav",
+  "key": "A#",
+  "bpm": null,
+  "pack": "Chime & Ace Aura - Melodic Riddim Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/disciple-samples-chime-ace-aura-melodic-riddim-vol-1",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "percussion",
+    "bells",
+    "tremolo",
+    "tearout dubstep",
+    "color bass",
+    "riddim dubstep"
+  ],
+  "instruments": [
+    "synth",
+    "percussion",
+    "bells"
+  ],
+  "genres": [
+    "tearout dubstep"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/disciple-samples/disciple-samples-chime-ace-aura-melodic-riddim-vol-1/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:08:42.636Z",
+  "audio_file": "CHIME_inst_san_francisco_bell_tremolo_A#.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.9779583333333335,
+  "preview_duration_seconds": 2.978
+}

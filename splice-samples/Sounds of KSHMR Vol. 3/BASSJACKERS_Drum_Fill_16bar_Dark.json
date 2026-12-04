@@ -1,0 +1,35 @@
+{
+  "sample": "BASSJACKERS_Drum_Fill_16bar_Dark.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "cinematic",
+    "dark",
+    "edm",
+    "fills",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:30",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=77",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T02:51:08.343Z",
+  "audio_file": "BASSJACKERS_Drum_Fill_16bar_Dark.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 30.0408125,
+  "preview_duration_seconds": 30.041
+}

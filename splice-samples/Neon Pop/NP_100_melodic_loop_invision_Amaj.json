@@ -1,0 +1,30 @@
+{
+  "sample": "NP_100_melodic_loop_invision_Amaj.wav",
+  "key": "A maj",
+  "bpm": 100,
+  "pack": "Neon Pop  ",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/neon-pop",
+  "sample_type": "loop",
+  "tags": [
+    "pop",
+    "synthwave",
+    "synth-pop",
+    "songstarters"
+  ],
+  "instruments": [],
+  "genres": [
+    "pop",
+    "synthwave",
+    "synth-pop"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/neon-pop/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:17:36.811Z",
+  "audio_file": "NP_100_melodic_loop_invision_Amaj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 9.639166666666666,
+  "preview_duration_seconds": 9.639
+}

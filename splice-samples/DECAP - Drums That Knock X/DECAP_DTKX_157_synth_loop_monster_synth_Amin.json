@@ -1,0 +1,30 @@
+{
+  "sample": "DECAP_DTKX_157_synth_loop_monster_synth_Amin.wav",
+  "key": "A min",
+  "bpm": 157,
+  "pack": "DECAP - Drums That Knock X",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-x",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "hip hop",
+    "trap"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:24",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-x/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:02:06.653Z",
+  "audio_file": "DECAP_DTKX_157_synth_loop_monster_synth_Amin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 24.502854166666665,
+  "preview_duration_seconds": 24.503
+}

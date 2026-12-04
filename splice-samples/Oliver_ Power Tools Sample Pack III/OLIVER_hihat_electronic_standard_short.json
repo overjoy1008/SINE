@@ -1,0 +1,36 @@
+{
+  "sample": "OLIVER_hihat_electronic_standard_short.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "percussion",
+    "drums",
+    "hats",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "percussion",
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:09:11.656Z",
+  "audio_file": "OLIVER_hihat_electronic_standard_short.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.36570833333333336,
+  "preview_duration_seconds": 0.366
+}

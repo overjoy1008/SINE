@@ -1,0 +1,35 @@
+{
+  "sample": "OLIVER_102_hat_mixready_globetrotter.wav",
+  "key": null,
+  "bpm": 102,
+  "pack": "Oliver: Power Tools Decades - 90's",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "hats",
+    "hip hop",
+    "pop",
+    "boom bap",
+    "90s"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "hip hop",
+    "pop",
+    "boom bap"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:28:24.632Z",
+  "audio_file": "OLIVER_102_hat_mixready_globetrotter.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.754270833333333,
+  "preview_duration_seconds": 4.754
+}

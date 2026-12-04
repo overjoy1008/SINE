@@ -1,0 +1,33 @@
+{
+  "sample": "OLIVER_fx_flange_airplane_01.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Oliver: Power Tools Sample Pack",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "disco",
+    "funk",
+    "textures",
+    "pop"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:38",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:30:26.083Z",
+  "audio_file": "OLIVER_fx_flange_airplane_01.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 38.24325,
+  "preview_duration_seconds": 38.243
+}

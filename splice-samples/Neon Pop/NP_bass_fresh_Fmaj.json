@@ -1,0 +1,34 @@
+{
+  "sample": "NP_bass_fresh_Fmaj.wav",
+  "key": "F maj",
+  "bpm": null,
+  "pack": "Neon Pop  ",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/neon-pop",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "bass",
+    "pop",
+    "synthwave",
+    "synth-pop"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "pop",
+    "synthwave",
+    "synth-pop"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/neon-pop/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:18:57.737Z",
+  "audio_file": "NP_bass_fresh_Fmaj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.0448958333333334,
+  "preview_duration_seconds": 1.045
+}

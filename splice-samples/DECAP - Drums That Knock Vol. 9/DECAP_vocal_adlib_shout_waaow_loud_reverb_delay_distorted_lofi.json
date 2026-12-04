@@ -1,0 +1,32 @@
+{
+  "sample": "DECAP_vocal_adlib_shout_waaow_loud_reverb_delay_distorted_lofi.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "DECAP - Drums That Knock Vol. 9",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-9-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "vocals",
+    "distorted",
+    "trap",
+    "reverb",
+    "shouts",
+    "punchy"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "trap"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-9-pack/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:09:56.609Z",
+  "audio_file": "DECAP_vocal_adlib_shout_waaow_loud_reverb_delay_distorted_lofi.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.3175416666666666,
+  "preview_duration_seconds": 3.318
+}

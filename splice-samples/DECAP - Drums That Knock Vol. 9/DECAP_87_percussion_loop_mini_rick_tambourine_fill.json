@@ -1,0 +1,32 @@
+{
+  "sample": "DECAP_87_percussion_loop_mini_rick_tambourine_fill.wav",
+  "key": null,
+  "bpm": 87,
+  "pack": "DECAP - Drums That Knock Vol. 9",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-9-pack",
+  "sample_type": "loop",
+  "tags": [
+    "grooves",
+    "fills",
+    "percussion",
+    "tambourine",
+    "trap"
+  ],
+  "instruments": [
+    "percussion",
+    "tambourine"
+  ],
+  "genres": [
+    "trap"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-9-pack/samples?page=8",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:11:01.171Z",
+  "audio_file": "DECAP_87_percussion_loop_mini_rick_tambourine_fill.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.7950833333333334,
+  "preview_duration_seconds": 2.795
+}

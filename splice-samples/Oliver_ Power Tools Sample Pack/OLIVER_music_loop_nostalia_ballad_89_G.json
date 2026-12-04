@@ -1,0 +1,30 @@
+{
+  "sample": "OLIVER_music_loop_nostalia_ballad_89_G.wav",
+  "key": "G",
+  "bpm": 89,
+  "pack": "Oliver: Power Tools Sample Pack",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools",
+  "sample_type": "loop",
+  "tags": [
+    "music",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:38",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:28:26.527Z",
+  "audio_file": "OLIVER_music_loop_nostalia_ballad_89_G.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 37.799166666666665,
+  "preview_duration_seconds": 37.799
+}

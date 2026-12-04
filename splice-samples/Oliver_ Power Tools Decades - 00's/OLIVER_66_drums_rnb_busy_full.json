@@ -1,0 +1,34 @@
+{
+  "sample": "OLIVER_66_drums_rnb_busy_full.wav",
+  "key": null,
+  "bpm": 66,
+  "pack": "Oliver: Power Tools Decades - 00's",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-00s",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "hip hop",
+    "grooves",
+    "rnb",
+    "pop",
+    "2000s"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "hip hop",
+    "rnb",
+    "pop"
+  ],
+  "duration": "0:15",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-00s/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:25:29.725Z",
+  "audio_file": "OLIVER_66_drums_rnb_busy_full.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 14.5763125,
+  "preview_duration_seconds": 14.576
+}

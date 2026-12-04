@@ -1,0 +1,33 @@
+{
+  "sample": "SS_MA_96_guitar_rhythm_bashment_Bbmin.wav",
+  "key": "A# min",
+  "bpm": 96,
+  "pack": "Modern Afrobeat with ISS 814",
+  "pack_url": "https://splice.com/sounds/packs/splice-sessions/ss_modern_afrobeat_iss814",
+  "sample_type": "loop",
+  "tags": [
+    "guitar",
+    "electric",
+    "muted",
+    "riffs",
+    "afropop & afrobeats",
+    "west african",
+    "senegalese"
+  ],
+  "instruments": [
+    "guitar"
+  ],
+  "genres": [
+    "afropop & afrobeats"
+  ],
+  "duration": "0:20",
+  "source_page": "https://splice.com/sounds/packs/splice-sessions/ss_modern_afrobeat_iss814/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:07:17.206Z",
+  "audio_file": "SS_MA_96_guitar_rhythm_bashment_Bbmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 20.035916666666665,
+  "preview_duration_seconds": 20.036
+}

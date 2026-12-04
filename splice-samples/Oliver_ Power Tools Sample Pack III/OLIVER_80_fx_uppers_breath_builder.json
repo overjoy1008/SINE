@@ -1,0 +1,33 @@
+{
+  "sample": "OLIVER_80_fx_uppers_breath_builder.wav",
+  "key": null,
+  "bpm": 80,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "disco",
+    "funk",
+    "risers",
+    "pop"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:12",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=13",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:12:23.533Z",
+  "audio_file": "OLIVER_80_fx_uppers_breath_builder.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 12.0424375,
+  "preview_duration_seconds": 12.042
+}

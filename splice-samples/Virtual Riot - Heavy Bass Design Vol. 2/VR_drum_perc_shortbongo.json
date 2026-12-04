@@ -1,0 +1,30 @@
+{
+  "sample": "VR_drum_perc_shortbongo.wav",
+  "key": "B",
+  "bpm": null,
+  "pack": "Virtual Riot - Heavy Bass Design Vol. 2",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/virtual-riot-heavy-bass-design-vol-2",
+  "sample_type": "one-shot",
+  "tags": [
+    "percussion",
+    "edm",
+    "tearout dubstep"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "edm",
+    "tearout dubstep"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/disciple-samples/virtual-riot-heavy-bass-design-vol-2/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:31:26.302Z",
+  "audio_file": "VR_drum_perc_shortbongo.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.4440625,
+  "preview_duration_seconds": 0.444
+}

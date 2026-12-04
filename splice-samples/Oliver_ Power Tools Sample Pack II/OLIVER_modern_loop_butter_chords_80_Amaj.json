@@ -1,0 +1,36 @@
+{
+  "sample": "OLIVER_modern_loop_butter_chords_80_Amaj.wav",
+  "key": "A maj",
+  "bpm": 80,
+  "pack": "Oliver: Power Tools Sample Pack II",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-2-pack",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "pads",
+    "chords",
+    "disco",
+    "funk",
+    "melody",
+    "tonal",
+    "pop"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:24",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-2-pack/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:22:27.254Z",
+  "audio_file": "OLIVER_modern_loop_butter_chords_80_Amaj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 24.032645833333333,
+  "preview_duration_seconds": 24.033
+}

@@ -1,0 +1,35 @@
+{
+  "sample": "hn_kick_hard.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "House Nation",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/house-nation",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "kicks",
+    "deep house",
+    "house",
+    "tech house",
+    "hard"
+  ],
+  "instruments": [
+    "drums",
+    "kicks"
+  ],
+  "genres": [
+    "deep house",
+    "house",
+    "tech house"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/house-nation/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:19:50.689Z",
+  "audio_file": "hn_kick_hard.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.7575416666666667,
+  "preview_duration_seconds": 0.758
+}

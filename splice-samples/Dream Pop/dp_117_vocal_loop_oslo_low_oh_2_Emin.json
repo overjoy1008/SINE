@@ -1,0 +1,43 @@
+{
+  "sample": "dp_117_vocal_loop_oslo_low_oh_2_Emin.wav",
+  "key": "E min",
+  "bpm": 117,
+  "pack": "Dream Pop",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/dream-pop",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "female",
+    "low",
+    "wet",
+    "pop",
+    "adlib",
+    "indie electronic",
+    "indie",
+    "shoegaze",
+    "chillwave",
+    "indie pop",
+    "dream pop"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "pop",
+    "indie electronic",
+    "shoegaze",
+    "chillwave",
+    "indie pop",
+    "dream pop"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/dream-pop/samples?page=9",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:11:35.214Z",
+  "audio_file": "dp_117_vocal_loop_oslo_low_oh_2_Emin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 8.2546875,
+  "preview_duration_seconds": 8.255
+}

@@ -1,0 +1,35 @@
+{
+  "sample": "TVD_rim_tape_vinyl_tops.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Tape & Vinyl Drums",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/tape-and-vinyl-drums",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "snares",
+    "acoustic",
+    "soul",
+    "funk",
+    "tape",
+    "rims"
+  ],
+  "instruments": [
+    "drums",
+    "snares"
+  ],
+  "genres": [
+    "soul",
+    "funk"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/tape-and-vinyl-drums/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:35:30.119Z",
+  "audio_file": "TVD_rim_tape_vinyl_tops.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.7836666666666666,
+  "preview_duration_seconds": 0.784
+}

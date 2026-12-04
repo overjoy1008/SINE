@@ -1,0 +1,31 @@
+{
+  "sample": "KSHMR_Vocal_Arp_10_-__F#m___128bpm_.wav",
+  "key": "F# min",
+  "bpm": 128,
+  "pack": "Sounds of KSHMR Vol. 2",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-2",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "arp",
+    "edm",
+    "kshmr"
+  ],
+  "instruments": [
+    "vocals",
+    "arp"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-2/samples?page=22",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:02:49.670Z",
+  "audio_file": "KSHMR_Vocal_Arp_10_-__F#m___128bpm_.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 7.549375,
+  "preview_duration_seconds": 7.549
+}

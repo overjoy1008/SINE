@@ -1,0 +1,31 @@
+{
+  "sample": "OS_RNB_C_Electric_Slap_Bass_4.wav",
+  "key": "C",
+  "bpm": null,
+  "pack": "Future Soul - Melodic RnB & Trap",
+  "pack_url": "https://splice.com/sounds/packs/origin-sound/origin-sound-future-soul",
+  "sample_type": "one-shot",
+  "tags": [
+    "bass",
+    "electric",
+    "trap",
+    "rnb"
+  ],
+  "instruments": [
+    "bass"
+  ],
+  "genres": [
+    "trap",
+    "rnb"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/origin-sound/origin-sound-future-soul/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:21:05.462Z",
+  "audio_file": "OS_RNB_C_Electric_Slap_Bass_4.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.429375,
+  "preview_duration_seconds": 2.429
+}

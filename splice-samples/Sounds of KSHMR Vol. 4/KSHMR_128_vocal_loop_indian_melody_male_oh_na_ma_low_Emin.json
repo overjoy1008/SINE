@@ -1,0 +1,34 @@
+{
+  "sample": "KSHMR_128_vocal_loop_indian_melody_male_oh_na_ma_low_Emin.wav",
+  "key": "E min",
+  "bpm": 128,
+  "pack": "Sounds of KSHMR Vol. 4",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "edm",
+    "male",
+    "melody",
+    "low",
+    "indian",
+    "kshmr"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "edm",
+    "indian"
+  ],
+  "duration": "0:15",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack/samples?page=14",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T04:48:51.682Z",
+  "audio_file": "KSHMR_128_vocal_loop_indian_melody_male_oh_na_ma_low_Emin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 15.046520833333334,
+  "preview_duration_seconds": 15.047
+}

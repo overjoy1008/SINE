@@ -1,0 +1,32 @@
+{
+  "sample": "OLIVER_95_drums_mixready_block_party.wav",
+  "key": null,
+  "bpm": 95,
+  "pack": "Oliver: Power Tools Decades - 90's",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "hip hop",
+    "grooves",
+    "pop",
+    "90s"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "hip hop",
+    "pop"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:27:26.728Z",
+  "audio_file": "OLIVER_95_drums_mixready_block_party.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 10.1355,
+  "preview_duration_seconds": 10.136
+}

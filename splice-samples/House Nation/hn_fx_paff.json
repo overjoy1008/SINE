@@ -1,0 +1,33 @@
+{
+  "sample": "hn_fx_paff.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "House Nation",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/house-nation",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "deep house",
+    "house",
+    "tech house",
+    "impacts"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "deep house",
+    "house",
+    "tech house"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/house-nation/samples?page=8",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:20:51.053Z",
+  "audio_file": "hn_fx_paff.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.2840625,
+  "preview_duration_seconds": 4.284
+}

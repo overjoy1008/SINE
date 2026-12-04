@@ -1,0 +1,38 @@
+{
+  "sample": "OLIVER_fx_juno_106_roll.wav",
+  "key": null,
+  "bpm": 106,
+  "pack": "Oliver: Power Tools Sample Pack",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "fx",
+    "disco",
+    "funk",
+    "rolls",
+    "synth",
+    "juno",
+    "pop"
+  ],
+  "instruments": [
+    "drums",
+    "fx",
+    "synth"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:18",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:27:01.505Z",
+  "audio_file": "OLIVER_fx_juno_106_roll.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 17.76325,
+  "preview_duration_seconds": 17.763
+}

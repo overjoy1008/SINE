@@ -1,0 +1,30 @@
+{
+  "sample": "EX_West_121_Yosemite_Hollow_Tree_Knock_Rhythm.wav",
+  "key": null,
+  "bpm": 121,
+  "pack": "The American West",
+  "pack_url": "https://splice.com/sounds/packs/splice-soundscapes/splice-explores-american-west",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "cinematic",
+    "experimental"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "cinematic",
+    "experimental"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/splice-soundscapes/splice-explores-american-west/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:03:58.160Z",
+  "audio_file": "EX_West_121_Yosemite_Hollow_Tree_Knock_Rhythm.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 7.967333333333333,
+  "preview_duration_seconds": 7.967
+}

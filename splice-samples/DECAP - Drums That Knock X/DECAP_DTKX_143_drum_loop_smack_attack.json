@@ -1,0 +1,29 @@
+{
+  "sample": "DECAP_DTKX_143_drum_loop_smack_attack.wav",
+  "key": null,
+  "bpm": 143,
+  "pack": "DECAP - Drums That Knock X",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-x",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "hip hop",
+    "grooves"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "hip hop"
+  ],
+  "duration": "0:13",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-x/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:00:59.769Z",
+  "audio_file": "DECAP_DTKX_143_drum_loop_smack_attack.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 13.453041666666667,
+  "preview_duration_seconds": 13.453
+}

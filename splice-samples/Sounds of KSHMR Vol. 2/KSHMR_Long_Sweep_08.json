@@ -1,0 +1,32 @@
+{
+  "sample": "KSHMR_Long_Sweep_08.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 2",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-2",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "edm",
+    "risers",
+    "sweeps",
+    "kshmr",
+    "long"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:17",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-2/samples?page=15",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:00:45.663Z",
+  "audio_file": "KSHMR_Long_Sweep_08.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 16.901208333333333,
+  "preview_duration_seconds": 16.901
+}

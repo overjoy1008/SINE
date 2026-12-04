@@ -1,0 +1,37 @@
+{
+  "sample": "ROBOTAKI_pattern_loop_pyramids_subbass_80_Emin.wav",
+  "key": "E min",
+  "bpm": 80,
+  "pack": "Robotaki 01: The Lost Tapes",
+  "pack_url": "https://splice.com/sounds/packs/splice/robotaki-pack",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "bass",
+    "sub",
+    "funk",
+    "melody",
+    "pop",
+    "layered",
+    "electric bass"
+  ],
+  "instruments": [
+    "synth",
+    "bass",
+    "sub"
+  ],
+  "genres": [
+    "funk",
+    "pop"
+  ],
+  "duration": "0:24",
+  "source_page": "https://splice.com/sounds/packs/splice/robotaki-pack/samples?page=14",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:42:44.741Z",
+  "audio_file": "ROBOTAKI_pattern_loop_pyramids_subbass_80_Emin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 24.032645833333333,
+  "preview_duration_seconds": 24.033
+}

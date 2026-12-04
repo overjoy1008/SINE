@@ -1,0 +1,31 @@
+{
+  "sample": "OS_RNB_SFX_125_TipToe_Transition.wav",
+  "key": null,
+  "bpm": 125,
+  "pack": "Future Soul - Melodic RnB & Trap",
+  "pack_url": "https://splice.com/sounds/packs/origin-sound/origin-sound-future-soul",
+  "sample_type": "loop",
+  "tags": [
+    "fx",
+    "transitions",
+    "trap",
+    "rnb"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "trap",
+    "rnb"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/origin-sound/origin-sound-future-soul/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:20:16.441Z",
+  "audio_file": "OS_RNB_SFX_125_TipToe_Transition.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.925708333333333,
+  "preview_duration_seconds": 2.926
+}

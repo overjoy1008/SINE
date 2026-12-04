@@ -1,0 +1,35 @@
+{
+  "sample": "ROBOTAKI_snare_one_shot_clapbell.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Robotaki 01: The Lost Tapes",
+  "pack_url": "https://splice.com/sounds/packs/splice/robotaki-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "snares",
+    "claps",
+    "funk",
+    "clean",
+    "pop"
+  ],
+  "instruments": [
+    "drums",
+    "snares",
+    "claps"
+  ],
+  "genres": [
+    "funk",
+    "pop"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/splice/robotaki-pack/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:39:10.540Z",
+  "audio_file": "ROBOTAKI_snare_one_shot_clapbell.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.6008125,
+  "preview_duration_seconds": 0.601
+}

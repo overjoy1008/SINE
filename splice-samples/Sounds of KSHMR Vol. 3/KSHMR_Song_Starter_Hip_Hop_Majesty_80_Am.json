@@ -1,0 +1,32 @@
+{
+  "sample": "KSHMR_Song_Starter_Hip_Hop_Majesty_80_Am.wav",
+  "key": "A min",
+  "bpm": 80,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "cinematic",
+    "edm",
+    "melody",
+    "pop",
+    "layered",
+    "kshmr"
+  ],
+  "instruments": [],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:12",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=77",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T02:51:07.176Z",
+  "audio_file": "KSHMR_Song_Starter_Hip_Hop_Majesty_80_Am.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 12.0424375,
+  "preview_duration_seconds": 12.042
+}

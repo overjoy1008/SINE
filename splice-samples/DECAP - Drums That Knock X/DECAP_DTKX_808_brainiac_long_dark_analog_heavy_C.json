@@ -1,0 +1,39 @@
+{
+  "sample": "DECAP_DTKX_808_brainiac_long_dark_analog_heavy_C.wav",
+  "key": "C",
+  "bpm": null,
+  "pack": "DECAP - Drums That Knock X",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-x",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "bass",
+    "drums",
+    "hip hop",
+    "sub",
+    "analog",
+    "808",
+    "trap"
+  ],
+  "instruments": [
+    "synth",
+    "bass",
+    "drums",
+    "sub",
+    "808"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-x/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:01:26.581Z",
+  "audio_file": "DECAP_DTKX_808_brainiac_long_dark_analog_heavy_C.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.0563125,
+  "preview_duration_seconds": 3.056
+}

@@ -1,0 +1,31 @@
+{
+  "sample": "OLIVER_percussion_snare_enhancer_tamb.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Oliver: Power Tools Decades - 00's",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-00s",
+  "sample_type": "one-shot",
+  "tags": [
+    "percussion",
+    "tambourine",
+    "pop",
+    "2000s"
+  ],
+  "instruments": [
+    "percussion",
+    "tambourine"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-00s/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:25:25.956Z",
+  "audio_file": "OLIVER_percussion_snare_enhancer_tamb.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.4106041666666667,
+  "preview_duration_seconds": 1.411
+}

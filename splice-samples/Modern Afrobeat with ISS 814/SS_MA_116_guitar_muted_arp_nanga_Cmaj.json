@@ -1,0 +1,34 @@
+{
+  "sample": "SS_MA_116_guitar_muted_arp_nanga_Cmaj.wav",
+  "key": "C maj",
+  "bpm": 116,
+  "pack": "Modern Afrobeat with ISS 814",
+  "pack_url": "https://splice.com/sounds/packs/splice-sessions/ss_modern_afrobeat_iss814",
+  "sample_type": "loop",
+  "tags": [
+    "guitar",
+    "chords",
+    "plucks",
+    "muted",
+    "afropop & afrobeats",
+    "west african",
+    "senegalese"
+  ],
+  "instruments": [
+    "guitar",
+    "plucks"
+  ],
+  "genres": [
+    "afropop & afrobeats"
+  ],
+  "duration": "0:17",
+  "source_page": "https://splice.com/sounds/packs/splice-sessions/ss_modern_afrobeat_iss814/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:07:27.094Z",
+  "audio_file": "SS_MA_116_guitar_muted_arp_nanga_Cmaj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 16.58775,
+  "preview_duration_seconds": 16.588
+}

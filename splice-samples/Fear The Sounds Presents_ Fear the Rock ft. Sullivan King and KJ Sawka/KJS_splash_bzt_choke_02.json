@@ -1,0 +1,35 @@
+{
+  "sample": "KJS_splash_bzt_choke_02.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Fear The Sounds Presents: Fear the Rock ft. Sullivan King and KJ Sawka",
+  "pack_url": "https://splice.com/sounds/packs/splice/fear-the-sounds-vol-3-KJ-sawka-sullivan-king-sample-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "live sounds",
+    "rock",
+    "drums",
+    "cymbals",
+    "splash",
+    "metal",
+    "heavy metal"
+  ],
+  "instruments": [
+    "drums",
+    "cymbals"
+  ],
+  "genres": [
+    "rock",
+    "heavy metal"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/splice/fear-the-sounds-vol-3-KJ-sawka-sullivan-king-sample-pack/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:22:31.859Z",
+  "audio_file": "KJS_splash_bzt_choke_02.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.6457083333333333,
+  "preview_duration_seconds": 1.646
+}

@@ -1,0 +1,33 @@
+{
+  "sample": "ROBOTAKI_pattern_loop_dystopian_105_Fmin.wav",
+  "key": "F min",
+  "bpm": 105,
+  "pack": "Robotaki 01: The Lost Tapes",
+  "pack_url": "https://splice.com/sounds/packs/splice/robotaki-pack",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "funk",
+    "melody",
+    "pop",
+    "layered",
+    "melodic stack"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "funk",
+    "pop"
+  ],
+  "duration": "0:18",
+  "source_page": "https://splice.com/sounds/packs/splice/robotaki-pack/samples?page=14",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:42:47.203Z",
+  "audio_file": "ROBOTAKI_pattern_loop_dystopian_105_Fmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 18.311833333333333,
+  "preview_duration_seconds": 18.312
+}

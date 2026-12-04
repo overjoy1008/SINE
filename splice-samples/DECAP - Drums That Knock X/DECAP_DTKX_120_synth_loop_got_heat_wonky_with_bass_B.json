@@ -1,0 +1,32 @@
+{
+  "sample": "DECAP_DTKX_120_synth_loop_got_heat_wonky_with_bass_B.wav",
+  "key": "B",
+  "bpm": 120,
+  "pack": "DECAP - Drums That Knock X",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-x",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "bass",
+    "hip hop",
+    "trap"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-x/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:02:28.987Z",
+  "audio_file": "DECAP_DTKX_120_synth_loop_got_heat_wonky_with_bass_B.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 16.039166666666667,
+  "preview_duration_seconds": 16.039
+}

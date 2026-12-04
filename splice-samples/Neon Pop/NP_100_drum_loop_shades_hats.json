@@ -1,0 +1,34 @@
+{
+  "sample": "NP_100_drum_loop_shades_hats.wav",
+  "key": null,
+  "bpm": 100,
+  "pack": "Neon Pop  ",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/neon-pop",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "hats",
+    "pop",
+    "synthwave",
+    "synth-pop"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "pop",
+    "synthwave",
+    "synth-pop"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/neon-pop/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:18:19.255Z",
+  "audio_file": "NP_100_drum_loop_shades_hats.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.832645833333333,
+  "preview_duration_seconds": 4.833
+}

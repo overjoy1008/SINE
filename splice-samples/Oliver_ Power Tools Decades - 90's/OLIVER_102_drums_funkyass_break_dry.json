@@ -1,0 +1,32 @@
+{
+  "sample": "OLIVER_102_drums_funkyass_break_dry.wav",
+  "key": null,
+  "bpm": 102,
+  "pack": "Oliver: Power Tools Decades - 90's",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "breaks",
+    "dry",
+    "pop",
+    "90s"
+  ],
+  "instruments": [
+    "drums",
+    "breaks"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:28:21.727Z",
+  "audio_file": "OLIVER_102_drums_funkyass_break_dry.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.754270833333333,
+  "preview_duration_seconds": 4.754
+}

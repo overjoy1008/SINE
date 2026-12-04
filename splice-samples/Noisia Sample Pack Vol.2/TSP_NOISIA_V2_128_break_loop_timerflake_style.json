@@ -1,0 +1,33 @@
+{
+  "sample": "TSP_NOISIA_V2_128_break_loop_timerflake_style.wav",
+  "key": null,
+  "bpm": 128,
+  "pack": "Noisia Sample Pack Vol.2",
+  "pack_url": "https://splice.com/sounds/packs/test-press/noisia-sample-pack-vol-2",
+  "sample_type": "loop",
+  "tags": [
+    "drum and bass",
+    "drums",
+    "breaks",
+    "dubstep",
+    "grooves"
+  ],
+  "instruments": [
+    "drums",
+    "breaks"
+  ],
+  "genres": [
+    "drum and bass",
+    "dubstep"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/test-press/noisia-sample-pack-vol-2/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:23:24.333Z",
+  "audio_file": "TSP_NOISIA_V2_128_break_loop_timerflake_style.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.78775,
+  "preview_duration_seconds": 3.788
+}

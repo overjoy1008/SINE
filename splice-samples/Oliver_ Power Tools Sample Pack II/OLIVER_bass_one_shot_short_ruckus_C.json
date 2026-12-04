@@ -1,0 +1,34 @@
+{
+  "sample": "OLIVER_bass_one_shot_short_ruckus_C.wav",
+  "key": "C",
+  "bpm": null,
+  "pack": "Oliver: Power Tools Sample Pack II",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-2-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "bass",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-2-pack/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:19:57.038Z",
+  "audio_file": "OLIVER_bass_one_shot_short_ruckus_C.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.3583541666666668,
+  "preview_duration_seconds": 1.358
+}

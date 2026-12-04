@@ -1,0 +1,32 @@
+{
+  "sample": "ukg_vox130_lovinbig_Gm.wav",
+  "key": "G min",
+  "bpm": 130,
+  "pack": "UK Garage",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/uk-garage",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "house",
+    "pitched",
+    "uk",
+    "uk garage"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "house",
+    "uk garage"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/uk-garage/samples?page=15",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:48:16.459Z",
+  "audio_file": "ukg_vox130_lovinbig_Gm.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.7355,
+  "preview_duration_seconds": 3.736
+}

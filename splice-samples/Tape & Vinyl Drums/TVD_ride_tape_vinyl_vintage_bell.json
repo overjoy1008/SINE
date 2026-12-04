@@ -1,0 +1,35 @@
+{
+  "sample": "TVD_ride_tape_vinyl_vintage_bell.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Tape & Vinyl Drums",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/tape-and-vinyl-drums",
+  "sample_type": "one-shot",
+  "tags": [
+    "acoustic",
+    "soul",
+    "drums",
+    "cymbals",
+    "rides",
+    "funk",
+    "tape"
+  ],
+  "instruments": [
+    "drums",
+    "cymbals"
+  ],
+  "genres": [
+    "soul",
+    "funk"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/tape-and-vinyl-drums/samples?page=8",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:37:55.255Z",
+  "audio_file": "TVD_ride_tape_vinyl_vintage_bell.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.623666666666667,
+  "preview_duration_seconds": 4.624
+}

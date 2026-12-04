@@ -1,0 +1,37 @@
+{
+  "sample": "OLIVER_kick_snare_combo_drum_loop_85_03.wav",
+  "key": null,
+  "bpm": 85,
+  "pack": "Oliver: Power Tools Sample Pack",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "kicks",
+    "snares",
+    "disco",
+    "funk",
+    "pop",
+    "stripped"
+  ],
+  "instruments": [
+    "drums",
+    "kicks",
+    "snares"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools/samples?page=15",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:32:22.906Z",
+  "audio_file": "OLIVER_kick_snare_combo_drum_loop_85_03.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.8734583333333332,
+  "preview_duration_seconds": 2.873
+}

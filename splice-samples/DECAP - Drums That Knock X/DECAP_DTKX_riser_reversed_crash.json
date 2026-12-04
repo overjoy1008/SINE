@@ -1,0 +1,35 @@
+{
+  "sample": "DECAP_DTKX_riser_reversed_crash.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "DECAP - Drums That Knock X",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-x",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "drums",
+    "cymbals",
+    "crash",
+    "hip hop",
+    "reverse",
+    "risers"
+  ],
+  "instruments": [
+    "fx",
+    "drums",
+    "cymbals"
+  ],
+  "genres": [
+    "hip hop"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-x/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:00:39.214Z",
+  "audio_file": "DECAP_DTKX_riser_reversed_crash.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.3322291666666666,
+  "preview_duration_seconds": 1.332
+}

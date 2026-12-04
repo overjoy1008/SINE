@@ -1,0 +1,36 @@
+{
+  "sample": "ROBOTAKI_pattern_loop_breakthevinyl_98_Cmin.wav",
+  "key": "C min",
+  "bpm": 98,
+  "pack": "Robotaki 01: The Lost Tapes",
+  "pack_url": "https://splice.com/sounds/packs/splice/robotaki-pack",
+  "sample_type": "loop",
+  "tags": [
+    "electric",
+    "funk",
+    "melody",
+    "wet",
+    "pop",
+    "layered",
+    "guitar",
+    "electric guitar"
+  ],
+  "instruments": [
+    "guitar",
+    "electric guitar"
+  ],
+  "genres": [
+    "funk",
+    "pop"
+  ],
+  "duration": "0:20",
+  "source_page": "https://splice.com/sounds/packs/splice/robotaki-pack/samples?page=13",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:42:33.356Z",
+  "audio_file": "ROBOTAKI_pattern_loop_breakthevinyl_98_Cmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 19.617958333333334,
+  "preview_duration_seconds": 19.618
+}

@@ -1,0 +1,30 @@
+{
+  "sample": "DECAP_124_vocal_loop_no_cap_chill_energy_sped_up_rap.wav",
+  "key": null,
+  "bpm": 124,
+  "pack": "DECAP - Drums That Knock Vol. 9",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-9-pack",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "male",
+    "trap",
+    "rap vocal"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "trap"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-9-pack/samples?page=8",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:10:50.440Z",
+  "audio_file": "DECAP_124_vocal_loop_no_cap_chill_energy_sped_up_rap.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 7.784479166666666,
+  "preview_duration_seconds": 7.784
+}

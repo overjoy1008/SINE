@@ -1,0 +1,33 @@
+{
+  "sample": "ukg_bss130_wonder1_Ebm.wav",
+  "key": "D# min",
+  "bpm": 130,
+  "pack": "UK Garage",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/uk-garage",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "bass",
+    "house",
+    "uk",
+    "uk garage"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "house",
+    "uk garage"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/uk-garage/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:46:26.107Z",
+  "audio_file": "ukg_bss130_wonder1_Ebm.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.7355,
+  "preview_duration_seconds": 3.736
+}

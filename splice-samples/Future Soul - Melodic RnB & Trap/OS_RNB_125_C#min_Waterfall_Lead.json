@@ -1,0 +1,33 @@
+{
+  "sample": "OS_RNB_125_C#min_Waterfall_Lead.wav",
+  "key": "C# min",
+  "bpm": 125,
+  "pack": "Future Soul - Melodic RnB & Trap",
+  "pack_url": "https://splice.com/sounds/packs/origin-sound/origin-sound-future-soul",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "leads",
+    "melody",
+    "trap",
+    "rnb"
+  ],
+  "instruments": [
+    "synth",
+    "leads"
+  ],
+  "genres": [
+    "trap",
+    "rnb"
+  ],
+  "duration": "0:15",
+  "source_page": "https://splice.com/sounds/packs/origin-sound/origin-sound-future-soul/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:20:54.462Z",
+  "audio_file": "OS_RNB_125_C#min_Waterfall_Lead.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 15.386104166666666,
+  "preview_duration_seconds": 15.386
+}

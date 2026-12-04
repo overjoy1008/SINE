@@ -1,0 +1,32 @@
+{
+  "sample": "VR_drum_snare_flashy3.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Virtual Riot - Heavy Bass Design Vol. 2",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/virtual-riot-heavy-bass-design-vol-2",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "snares",
+    "edm",
+    "tearout dubstep"
+  ],
+  "instruments": [
+    "drums",
+    "snares"
+  ],
+  "genres": [
+    "edm",
+    "tearout dubstep"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/disciple-samples/virtual-riot-heavy-bass-design-vol-2/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:30:29.397Z",
+  "audio_file": "VR_drum_snare_flashy3.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.5485625,
+  "preview_duration_seconds": 0.549
+}

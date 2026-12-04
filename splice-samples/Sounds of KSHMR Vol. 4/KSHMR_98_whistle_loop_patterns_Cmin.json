@@ -1,0 +1,34 @@
+{
+  "sample": "KSHMR_98_whistle_loop_patterns_Cmin.wav",
+  "key": "C min",
+  "bpm": 98,
+  "pack": "Sounds of KSHMR Vol. 4",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "edm",
+    "brass & woodwinds",
+    "flute",
+    "kshmr",
+    "whistle"
+  ],
+  "instruments": [
+    "percussion",
+    "brass & woodwinds",
+    "flute"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack/samples?page=13",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T04:48:25.865Z",
+  "audio_file": "KSHMR_98_whistle_loop_patterns_Cmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 9.822020833333333,
+  "preview_duration_seconds": 9.822
+}

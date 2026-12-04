@@ -1,0 +1,28 @@
+{
+  "sample": "DECAP_106_melodic_loop_malted_filter_wah_staccato_Abmin.wav",
+  "key": "G# min",
+  "bpm": 106,
+  "pack": "DECAP - Drums That Knock Vol. 9",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-9-pack",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "trap"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "trap"
+  ],
+  "duration": "0:09",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-9-pack/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:09:51.517Z",
+  "audio_file": "DECAP_106_melodic_loop_malted_filter_wah_staccato_Abmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 9.090604166666667,
+  "preview_duration_seconds": 9.091
+}

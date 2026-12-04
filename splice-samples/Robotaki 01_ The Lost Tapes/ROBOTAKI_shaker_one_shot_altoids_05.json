@@ -1,0 +1,32 @@
+{
+  "sample": "ROBOTAKI_shaker_one_shot_altoids_05.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Robotaki 01: The Lost Tapes",
+  "pack_url": "https://splice.com/sounds/packs/splice/robotaki-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "percussion",
+    "shakers",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "percussion",
+    "shakers"
+  ],
+  "genres": [
+    "funk",
+    "pop"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/splice/robotaki-pack/samples?page=8",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:40:55.184Z",
+  "audio_file": "ROBOTAKI_shaker_one_shot_altoids_05.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.23508333333333334,
+  "preview_duration_seconds": 0.235
+}

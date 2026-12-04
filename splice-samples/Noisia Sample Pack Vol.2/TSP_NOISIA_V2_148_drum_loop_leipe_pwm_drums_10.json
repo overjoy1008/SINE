@@ -1,0 +1,29 @@
+{
+  "sample": "TSP_NOISIA_V2_148_drum_loop_leipe_pwm_drums_10.wav",
+  "key": null,
+  "bpm": 148,
+  "pack": "Noisia Sample Pack Vol.2",
+  "pack_url": "https://splice.com/sounds/packs/test-press/noisia-sample-pack-vol-2",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "dubstep",
+    "grooves"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "dubstep"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/test-press/noisia-sample-pack-vol-2/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:24:09.507Z",
+  "audio_file": "TSP_NOISIA_V2_148_drum_loop_leipe_pwm_drums_10.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.2914166666666667,
+  "preview_duration_seconds": 3.291
+}

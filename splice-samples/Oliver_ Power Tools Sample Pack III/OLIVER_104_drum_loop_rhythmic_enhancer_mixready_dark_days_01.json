@@ -1,0 +1,35 @@
+{
+  "sample": "OLIVER_104_drum_loop_rhythmic_enhancer_mixready_dark_days_01.wav",
+  "key": null,
+  "bpm": 104,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "tops",
+    "grooves",
+    "disco",
+    "funk",
+    "rhythm",
+    "pop"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:18",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=12",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:11:43.718Z",
+  "audio_file": "OLIVER_104_drum_loop_rhythmic_enhancer_mixready_dark_days_01.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 18.4946875,
+  "preview_duration_seconds": 18.495
+}

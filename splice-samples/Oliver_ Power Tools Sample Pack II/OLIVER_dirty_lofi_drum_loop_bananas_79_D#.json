@@ -1,0 +1,35 @@
+{
+  "sample": "OLIVER_dirty_lofi_drum_loop_bananas_79_D#.wav",
+  "key": "D#",
+  "bpm": 79,
+  "pack": "Oliver: Power Tools Sample Pack II",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-2-pack",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "grooves",
+    "disco",
+    "distorted",
+    "funk",
+    "pop",
+    "lo-fi"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-2-pack/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:20:09.889Z",
+  "audio_file": "OLIVER_dirty_lofi_drum_loop_bananas_79_D#.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 6.112645833333334,
+  "preview_duration_seconds": 6.113
+}

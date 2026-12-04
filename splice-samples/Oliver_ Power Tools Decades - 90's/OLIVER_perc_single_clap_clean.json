@@ -1,0 +1,30 @@
+{
+  "sample": "OLIVER_perc_single_clap_clean.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Oliver: Power Tools Decades - 90's",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s",
+  "sample_type": "one-shot",
+  "tags": [
+    "pop",
+    "percussion",
+    "hand claps",
+    "90s"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:28:01.696Z",
+  "audio_file": "OLIVER_perc_single_clap_clean.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.10447916666666666,
+  "preview_duration_seconds": 0.104
+}

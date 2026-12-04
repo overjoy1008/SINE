@@ -1,0 +1,31 @@
+{
+  "sample": "VR_pad_loop_acretiondisk_120_Emin.wav",
+  "key": "E min",
+  "bpm": 120,
+  "pack": "Virtual Riot - Heavy Bass Design Vol. 2",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/virtual-riot-heavy-bass-design-vol-2",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "pads",
+    "edm",
+    "tearout dubstep"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "edm",
+    "tearout dubstep"
+  ],
+  "duration": "1:04",
+  "source_page": "https://splice.com/sounds/packs/disciple-samples/virtual-riot-heavy-bass-design-vol-2/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:33:13.135Z",
+  "audio_file": "VR_pad_loop_acretiondisk_120_Emin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 64.02610416666667,
+  "preview_duration_seconds": 64.026
+}

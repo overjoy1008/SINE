@@ -1,0 +1,36 @@
+{
+  "sample": "ukg_ins130_reverse_bass.wav",
+  "key": "E min",
+  "bpm": 130,
+  "pack": "UK Garage",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/uk-garage",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "bass",
+    "fx",
+    "house",
+    "reverse",
+    "uk",
+    "uk garage"
+  ],
+  "instruments": [
+    "synth",
+    "bass",
+    "fx"
+  ],
+  "genres": [
+    "house",
+    "uk garage"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/uk-garage/samples?page=14",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:47:57.515Z",
+  "audio_file": "ukg_ins130_reverse_bass.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 7.418770833333333,
+  "preview_duration_seconds": 7.419
+}

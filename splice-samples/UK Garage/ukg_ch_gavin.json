@@ -1,0 +1,36 @@
+{
+  "sample": "ukg_ch_gavin.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "UK Garage",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/uk-garage",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "hats",
+    "house",
+    "dubstep",
+    "closed",
+    "uk",
+    "uk garage"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "house",
+    "dubstep",
+    "uk garage"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/uk-garage/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:45:22.434Z",
+  "audio_file": "ukg_ch_gavin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.07835416666666667,
+  "preview_duration_seconds": 0.078
+}

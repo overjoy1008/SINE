@@ -1,0 +1,33 @@
+{
+  "sample": "hn_fx_reverso.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "House Nation",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/house-nation",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "deep house",
+    "house",
+    "tech house",
+    "reverse"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "deep house",
+    "house",
+    "tech house"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/house-nation/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:19:01.122Z",
+  "audio_file": "hn_fx_reverso.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 5.773041666666667,
+  "preview_duration_seconds": 5.773
+}

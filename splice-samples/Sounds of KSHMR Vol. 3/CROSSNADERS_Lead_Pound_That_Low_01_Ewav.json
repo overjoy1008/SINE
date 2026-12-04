@@ -1,0 +1,36 @@
+{
+  "sample": "CROSSNADERS_Lead_Pound_That_Low_01_Ewav.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "leads",
+    "cinematic",
+    "edm",
+    "low",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "synth",
+    "leads"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=22",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T02:32:30.650Z",
+  "audio_file": "CROSSNADERS_Lead_Pound_That_Low_01_Ewav.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.6457083333333333,
+  "preview_duration_seconds": 1.646
+}

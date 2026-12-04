@@ -1,0 +1,28 @@
+{
+  "sample": "DECAP_95_drum_loop_filthy_bop_trippy_weird_future.wav",
+  "key": null,
+  "bpm": 95,
+  "pack": "DECAP - Drums That Knock Vol. 9",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-9-pack",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "trap"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "trap"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-9-pack/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:10:39.034Z",
+  "audio_file": "DECAP_95_drum_loop_filthy_bop_trippy_weird_future.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 10.1355,
+  "preview_duration_seconds": 10.136
+}

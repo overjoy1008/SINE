@@ -1,0 +1,35 @@
+{
+  "sample": "SOUTHSIDE_open_hihat_2k.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Southside's \"I Invented Trap\" Sample Pack Vol 1.",
+  "pack_url": "https://splice.com/sounds/packs/splice/southside-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "hats",
+    "hip hop",
+    "cymbals",
+    "open",
+    "trap"
+  ],
+  "instruments": [
+    "drums",
+    "hats",
+    "cymbals"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/splice/southside-pack/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:54:44.046Z",
+  "audio_file": "SOUTHSIDE_open_hihat_2k.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.8808125,
+  "preview_duration_seconds": 1.881
+}

@@ -1,0 +1,36 @@
+{
+  "sample": "KSHMR_Long_Sweep_12_Clean.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "cinematic",
+    "edm",
+    "clean",
+    "risers",
+    "sweeps",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:09",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=9",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T02:28:32.395Z",
+  "audio_file": "KSHMR_Long_Sweep_12_Clean.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 9.247333333333334,
+  "preview_duration_seconds": 9.247
+}

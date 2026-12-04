@@ -1,0 +1,34 @@
+{
+  "sample": "OLIVER_bass_loop_activate_loop_120_D.wav",
+  "key": "D",
+  "bpm": 120,
+  "pack": "Oliver: Power Tools Sample Pack",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "bass",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools/samples?page=14",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:31:55.256Z",
+  "audio_file": "OLIVER_bass_loop_activate_loop_120_D.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 16.039166666666667,
+  "preview_duration_seconds": 16.039
+}

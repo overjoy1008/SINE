@@ -1,0 +1,32 @@
+{
+  "sample": "OLIVER_percussion_one_shot_wo_brazil.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Oliver: Power Tools Sample Pack",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools",
+  "sample_type": "one-shot",
+  "tags": [
+    "percussion",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:26:48.849Z",
+  "audio_file": "OLIVER_percussion_one_shot_wo_brazil.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.5673333333333332,
+  "preview_duration_seconds": 1.567
+}

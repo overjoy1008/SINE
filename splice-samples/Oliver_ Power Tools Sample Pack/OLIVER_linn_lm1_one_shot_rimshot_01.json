@@ -1,0 +1,35 @@
+{
+  "sample": "OLIVER_linn_lm1_one_shot_rimshot_01.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Oliver: Power Tools Sample Pack",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "drums",
+    "disco",
+    "funk",
+    "pop",
+    "linn"
+  ],
+  "instruments": [
+    "synth",
+    "drums"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools/samples?page=9",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:29:49.279Z",
+  "audio_file": "OLIVER_linn_lm1_one_shot_rimshot_01.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.28733333333333333,
+  "preview_duration_seconds": 0.287
+}

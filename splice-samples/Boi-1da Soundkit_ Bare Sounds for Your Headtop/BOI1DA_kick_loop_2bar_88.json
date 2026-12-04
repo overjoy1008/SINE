@@ -1,0 +1,36 @@
+{
+  "sample": "BOI1DA_kick_loop_2bar_88.wav",
+  "key": null,
+  "bpm": 88,
+  "pack": "Boi-1da Soundkit: Bare Sounds for Your Headtop",
+  "pack_url": "https://splice.com/sounds/packs/splice/boi-1da-soundkit-bare-sounds-for-your-headtop",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "kicks",
+    "hip hop",
+    "dancehall",
+    "trap",
+    "pop"
+  ],
+  "instruments": [
+    "drums",
+    "kicks"
+  ],
+  "genres": [
+    "hip hop",
+    "dancehall",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/splice/boi-1da-soundkit-bare-sounds-for-your-headtop/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:12:08.876Z",
+  "audio_file": "BOI1DA_kick_loop_2bar_88.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.7689791666666665,
+  "preview_duration_seconds": 2.769
+}

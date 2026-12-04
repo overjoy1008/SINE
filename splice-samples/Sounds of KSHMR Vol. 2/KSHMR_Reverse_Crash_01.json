@@ -1,0 +1,36 @@
+{
+  "sample": "KSHMR_Reverse_Crash_01.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 2",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-2",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "drums",
+    "cymbals",
+    "crash",
+    "transitions",
+    "reverse",
+    "edm",
+    "kshmr"
+  ],
+  "instruments": [
+    "fx",
+    "drums",
+    "cymbals"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-2/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T04:56:59.823Z",
+  "audio_file": "KSHMR_Reverse_Crash_01.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.4367291666666666,
+  "preview_duration_seconds": 1.437
+}

@@ -1,0 +1,29 @@
+{
+  "sample": "DECAP_DTKX_108_drum_loop_bubblin.wav",
+  "key": null,
+  "bpm": 108,
+  "pack": "DECAP - Drums That Knock X",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-x",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "hip hop",
+    "grooves"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "hip hop"
+  ],
+  "duration": "0:18",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-x/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:01:07.228Z",
+  "audio_file": "DECAP_DTKX_108_drum_loop_bubblin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 17.8155,
+  "preview_duration_seconds": 17.816
+}

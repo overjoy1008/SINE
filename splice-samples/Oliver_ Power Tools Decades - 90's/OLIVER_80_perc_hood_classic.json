@@ -1,0 +1,29 @@
+{
+  "sample": "OLIVER_80_perc_hood_classic.wav",
+  "key": null,
+  "bpm": 80,
+  "pack": "Oliver: Power Tools Decades - 90's",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "pop",
+    "90s"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:12",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:27:19.475Z",
+  "audio_file": "OLIVER_80_perc_hood_classic.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 12.0424375,
+  "preview_duration_seconds": 12.042
+}

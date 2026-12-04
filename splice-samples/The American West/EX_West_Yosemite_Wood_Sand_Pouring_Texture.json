@@ -1,0 +1,34 @@
+{
+  "sample": "EX_West_Yosemite_Wood_Sand_Pouring_Texture.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "The American West",
+  "pack_url": "https://splice.com/sounds/packs/splice-soundscapes/splice-explores-american-west",
+  "sample_type": "loop",
+  "tags": [
+    "fx",
+    "cinematic",
+    "textures",
+    "wooden",
+    "foley",
+    "experimental",
+    "found sounds"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "cinematic",
+    "experimental"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/splice-soundscapes/splice-explores-american-west/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:03:01.587Z",
+  "audio_file": "EX_West_Yosemite_Wood_Sand_Pouring_Texture.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 5.7208125,
+  "preview_duration_seconds": 5.721
+}

@@ -1,0 +1,32 @@
+{
+  "sample": "DECAP_130_percussion_loop_latin_pop_trap_spanish_bounce.wav",
+  "key": null,
+  "bpm": 130,
+  "pack": "DECAP - Drums That Knock Vol. 9",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-9-pack",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "grooves",
+    "trap",
+    "latin american",
+    "spanish"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "trap",
+    "latin american"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-9-pack/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:10:41.940Z",
+  "audio_file": "DECAP_130_percussion_loop_latin_pop_trap_spanish_bounce.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 7.418770833333333,
+  "preview_duration_seconds": 7.419
+}

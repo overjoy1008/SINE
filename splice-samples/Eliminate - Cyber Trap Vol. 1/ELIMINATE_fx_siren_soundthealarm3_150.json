@@ -1,0 +1,31 @@
+{
+  "sample": "ELIMINATE_fx_siren_soundthealarm3_150.wav",
+  "key": null,
+  "bpm": 150,
+  "pack": "Eliminate - Cyber Trap Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/eliminate-cyber-trap-vol-1",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "siren",
+    "trap edm",
+    "bass music"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "trap edm",
+    "bass music"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/disciple-samples/eliminate-cyber-trap-vol-1/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:16:22.781Z",
+  "audio_file": "ELIMINATE_fx_siren_soundthealarm3_150.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 6.426104166666667,
+  "preview_duration_seconds": 6.426
+}

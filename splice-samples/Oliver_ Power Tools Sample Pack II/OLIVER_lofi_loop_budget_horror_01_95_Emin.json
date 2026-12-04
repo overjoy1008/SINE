@@ -1,0 +1,35 @@
+{
+  "sample": "OLIVER_lofi_loop_budget_horror_01_95_Emin.wav",
+  "key": "E min",
+  "bpm": 95,
+  "pack": "Oliver: Power Tools Sample Pack II",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-2-pack",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "disco",
+    "funk",
+    "melody",
+    "tonal",
+    "pop",
+    "lo-fi"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-2-pack/samples?page=13",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:23:57.867Z",
+  "audio_file": "OLIVER_lofi_loop_budget_horror_01_95_Emin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 10.1355,
+  "preview_duration_seconds": 10.136
+}

@@ -1,0 +1,32 @@
+{
+  "sample": "TVD_tambourine_tape_vinyl_alley_short.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Tape & Vinyl Drums",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/tape-and-vinyl-drums",
+  "sample_type": "one-shot",
+  "tags": [
+    "percussion",
+    "acoustic",
+    "soul",
+    "funk",
+    "tape"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "soul",
+    "funk"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/tape-and-vinyl-drums/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:36:47.839Z",
+  "audio_file": "TVD_tambourine_tape_vinyl_alley_short.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.15672916666666667,
+  "preview_duration_seconds": 0.157
+}

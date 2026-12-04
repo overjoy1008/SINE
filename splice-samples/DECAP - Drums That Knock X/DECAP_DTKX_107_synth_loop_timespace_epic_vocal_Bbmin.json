@@ -1,0 +1,32 @@
+{
+  "sample": "DECAP_DTKX_107_synth_loop_timespace_epic_vocal_Bbmin.wav",
+  "key": "A# min",
+  "bpm": 107,
+  "pack": "DECAP - Drums That Knock X",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-x",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "vocals",
+    "hip hop",
+    "trap"
+  ],
+  "instruments": [
+    "synth",
+    "vocals"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:18",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-x/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:01:50.791Z",
+  "audio_file": "DECAP_DTKX_107_synth_loop_timespace_epic_vocal_Bbmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 17.972229166666665,
+  "preview_duration_seconds": 17.972
+}

@@ -1,0 +1,33 @@
+{
+  "sample": "KSHMR_85_drum_loop_distorted_glitchy.wav",
+  "key": null,
+  "bpm": 85,
+  "pack": "Sounds of KSHMR Vol. 4",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "fx",
+    "edm",
+    "noise",
+    "distorted",
+    "kshmr"
+  ],
+  "instruments": [
+    "drums",
+    "fx"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T04:43:35.913Z",
+  "audio_file": "KSHMR_85_drum_loop_distorted_glitchy.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 5.6946875,
+  "preview_duration_seconds": 5.695
+}

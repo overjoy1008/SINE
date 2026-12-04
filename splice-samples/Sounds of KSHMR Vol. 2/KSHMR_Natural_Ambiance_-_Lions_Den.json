@@ -1,0 +1,32 @@
+{
+  "sample": "KSHMR_Natural_Ambiance_-_Lions_Den.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 2",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-2",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "cinematic",
+    "edm",
+    "textures",
+    "kshmr"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "cinematic",
+    "edm"
+  ],
+  "duration": "0:30",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-2/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T04:58:06.043Z",
+  "audio_file": "KSHMR_Natural_Ambiance_-_Lions_Den.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 30.275916666666667,
+  "preview_duration_seconds": 30.276
+}

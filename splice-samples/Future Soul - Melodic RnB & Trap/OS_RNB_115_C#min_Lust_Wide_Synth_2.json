@@ -1,0 +1,31 @@
+{
+  "sample": "OS_RNB_115_C#min_Lust_Wide_Synth_2.wav",
+  "key": "C# min",
+  "bpm": 115,
+  "pack": "Future Soul - Melodic RnB & Trap",
+  "pack_url": "https://splice.com/sounds/packs/origin-sound/origin-sound-future-soul",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "chords",
+    "trap",
+    "rnb"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "trap",
+    "rnb"
+  ],
+  "duration": "0:17",
+  "source_page": "https://splice.com/sounds/packs/origin-sound/origin-sound-future-soul/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:21:31.948Z",
+  "audio_file": "OS_RNB_115_C#min_Lust_Wide_Synth_2.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 16.744479166666668,
+  "preview_duration_seconds": 16.744
+}

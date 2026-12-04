@@ -1,0 +1,33 @@
+{
+  "sample": "TVD_75_drum_fill_tape_vinyl_fire.wav",
+  "key": null,
+  "bpm": 75,
+  "pack": "Tape & Vinyl Drums",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/tape-and-vinyl-drums",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "acoustic",
+    "soul",
+    "fills",
+    "funk",
+    "tape"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "soul",
+    "funk"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/tape-and-vinyl-drums/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:38:27.863Z",
+  "audio_file": "TVD_75_drum_fill_tape_vinyl_fire.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.2391666666666667,
+  "preview_duration_seconds": 3.239
+}

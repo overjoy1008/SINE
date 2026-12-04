@@ -1,0 +1,31 @@
+{
+  "sample": "KSHMR_150_sitar_loop_walk_down_C#min.wav",
+  "key": "C# min",
+  "bpm": 150,
+  "pack": "Sounds of KSHMR Vol. 4",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack",
+  "sample_type": "loop",
+  "tags": [
+    "edm",
+    "melody",
+    "strings",
+    "sitar",
+    "kshmr"
+  ],
+  "instruments": [
+    "strings"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack/samples?page=13",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T04:48:12.540Z",
+  "audio_file": "KSHMR_150_sitar_loop_walk_down_C#min.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 6.426104166666667,
+  "preview_duration_seconds": 6.426
+}

@@ -1,0 +1,30 @@
+{
+  "sample": "OLIVER_100_soulful_loop_london_groove_Bmin.wav",
+  "key": "B min",
+  "bpm": 100,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "grooves",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:38",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=20",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:15:41.697Z",
+  "audio_file": "OLIVER_100_soulful_loop_london_groove_Bmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 38.42610416666667,
+  "preview_duration_seconds": 38.426
+}

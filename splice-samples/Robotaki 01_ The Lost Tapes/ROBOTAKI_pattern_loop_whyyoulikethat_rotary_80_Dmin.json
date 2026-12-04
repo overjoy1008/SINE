@@ -1,0 +1,36 @@
+{
+  "sample": "ROBOTAKI_pattern_loop_whyyoulikethat_rotary_80_Dmin.wav",
+  "key": "D min",
+  "bpm": 80,
+  "pack": "Robotaki 01: The Lost Tapes",
+  "pack_url": "https://splice.com/sounds/packs/splice/robotaki-pack",
+  "sample_type": "loop",
+  "tags": [
+    "electric",
+    "funk",
+    "melody",
+    "wet",
+    "pop",
+    "layered",
+    "guitar",
+    "electric guitar"
+  ],
+  "instruments": [
+    "guitar",
+    "electric guitar"
+  ],
+  "genres": [
+    "funk",
+    "pop"
+  ],
+  "duration": "0:12",
+  "source_page": "https://splice.com/sounds/packs/splice/robotaki-pack/samples?page=12",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:41:50.124Z",
+  "audio_file": "ROBOTAKI_pattern_loop_whyyoulikethat_rotary_80_Dmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 12.0424375,
+  "preview_duration_seconds": 12.042
+}

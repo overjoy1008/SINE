@@ -1,0 +1,37 @@
+{
+  "sample": "ELIMINATE_fx_sub_drop_tvpopcornwav.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Eliminate - Cyber Trap Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/eliminate-cyber-trap-vol-1",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "bass",
+    "fx",
+    "sub",
+    "downers",
+    "trap edm",
+    "bass music"
+  ],
+  "instruments": [
+    "synth",
+    "bass",
+    "fx",
+    "sub"
+  ],
+  "genres": [
+    "trap edm",
+    "bass music"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/disciple-samples/eliminate-cyber-trap-vol-1/samples?page=12",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:19:51.165Z",
+  "audio_file": "ELIMINATE_fx_sub_drop_tvpopcornwav.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.037541666666667,
+  "preview_duration_seconds": 2.038
+}

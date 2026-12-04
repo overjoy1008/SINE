@@ -1,0 +1,31 @@
+{
+  "sample": "KSHMR_Duduk__Dm_.wav",
+  "key": "D min",
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 2",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-2",
+  "sample_type": "one-shot",
+  "tags": [
+    "live sounds",
+    "edm",
+    "kshmr",
+    "brass & woodwinds",
+    "duduk"
+  ],
+  "instruments": [
+    "brass & woodwinds"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-2/samples?page=9",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T04:58:49.007Z",
+  "audio_file": "KSHMR_Duduk__Dm_.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 6.7134583333333335,
+  "preview_duration_seconds": 6.713
+}

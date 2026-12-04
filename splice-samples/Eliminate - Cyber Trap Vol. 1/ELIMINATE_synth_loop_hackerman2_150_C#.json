@@ -1,0 +1,30 @@
+{
+  "sample": "ELIMINATE_synth_loop_hackerman2_150_C#.wav",
+  "key": "C#",
+  "bpm": 150,
+  "pack": "Eliminate - Cyber Trap Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/eliminate-cyber-trap-vol-1",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "trap edm",
+    "bass music"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "trap edm",
+    "bass music"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/disciple-samples/eliminate-cyber-trap-vol-1/samples?page=12",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:19:54.895Z",
+  "audio_file": "ELIMINATE_synth_loop_hackerman2_150_C#.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.2391666666666667,
+  "preview_duration_seconds": 3.239
+}

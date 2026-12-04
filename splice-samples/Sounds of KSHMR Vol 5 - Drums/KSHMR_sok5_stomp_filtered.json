@@ -1,0 +1,36 @@
+{
+  "sample": "KSHMR_sok5_stomp_filtered.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol 5 - Drums",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-5-drums",
+  "sample_type": "one-shot",
+  "tags": [
+    "percussion",
+    "drums",
+    "kicks",
+    "edm",
+    "pop",
+    "filtered",
+    "stomp"
+  ],
+  "instruments": [
+    "percussion",
+    "drums",
+    "kicks"
+  ],
+  "genres": [
+    "edm",
+    "pop"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-5-drums/samples?page=16",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:29:49.888Z",
+  "audio_file": "KSHMR_sok5_stomp_filtered.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.72,
+  "preview_duration_seconds": 0.72
+}

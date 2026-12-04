@@ -1,0 +1,28 @@
+{
+  "sample": "DECAP_DTKX_115_percussion_loop_glitchy_triplets.wav",
+  "key": null,
+  "bpm": 115,
+  "pack": "DECAP - Drums That Knock X",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-x",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "hip hop"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "hip hop"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-x/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:02:01.546Z",
+  "audio_file": "DECAP_DTKX_115_percussion_loop_glitchy_triplets.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 8.385291666666667,
+  "preview_duration_seconds": 8.385
+}

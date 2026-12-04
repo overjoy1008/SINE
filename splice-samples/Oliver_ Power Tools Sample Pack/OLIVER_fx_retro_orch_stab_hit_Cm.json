@@ -1,0 +1,36 @@
+{
+  "sample": "OLIVER_fx_retro_orch_stab_hit_Cm.wav",
+  "key": "C min",
+  "bpm": null,
+  "pack": "Oliver: Power Tools Sample Pack",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "fx",
+    "stabs",
+    "disco",
+    "funk",
+    "orchestral",
+    "pop"
+  ],
+  "instruments": [
+    "synth",
+    "fx"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools/samples?page=12",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:30:52.333Z",
+  "audio_file": "OLIVER_fx_retro_orch_stab_hit_Cm.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 5.6424375,
+  "preview_duration_seconds": 5.642
+}

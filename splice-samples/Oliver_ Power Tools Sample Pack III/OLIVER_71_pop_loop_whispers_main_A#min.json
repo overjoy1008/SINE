@@ -1,0 +1,34 @@
+{
+  "sample": "OLIVER_71_pop_loop_whispers_main_A#min.wav",
+  "key": "A# min",
+  "bpm": 71,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "bass",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:27",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=19",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:15:05.820Z",
+  "audio_file": "OLIVER_71_pop_loop_whispers_main_A#min.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 27.088979166666668,
+  "preview_duration_seconds": 27.089
+}

@@ -1,0 +1,26 @@
+{
+  "sample": "TSP_NOISIA_V2_172_music_loop_fruity_reese_seq_Amin.wav",
+  "key": "A min",
+  "bpm": 172,
+  "pack": "Noisia Sample Pack Vol.2",
+  "pack_url": "https://splice.com/sounds/packs/test-press/noisia-sample-pack-vol-2",
+  "sample_type": "loop",
+  "tags": [
+    "drum and bass",
+    "songstarters"
+  ],
+  "instruments": [],
+  "genres": [
+    "drum and bass"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/test-press/noisia-sample-pack-vol-2/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:23:26.693Z",
+  "audio_file": "TSP_NOISIA_V2_172_music_loop_fruity_reese_seq_Amin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 5.6163125,
+  "preview_duration_seconds": 5.616
+}

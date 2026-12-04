@@ -1,0 +1,37 @@
+{
+  "sample": "KSHMR_Bird_Call_06_Down_E.wav",
+  "key": "E",
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "fx",
+    "cinematic",
+    "edm",
+    "stabs",
+    "ambience",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "synth",
+    "fx"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=28",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T02:34:19.804Z",
+  "audio_file": "KSHMR_Bird_Call_06_Down_E.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 6.48,
+  "preview_duration_seconds": 6.48
+}

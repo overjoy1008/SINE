@@ -1,0 +1,32 @@
+{
+  "sample": "KSHMR_126_drum_fill_short_lazer.wav",
+  "key": null,
+  "bpm": 126,
+  "pack": "Sounds of KSHMR Vol. 4",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "percussion",
+    "drums",
+    "edm",
+    "fills",
+    "kshmr"
+  ],
+  "instruments": [
+    "percussion",
+    "drums"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T04:46:00.637Z",
+  "audio_file": "KSHMR_126_drum_fill_short_lazer.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.9926458333333333,
+  "preview_duration_seconds": 0.993
+}

@@ -1,0 +1,32 @@
+{
+  "sample": "TSP_NOISIA_V2_100_cymbal_loop_zachte_cymbalen.wav",
+  "key": null,
+  "bpm": 100,
+  "pack": "Noisia Sample Pack Vol.2",
+  "pack_url": "https://splice.com/sounds/packs/test-press/noisia-sample-pack-vol-2",
+  "sample_type": "loop",
+  "tags": [
+    "drum and bass",
+    "dubstep",
+    "drums",
+    "cymbals"
+  ],
+  "instruments": [
+    "drums",
+    "cymbals"
+  ],
+  "genres": [
+    "drum and bass",
+    "dubstep"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/packs/test-press/noisia-sample-pack-vol-2/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:24:13.962Z",
+  "audio_file": "TSP_NOISIA_V2_100_cymbal_loop_zachte_cymbalen.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 9.639166666666666,
+  "preview_duration_seconds": 9.639
+}

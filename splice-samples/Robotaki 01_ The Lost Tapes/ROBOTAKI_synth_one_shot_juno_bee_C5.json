@@ -1,0 +1,32 @@
+{
+  "sample": "ROBOTAKI_synth_one_shot_juno_bee_C5.wav",
+  "key": "C",
+  "bpm": null,
+  "pack": "Robotaki 01: The Lost Tapes",
+  "pack_url": "https://splice.com/sounds/packs/splice/robotaki-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "analog",
+    "funk",
+    "synth",
+    "juno",
+    "pop"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "funk",
+    "pop"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/splice/robotaki-pack/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:39:40.575Z",
+  "audio_file": "ROBOTAKI_synth_one_shot_juno_bee_C5.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.0824375,
+  "preview_duration_seconds": 3.082
+}

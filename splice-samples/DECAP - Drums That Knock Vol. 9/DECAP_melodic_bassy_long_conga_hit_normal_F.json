@@ -1,0 +1,34 @@
+{
+  "sample": "DECAP_melodic_bassy_long_conga_hit_normal_F.wav",
+  "key": "F",
+  "bpm": null,
+  "pack": "DECAP - Drums That Knock Vol. 9",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-9-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "bass",
+    "percussion",
+    "conga",
+    "trap"
+  ],
+  "instruments": [
+    "synth",
+    "bass",
+    "percussion",
+    "conga"
+  ],
+  "genres": [
+    "trap"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-9-pack/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:08:26.980Z",
+  "audio_file": "DECAP_melodic_bassy_long_conga_hit_normal_F.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.7240625,
+  "preview_duration_seconds": 1.724
+}

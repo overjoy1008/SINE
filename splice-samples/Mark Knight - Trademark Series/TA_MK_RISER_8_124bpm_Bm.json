@@ -1,0 +1,33 @@
+{
+  "sample": "TA_MK_RISER_8_124bpm_Bm.wav",
+  "key": "B min",
+  "bpm": 124,
+  "pack": "Mark Knight - Trademark Series",
+  "pack_url": "https://splice.com/sounds/packs/toolroom-records/toolroom-trademark-series-mark-knight",
+  "sample_type": "loop",
+  "tags": [
+    "fx",
+    "house",
+    "techno",
+    "tech house",
+    "risers"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "house",
+    "techno",
+    "tech house"
+  ],
+  "duration": "0:19",
+  "source_page": "https://splice.com/sounds/packs/toolroom-records/toolroom-trademark-series-mark-knight/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:57:52.329Z",
+  "audio_file": "TA_MK_RISER_8_124bpm_Bm.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 19.382854166666668,
+  "preview_duration_seconds": 19.383
+}

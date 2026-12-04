@@ -1,0 +1,30 @@
+{
+  "sample": "DECAP_vocal_adlib_shout_uh_gritty_dark_lofi.wav",
+  "key": "D min",
+  "bpm": null,
+  "pack": "DECAP - Drums That Knock Vol. 9",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-9-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "vocals",
+    "trap",
+    "shouts",
+    "gritty"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "trap"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-9-pack/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:09:14.890Z",
+  "audio_file": "DECAP_vocal_adlib_shout_uh_gritty_dark_lofi.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.3918333333333333,
+  "preview_duration_seconds": 0.392
+}

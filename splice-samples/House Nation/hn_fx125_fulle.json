@@ -1,0 +1,35 @@
+{
+  "sample": "hn_fx125_fulle.wav",
+  "key": null,
+  "bpm": 125,
+  "pack": "House Nation",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/house-nation",
+  "sample_type": "loop",
+  "tags": [
+    "fx",
+    "vocals",
+    "deep house",
+    "house",
+    "tech house",
+    "wet"
+  ],
+  "instruments": [
+    "fx",
+    "vocals"
+  ],
+  "genres": [
+    "deep house",
+    "house",
+    "tech house"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/house-nation/samples?page=23",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:25:23.025Z",
+  "audio_file": "hn_fx125_fulle.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 7.706104166666667,
+  "preview_duration_seconds": 7.706
+}

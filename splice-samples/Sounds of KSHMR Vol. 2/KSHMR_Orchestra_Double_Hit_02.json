@@ -1,0 +1,31 @@
+{
+  "sample": "KSHMR_Orchestra_Double_Hit_02.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 2",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-2",
+  "sample_type": "one-shot",
+  "tags": [
+    "percussion",
+    "edm",
+    "impacts",
+    "orchestral",
+    "kshmr"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-2/samples?page=21",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:02:20.715Z",
+  "audio_file": "KSHMR_Orchestra_Double_Hit_02.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 6.34775,
+  "preview_duration_seconds": 6.348
+}

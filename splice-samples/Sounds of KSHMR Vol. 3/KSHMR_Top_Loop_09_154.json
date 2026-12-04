@@ -1,0 +1,34 @@
+{
+  "sample": "KSHMR_Top_Loop_09_154.wav",
+  "key": null,
+  "bpm": 154,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "tops",
+    "cinematic",
+    "edm",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:12",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=55",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T02:43:07.014Z",
+  "audio_file": "KSHMR_Top_Loop_09_154.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 12.512645833333334,
+  "preview_duration_seconds": 12.513
+}

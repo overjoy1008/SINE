@@ -1,0 +1,35 @@
+{
+  "sample": "OLIVER_fx_reverb_breath.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Oliver: Power Tools Sample Pack",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "vocals",
+    "disco",
+    "funk",
+    "pop",
+    "breath"
+  ],
+  "instruments": [
+    "fx",
+    "vocals"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:27:03.681Z",
+  "audio_file": "OLIVER_fx_reverb_breath.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.048979166666666,
+  "preview_duration_seconds": 4.049
+}

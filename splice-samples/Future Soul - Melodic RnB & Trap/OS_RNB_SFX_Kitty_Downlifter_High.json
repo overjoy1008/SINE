@@ -1,0 +1,31 @@
+{
+  "sample": "OS_RNB_SFX_Kitty_Downlifter_High.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Future Soul - Melodic RnB & Trap",
+  "pack_url": "https://splice.com/sounds/packs/origin-sound/origin-sound-future-soul",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "downers",
+    "trap",
+    "rnb"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "trap",
+    "rnb"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/origin-sound/origin-sound-future-soul/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:21:01.691Z",
+  "audio_file": "OS_RNB_SFX_Kitty_Downlifter_High.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 7.706104166666667,
+  "preview_duration_seconds": 7.706
+}

@@ -1,0 +1,35 @@
+{
+  "sample": "EX_West_Mine_Hat_Kick_Wide.wav",
+  "key": "F#",
+  "bpm": null,
+  "pack": "The American West",
+  "pack_url": "https://splice.com/sounds/packs/splice-soundscapes/splice-explores-american-west",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "kicks",
+    "hats",
+    "cinematic",
+    "punchy",
+    "experimental"
+  ],
+  "instruments": [
+    "drums",
+    "kicks",
+    "hats"
+  ],
+  "genres": [
+    "cinematic",
+    "experimental"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/splice-soundscapes/splice-explores-american-west/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:04:47.694Z",
+  "audio_file": "EX_West_Mine_Hat_Kick_Wide.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.7314166666666667,
+  "preview_duration_seconds": 0.731
+}

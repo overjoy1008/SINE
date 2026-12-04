@@ -1,0 +1,32 @@
+{
+  "sample": "OLIVER_85_drums_alleyway_full.wav",
+  "key": null,
+  "bpm": 85,
+  "pack": "Oliver: Power Tools Decades - 00's",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-00s",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "hip hop",
+    "grooves",
+    "pop",
+    "2000s"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "hip hop",
+    "pop"
+  ],
+  "duration": "0:11",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-00s/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:25:10.557Z",
+  "audio_file": "OLIVER_85_drums_alleyway_full.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 11.337125,
+  "preview_duration_seconds": 11.337
+}

@@ -1,0 +1,33 @@
+{
+  "sample": "ACEAURA_bass_oneshot_declaration_Gmin.wav",
+  "key": "G min",
+  "bpm": null,
+  "pack": "Chime & Ace Aura - Melodic Riddim Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/disciple-samples-chime-ace-aura-melodic-riddim-vol-1",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "bass",
+    "distorted",
+    "tearout dubstep",
+    "color bass",
+    "riddim dubstep"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "tearout dubstep"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/disciple-samples/disciple-samples-chime-ace-aura-melodic-riddim-vol-1/samples?page=14",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:10:05.050Z",
+  "audio_file": "ACEAURA_bass_oneshot_declaration_Gmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.6457083333333333,
+  "preview_duration_seconds": 1.646
+}

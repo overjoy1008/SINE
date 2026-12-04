@@ -1,0 +1,36 @@
+{
+  "sample": "DECAP_melodic_kalimba_vibrato_E.wav",
+  "key": "E",
+  "bpm": 139,
+  "pack": "DECAP - Drums That Knock Vol. 9",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-9-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "percussion",
+    "bells",
+    "hip hop",
+    "melody",
+    "trap",
+    "kalimba"
+  ],
+  "instruments": [
+    "synth",
+    "percussion",
+    "bells"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-9-pack/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:10:34.068Z",
+  "audio_file": "DECAP_melodic_kalimba_vibrato_E.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 6.9485625,
+  "preview_duration_seconds": 6.949
+}

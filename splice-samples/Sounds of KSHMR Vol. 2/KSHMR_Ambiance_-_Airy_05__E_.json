@@ -1,0 +1,32 @@
+{
+  "sample": "KSHMR_Ambiance_-_Airy_05__E_.wav",
+  "key": "E",
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 2",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-2",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "atmospheres",
+    "edm",
+    "ambience",
+    "kshmr",
+    "airy"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-2/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T04:58:14.964Z",
+  "audio_file": "KSHMR_Ambiance_-_Airy_05__E_.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.037541666666667,
+  "preview_duration_seconds": 2.038
+}

@@ -1,0 +1,34 @@
+{
+  "sample": "hn_snr_fluff.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "House Nation",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/house-nation",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "snares",
+    "deep house",
+    "house",
+    "tech house"
+  ],
+  "instruments": [
+    "drums",
+    "snares"
+  ],
+  "genres": [
+    "deep house",
+    "house",
+    "tech house"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/house-nation/samples?page=16",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:23:08.534Z",
+  "audio_file": "hn_snr_fluff.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.28733333333333333,
+  "preview_duration_seconds": 0.287
+}

@@ -1,0 +1,29 @@
+{
+  "sample": "OLIVER_124_perc_mixready_houselifter.wav",
+  "key": null,
+  "bpm": 124,
+  "pack": "Oliver: Power Tools Decades - 90's",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "house",
+    "90s"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "house"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:27:55.139Z",
+  "audio_file": "OLIVER_124_perc_mixready_houselifter.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 7.784479166666666,
+  "preview_duration_seconds": 7.784
+}

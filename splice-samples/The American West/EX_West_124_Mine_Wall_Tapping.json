@@ -1,0 +1,32 @@
+{
+  "sample": "EX_West_124_Mine_Wall_Tapping.wav",
+  "key": null,
+  "bpm": 124,
+  "pack": "The American West",
+  "pack_url": "https://splice.com/sounds/packs/splice-soundscapes/splice-explores-american-west",
+  "sample_type": "one-shot",
+  "tags": [
+    "percussion",
+    "drums",
+    "cinematic",
+    "experimental"
+  ],
+  "instruments": [
+    "percussion",
+    "drums"
+  ],
+  "genres": [
+    "cinematic",
+    "experimental"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/splice-soundscapes/splice-explores-american-west/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:04:28.632Z",
+  "audio_file": "EX_West_124_Mine_Wall_Tapping.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.9852916666666667,
+  "preview_duration_seconds": 1.985
+}

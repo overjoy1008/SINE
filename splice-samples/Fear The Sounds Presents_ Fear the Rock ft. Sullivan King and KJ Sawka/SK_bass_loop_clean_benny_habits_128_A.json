@@ -1,0 +1,34 @@
+{
+  "sample": "SK_bass_loop_clean_benny_habits_128_A.wav",
+  "key": "A",
+  "bpm": 128,
+  "pack": "Fear The Sounds Presents: Fear the Rock ft. Sullivan King and KJ Sawka",
+  "pack_url": "https://splice.com/sounds/packs/splice/fear-the-sounds-vol-3-KJ-sawka-sullivan-king-sample-pack",
+  "sample_type": "loop",
+  "tags": [
+    "bass",
+    "live sounds",
+    "rock",
+    "electric",
+    "clean",
+    "metal",
+    "heavy metal"
+  ],
+  "instruments": [
+    "bass"
+  ],
+  "genres": [
+    "rock",
+    "heavy metal"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/splice/fear-the-sounds-vol-3-KJ-sawka-sullivan-king-sample-pack/samples?page=11",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:26:14.945Z",
+  "audio_file": "SK_bass_loop_clean_benny_habits_128_A.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 7.549375,
+  "preview_duration_seconds": 7.549
+}

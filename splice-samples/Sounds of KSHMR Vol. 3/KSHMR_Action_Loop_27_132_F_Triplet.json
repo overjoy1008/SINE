@@ -1,0 +1,37 @@
+{
+  "sample": "KSHMR_Action_Loop_27_132_F_Triplet.wav",
+  "key": "F",
+  "bpm": 132,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "fx",
+    "cinematic",
+    "guitar",
+    "edm",
+    "textures",
+    "rhythm",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "fx",
+    "guitar"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=41",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T02:38:25.722Z",
+  "audio_file": "KSHMR_Action_Loop_27_132_F_Triplet.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.68325,
+  "preview_duration_seconds": 3.683
+}

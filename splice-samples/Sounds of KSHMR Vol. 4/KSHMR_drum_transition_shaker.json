@@ -1,0 +1,36 @@
+{
+  "sample": "KSHMR_drum_transition_shaker.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 4",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "fx",
+    "transitions",
+    "percussion",
+    "shakers",
+    "edm",
+    "kshmr"
+  ],
+  "instruments": [
+    "drums",
+    "fx",
+    "percussion",
+    "shakers"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T04:43:35.094Z",
+  "audio_file": "KSHMR_drum_transition_shaker.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.68325,
+  "preview_duration_seconds": 3.683
+}

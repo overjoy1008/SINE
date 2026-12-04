@@ -1,0 +1,32 @@
+{
+  "sample": "OLIVER_128_drums_tight_london_garage_full.wav",
+  "key": null,
+  "bpm": 128,
+  "pack": "Oliver: Power Tools Decades - 90's",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "grooves",
+    "pop",
+    "uk garage",
+    "90s"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "pop",
+    "uk garage"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:26:49.720Z",
+  "audio_file": "OLIVER_128_drums_tight_london_garage_full.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 7.549375,
+  "preview_duration_seconds": 7.549
+}

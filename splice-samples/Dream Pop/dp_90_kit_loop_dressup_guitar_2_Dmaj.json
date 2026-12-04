@@ -1,0 +1,44 @@
+{
+  "sample": "dp_90_kit_loop_dressup_guitar_2_Dmaj.wav",
+  "key": "D maj",
+  "bpm": 90,
+  "pack": "Dream Pop",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/dream-pop",
+  "sample_type": "loop",
+  "tags": [
+    "guitar",
+    "electric",
+    "arp",
+    "chords",
+    "dry",
+    "pop",
+    "indie electronic",
+    "indie",
+    "shoegaze",
+    "chillwave",
+    "indie pop",
+    "dream pop"
+  ],
+  "instruments": [
+    "guitar",
+    "arp"
+  ],
+  "genres": [
+    "pop",
+    "indie electronic",
+    "shoegaze",
+    "chillwave",
+    "indie pop",
+    "dream pop"
+  ],
+  "duration": "0:11",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/dream-pop/samples?page=9",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:11:40.736Z",
+  "audio_file": "dp_90_kit_loop_dressup_guitar_2_Dmaj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 10.7101875,
+  "preview_duration_seconds": 10.71
+}

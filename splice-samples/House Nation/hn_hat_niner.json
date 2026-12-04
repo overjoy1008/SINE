@@ -1,0 +1,34 @@
+{
+  "sample": "hn_hat_niner.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "House Nation",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/house-nation",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "hats",
+    "deep house",
+    "house",
+    "tech house"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "deep house",
+    "house",
+    "tech house"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/house-nation/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:19:30.009Z",
+  "audio_file": "hn_hat_niner.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.28733333333333333,
+  "preview_duration_seconds": 0.287
+}

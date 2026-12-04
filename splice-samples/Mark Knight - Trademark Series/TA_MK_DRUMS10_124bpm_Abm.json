@@ -1,0 +1,33 @@
+{
+  "sample": "TA_MK_DRUMS10_124bpm_Abm.wav",
+  "key": "G# min",
+  "bpm": 124,
+  "pack": "Mark Knight - Trademark Series",
+  "pack_url": "https://splice.com/sounds/packs/toolroom-records/toolroom-trademark-series-mark-knight",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "house",
+    "techno",
+    "grooves",
+    "tech house"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "house",
+    "techno",
+    "tech house"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/toolroom-records/toolroom-trademark-series-mark-knight/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:57:53.886Z",
+  "audio_file": "TA_MK_DRUMS10_124bpm_Abm.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 7.784479166666666,
+  "preview_duration_seconds": 7.784
+}

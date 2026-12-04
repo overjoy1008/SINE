@@ -1,0 +1,32 @@
+{
+  "sample": "SS_MA_ngoni_note_F#.wav",
+  "key": "F#",
+  "bpm": null,
+  "pack": "Modern Afrobeat with ISS 814",
+  "pack_url": "https://splice.com/sounds/packs/splice-sessions/ss_modern_afrobeat_iss814",
+  "sample_type": "one-shot",
+  "tags": [
+    "afropop & afrobeats",
+    "notes",
+    "strings",
+    "ngoni",
+    "west african",
+    "senegalese"
+  ],
+  "instruments": [
+    "strings"
+  ],
+  "genres": [
+    "afropop & afrobeats"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/splice-sessions/ss_modern_afrobeat_iss814/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:05:05.702Z",
+  "audio_file": "SS_MA_ngoni_note_F#.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.7314166666666667,
+  "preview_duration_seconds": 0.731
+}

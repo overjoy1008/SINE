@@ -1,0 +1,38 @@
+{
+  "sample": "DECAP_DTKX_snare_hang_of_it_clap_trap_tambourine.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "DECAP - Drums That Knock X",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-x",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "snares",
+    "hip hop",
+    "claps",
+    "percussion",
+    "tambourine",
+    "trap"
+  ],
+  "instruments": [
+    "drums",
+    "snares",
+    "claps",
+    "percussion",
+    "tambourine"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-x/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:00:52.571Z",
+  "audio_file": "DECAP_DTKX_snare_hang_of_it_clap_trap_tambourine.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.20897916666666666,
+  "preview_duration_seconds": 0.209
+}

@@ -1,0 +1,34 @@
+{
+  "sample": "TVD_tom_tape_vinyl_rack_clonk.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Tape & Vinyl Drums",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/tape-and-vinyl-drums",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "toms",
+    "acoustic",
+    "soul",
+    "funk",
+    "tape"
+  ],
+  "instruments": [
+    "drums",
+    "toms"
+  ],
+  "genres": [
+    "soul",
+    "funk"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/tape-and-vinyl-drums/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:35:00.315Z",
+  "audio_file": "TVD_tom_tape_vinyl_rack_clonk.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.28,
+  "preview_duration_seconds": 1.28
+}

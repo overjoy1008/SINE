@@ -1,0 +1,31 @@
+{
+  "sample": "OS_RNB_SFX_Bass_Short_Riser.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Future Soul - Melodic RnB & Trap",
+  "pack_url": "https://splice.com/sounds/packs/origin-sound/origin-sound-future-soul",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "risers",
+    "trap",
+    "rnb"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "trap",
+    "rnb"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/origin-sound/origin-sound-future-soul/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:19:55.359Z",
+  "audio_file": "OS_RNB_SFX_Bass_Short_Riser.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.9926458333333333,
+  "preview_duration_seconds": 0.993
+}

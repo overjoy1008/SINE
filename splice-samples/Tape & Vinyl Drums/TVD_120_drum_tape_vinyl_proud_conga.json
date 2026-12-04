@@ -1,0 +1,34 @@
+{
+  "sample": "TVD_120_drum_tape_vinyl_proud_conga.wav",
+  "key": null,
+  "bpm": 120,
+  "pack": "Tape & Vinyl Drums",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/tape-and-vinyl-drums",
+  "sample_type": "loop",
+  "tags": [
+    "acoustic",
+    "soul",
+    "percussion",
+    "conga",
+    "funk",
+    "tape"
+  ],
+  "instruments": [
+    "percussion",
+    "conga"
+  ],
+  "genres": [
+    "soul",
+    "funk"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/tape-and-vinyl-drums/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:37:23.114Z",
+  "audio_file": "TVD_120_drum_tape_vinyl_proud_conga.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 16.039166666666667,
+  "preview_duration_seconds": 16.039
+}

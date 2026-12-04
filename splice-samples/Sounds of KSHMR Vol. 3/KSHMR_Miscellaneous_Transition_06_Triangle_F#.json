@@ -1,0 +1,37 @@
+{
+  "sample": "KSHMR_Miscellaneous_Transition_06_Triangle_F#.wav",
+  "key": "F#",
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "cinematic",
+    "transitions",
+    "edm",
+    "percussion",
+    "triangle",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "fx",
+    "percussion"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=41",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T02:38:37.767Z",
+  "audio_file": "KSHMR_Miscellaneous_Transition_06_Triangle_F#.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.474270833333333,
+  "preview_duration_seconds": 3.474
+}

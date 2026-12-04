@@ -1,0 +1,33 @@
+{
+  "sample": "TVD_80_drum_tape_vinyl_chylan.wav",
+  "key": null,
+  "bpm": 80,
+  "pack": "Tape & Vinyl Drums",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/tape-and-vinyl-drums",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "acoustic",
+    "soul",
+    "grooves",
+    "funk",
+    "tape"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "soul",
+    "funk"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/tape-and-vinyl-drums/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:37:31.743Z",
+  "audio_file": "TVD_80_drum_tape_vinyl_chylan.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 6.034270833333333,
+  "preview_duration_seconds": 6.034
+}

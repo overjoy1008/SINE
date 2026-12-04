@@ -1,0 +1,35 @@
+{
+  "sample": "OLIVER_chroma_polaris_tone_06_Cm.wav",
+  "key": "C min",
+  "bpm": null,
+  "pack": "Oliver: Power Tools Sample Pack",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "fx",
+    "disco",
+    "drones",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "synth",
+    "fx"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:29:17.435Z",
+  "audio_file": "OLIVER_chroma_polaris_tone_06_Cm.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.3101875,
+  "preview_duration_seconds": 4.31
+}

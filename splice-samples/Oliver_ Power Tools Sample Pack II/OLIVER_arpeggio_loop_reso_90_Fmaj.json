@@ -1,0 +1,36 @@
+{
+  "sample": "OLIVER_arpeggio_loop_reso_90_Fmaj.wav",
+  "key": "F maj",
+  "bpm": 90,
+  "pack": "Oliver: Power Tools Sample Pack II",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-2-pack",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "bass",
+    "arp",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [
+    "synth",
+    "bass",
+    "arp"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-2-pack/samples?page=14",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:24:12.247Z",
+  "audio_file": "OLIVER_arpeggio_loop_reso_90_Fmaj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 5.381208333333333,
+  "preview_duration_seconds": 5.381
+}

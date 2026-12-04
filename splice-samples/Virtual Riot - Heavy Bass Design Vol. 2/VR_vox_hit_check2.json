@@ -1,0 +1,30 @@
+{
+  "sample": "VR_vox_hit_check2.wav",
+  "key": "F#",
+  "bpm": null,
+  "pack": "Virtual Riot - Heavy Bass Design Vol. 2",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/virtual-riot-heavy-bass-design-vol-2",
+  "sample_type": "one-shot",
+  "tags": [
+    "vocals",
+    "edm",
+    "tearout dubstep"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "edm",
+    "tearout dubstep"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/disciple-samples/virtual-riot-heavy-bass-design-vol-2/samples?page=11",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:33:42.694Z",
+  "audio_file": "VR_vox_hit_check2.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.5485625,
+  "preview_duration_seconds": 0.549
+}

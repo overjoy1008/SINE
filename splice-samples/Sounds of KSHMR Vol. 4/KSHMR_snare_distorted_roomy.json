@@ -1,0 +1,32 @@
+{
+  "sample": "KSHMR_snare_distorted_roomy.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 4",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "snares",
+    "edm",
+    "distorted",
+    "kshmr"
+  ],
+  "instruments": [
+    "drums",
+    "snares"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T04:47:13.695Z",
+  "audio_file": "KSHMR_snare_distorted_roomy.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.2203958333333333,
+  "preview_duration_seconds": 2.22
+}

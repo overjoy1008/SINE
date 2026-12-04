@@ -1,0 +1,36 @@
+{
+  "sample": "2sg_oh_turner.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "UK Garage",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/uk-garage",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "hats",
+    "house",
+    "dubstep",
+    "open",
+    "uk",
+    "uk garage"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "house",
+    "dubstep",
+    "uk garage"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/uk-garage/samples?page=8",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:45:58.189Z",
+  "audio_file": "2sg_oh_turner.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.13060416666666666,
+  "preview_duration_seconds": 0.131
+}

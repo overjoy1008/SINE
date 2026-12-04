@@ -1,0 +1,37 @@
+{
+  "sample": "KSHMR_Long_Fill_04_128.wav",
+  "key": null,
+  "bpm": 128,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "fx",
+    "cinematic",
+    "edm",
+    "fills",
+    "pop",
+    "kshmr",
+    "buildup"
+  ],
+  "instruments": [
+    "drums",
+    "fx"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:15",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=42",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T02:38:50.133Z",
+  "audio_file": "KSHMR_Long_Fill_04_128.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 15.046520833333334,
+  "preview_duration_seconds": 15.047
+}

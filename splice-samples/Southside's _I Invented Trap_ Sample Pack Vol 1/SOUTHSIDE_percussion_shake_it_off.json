@@ -1,0 +1,36 @@
+{
+  "sample": "SOUTHSIDE_percussion_shake_it_off.wav",
+  "key": "C",
+  "bpm": null,
+  "pack": "Southside's \"I Invented Trap\" Sample Pack Vol 1.",
+  "pack_url": "https://splice.com/sounds/packs/splice/southside-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "vocals",
+    "hip hop",
+    "percussion",
+    "shakers",
+    "trap"
+  ],
+  "instruments": [
+    "drums",
+    "vocals",
+    "percussion",
+    "shakers"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/splice/southside-pack/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:55:09.022Z",
+  "audio_file": "SOUTHSIDE_percussion_shake_it_off.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.8881458333333333,
+  "preview_duration_seconds": 0.888
+}

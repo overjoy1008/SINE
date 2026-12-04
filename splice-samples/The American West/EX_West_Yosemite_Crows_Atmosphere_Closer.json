@@ -1,0 +1,34 @@
+{
+  "sample": "EX_West_Yosemite_Crows_Atmosphere_Closer.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "The American West",
+  "pack_url": "https://splice.com/sounds/packs/splice-soundscapes/splice-explores-american-west",
+  "sample_type": "loop",
+  "tags": [
+    "fx",
+    "cinematic",
+    "atmospheres",
+    "ambience",
+    "birds",
+    "experimental",
+    "animals"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "cinematic",
+    "experimental"
+  ],
+  "duration": "0:30",
+  "source_page": "https://splice.com/sounds/packs/splice-soundscapes/splice-explores-american-west/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:04:07.520Z",
+  "audio_file": "EX_West_Yosemite_Crows_Atmosphere_Closer.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 29.648979166666667,
+  "preview_duration_seconds": 29.649
+}

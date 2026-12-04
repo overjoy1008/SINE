@@ -1,0 +1,31 @@
+{
+  "sample": "DECAP_81_hihat_loop_wavy_lofi_dark_dirty_cassette_tape.wav",
+  "key": null,
+  "bpm": 81,
+  "pack": "DECAP - Drums That Knock Vol. 9",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-9-pack",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "hats",
+    "grooves",
+    "trap"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "trap"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-9-pack/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:09:50.842Z",
+  "audio_file": "DECAP_81_hihat_loop_wavy_lofi_dark_dirty_cassette_tape.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 5.955916666666667,
+  "preview_duration_seconds": 5.956
+}

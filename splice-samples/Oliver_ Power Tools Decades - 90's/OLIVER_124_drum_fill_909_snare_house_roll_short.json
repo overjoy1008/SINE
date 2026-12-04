@@ -1,0 +1,37 @@
+{
+  "sample": "OLIVER_124_drum_fill_909_snare_house_roll_short.wav",
+  "key": null,
+  "bpm": 124,
+  "pack": "Oliver: Power Tools Decades - 90's",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "drums",
+    "snares",
+    "house",
+    "fills",
+    "rolls",
+    "drum machine",
+    "909",
+    "90s"
+  ],
+  "instruments": [
+    "synth",
+    "drums",
+    "snares"
+  ],
+  "genres": [
+    "house"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-90s/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:28:14.590Z",
+  "audio_file": "OLIVER_124_drum_fill_909_snare_house_roll_short.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.9183541666666666,
+  "preview_duration_seconds": 3.918
+}

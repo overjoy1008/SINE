@@ -1,0 +1,34 @@
+{
+  "sample": "OLIVER_132_drums_uk_heavy_swanga_stripped.wav",
+  "key": null,
+  "bpm": 132,
+  "pack": "Oliver: Power Tools Decades - 00's",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-00s",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "hip hop",
+    "pop",
+    "stripped",
+    "uk garage",
+    "2000s"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "hip hop",
+    "pop",
+    "uk garage"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-power-tools-decades-00s/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:26:16.369Z",
+  "audio_file": "OLIVER_132_drums_uk_heavy_swanga_stripped.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 7.3142708333333335,
+  "preview_duration_seconds": 7.314
+}

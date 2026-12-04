@@ -1,0 +1,37 @@
+{
+  "sample": "hn_vox125_tea_Gm.wav",
+  "key": "G min",
+  "bpm": 125,
+  "pack": "House Nation",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/house-nation",
+  "sample_type": "loop",
+  "tags": [
+    "fx",
+    "leads",
+    "vocals",
+    "deep house",
+    "house",
+    "tech house",
+    "pitched"
+  ],
+  "instruments": [
+    "fx",
+    "leads",
+    "vocals"
+  ],
+  "genres": [
+    "deep house",
+    "house",
+    "tech house"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/house-nation/samples?page=22",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:25:08.087Z",
+  "audio_file": "hn_vox125_tea_Gm.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.8661041666666667,
+  "preview_duration_seconds": 3.866
+}

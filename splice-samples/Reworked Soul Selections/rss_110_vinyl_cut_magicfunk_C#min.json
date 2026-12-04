@@ -1,0 +1,31 @@
+{
+  "sample": "rss_110_vinyl_cut_magicfunk_C#min.wav",
+  "key": "C# min",
+  "bpm": 110,
+  "pack": "Reworked Soul Selections",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/reworked-soul-selections",
+  "sample_type": "loop",
+  "tags": [
+    "music",
+    "hip hop",
+    "soul",
+    "vinyl",
+    "boom bap"
+  ],
+  "instruments": [],
+  "genres": [
+    "hip hop",
+    "soul",
+    "boom bap"
+  ],
+  "duration": "0:17",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/reworked-soul-selections/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:05:54.836Z",
+  "audio_file": "rss_110_vinyl_cut_magicfunk_C#min.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 17.502020833333333,
+  "preview_duration_seconds": 17.502
+}

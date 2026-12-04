@@ -1,0 +1,32 @@
+{
+  "sample": "KSHMR_vocal_atmosphere_passing_F.wav",
+  "key": "F",
+  "bpm": null,
+  "pack": "Sounds of KSHMR Vol. 4",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack",
+  "sample_type": "loop",
+  "tags": [
+    "fx",
+    "vocals",
+    "atmospheres",
+    "edm",
+    "kshmr"
+  ],
+  "instruments": [
+    "fx",
+    "vocals"
+  ],
+  "genres": [
+    "edm"
+  ],
+  "duration": "0:12",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/kshmr-sok4-sample-pack/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T04:44:21.376Z",
+  "audio_file": "KSHMR_vocal_atmosphere_passing_F.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 11.9640625,
+  "preview_duration_seconds": 11.964
+}

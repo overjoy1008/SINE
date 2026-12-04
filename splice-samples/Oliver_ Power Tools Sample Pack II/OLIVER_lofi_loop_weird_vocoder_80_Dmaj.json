@@ -1,0 +1,37 @@
+{
+  "sample": "OLIVER_lofi_loop_weird_vocoder_80_Dmaj.wav",
+  "key": "D maj",
+  "bpm": 80,
+  "pack": "Oliver: Power Tools Sample Pack II",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-2-pack",
+  "sample_type": "loop",
+  "tags": [
+    "disco",
+    "funk",
+    "melody",
+    "synth",
+    "vocoder",
+    "tonal",
+    "pop",
+    "lo-fi"
+  ],
+  "instruments": [
+    "synth",
+    "vocoder"
+  ],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:12",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-2-pack/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:22:24.545Z",
+  "audio_file": "OLIVER_lofi_loop_weird_vocoder_80_Dmaj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 12.0424375,
+  "preview_duration_seconds": 12.042
+}

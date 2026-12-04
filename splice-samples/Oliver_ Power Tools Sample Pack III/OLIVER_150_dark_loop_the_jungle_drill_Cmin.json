@@ -1,0 +1,30 @@
+{
+  "sample": "OLIVER_150_dark_loop_the_jungle_drill_Cmin.wav",
+  "key": "C min",
+  "bpm": 150,
+  "pack": "Oliver: Power Tools Sample Pack III",
+  "pack_url": "https://splice.com/sounds/packs/splice/oliver-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "dark",
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "instruments": [],
+  "genres": [
+    "disco",
+    "funk",
+    "pop"
+  ],
+  "duration": "0:51",
+  "source_page": "https://splice.com/sounds/packs/splice/oliver-vol-3/samples?page=15",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T05:13:15.989Z",
+  "audio_file": "OLIVER_150_dark_loop_the_jungle_drill_Cmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 51.226104166666666,
+  "preview_duration_seconds": 51.226
+}

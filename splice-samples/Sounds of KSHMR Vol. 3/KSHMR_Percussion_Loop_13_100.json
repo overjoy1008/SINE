@@ -1,0 +1,33 @@
+{
+  "sample": "KSHMR_Percussion_Loop_13_100.wav",
+  "key": null,
+  "bpm": 100,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "cinematic",
+    "edm",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=44",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T02:39:32.278Z",
+  "audio_file": "KSHMR_Percussion_Loop_13_100.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.824,
+  "preview_duration_seconds": 4.824
+}

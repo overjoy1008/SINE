@@ -1,0 +1,33 @@
+{
+  "sample": "EX_West_102_Yosemite_Combo_Cooking_Drum_Top.wav",
+  "key": null,
+  "bpm": 102,
+  "pack": "The American West",
+  "pack_url": "https://splice.com/sounds/packs/splice-soundscapes/splice-explores-american-west",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "drums",
+    "tops",
+    "cinematic",
+    "experimental"
+  ],
+  "instruments": [
+    "percussion",
+    "drums"
+  ],
+  "genres": [
+    "cinematic",
+    "experimental"
+  ],
+  "duration": "0:09",
+  "source_page": "https://splice.com/sounds/packs/splice-soundscapes/splice-explores-american-west/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T08:03:04.373Z",
+  "audio_file": "EX_West_102_Yosemite_Combo_Cooking_Drum_Top.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 9.4563125,
+  "preview_duration_seconds": 9.456
+}

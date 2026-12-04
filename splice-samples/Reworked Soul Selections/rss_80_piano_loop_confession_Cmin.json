@@ -1,0 +1,35 @@
+{
+  "sample": "rss_80_piano_loop_confession_Cmin.wav",
+  "key": "C min",
+  "bpm": 80,
+  "pack": "Reworked Soul Selections",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/reworked-soul-selections",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "keys",
+    "piano",
+    "soul",
+    "chords",
+    "boom bap"
+  ],
+  "instruments": [
+    "keys",
+    "piano"
+  ],
+  "genres": [
+    "hip hop",
+    "soul",
+    "boom bap"
+  ],
+  "duration": "0:12",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/reworked-soul-selections/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:06:57.621Z",
+  "audio_file": "rss_80_piano_loop_confession_Cmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 12.0424375,
+  "preview_duration_seconds": 12.042
+}

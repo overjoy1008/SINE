@@ -1,0 +1,35 @@
+{
+  "sample": "hn_fx125_deeptube.wav",
+  "key": null,
+  "bpm": 125,
+  "pack": "House Nation",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/house-nation",
+  "sample_type": "loop",
+  "tags": [
+    "fx",
+    "deep house",
+    "house",
+    "tech house",
+    "sub",
+    "impacts"
+  ],
+  "instruments": [
+    "fx",
+    "sub"
+  ],
+  "genres": [
+    "deep house",
+    "house",
+    "tech house"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/house-nation/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T06:18:55.484Z",
+  "audio_file": "hn_fx125_deeptube.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.1420208333333335,
+  "preview_duration_seconds": 2.142
+}

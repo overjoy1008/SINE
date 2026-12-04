@@ -1,0 +1,34 @@
+{
+  "sample": "TVD_120_drum_vinyl_tape_chase_clap_slow.wav",
+  "key": null,
+  "bpm": 120,
+  "pack": "Tape & Vinyl Drums",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/tape-and-vinyl-drums",
+  "sample_type": "loop",
+  "tags": [
+    "acoustic",
+    "soul",
+    "drums",
+    "claps",
+    "funk",
+    "tape"
+  ],
+  "instruments": [
+    "drums",
+    "claps"
+  ],
+  "genres": [
+    "soul",
+    "funk"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/tape-and-vinyl-drums/samples?page=9",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T07:38:16.414Z",
+  "audio_file": "TVD_120_drum_vinyl_tape_chase_clap_slow.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 8.045708333333334,
+  "preview_duration_seconds": 8.046
+}

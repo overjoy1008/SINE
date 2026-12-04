@@ -1,0 +1,36 @@
+{
+  "sample": "KSHMR_Acoustic_Drum_Loop_03_110_.wav",
+  "key": null,
+  "bpm": 110,
+  "pack": "Sounds of KSHMR Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "breaks",
+    "cinematic",
+    "grooves",
+    "edm",
+    "pop",
+    "kshmr"
+  ],
+  "instruments": [
+    "drums",
+    "breaks"
+  ],
+  "genres": [
+    "cinematic",
+    "edm",
+    "pop"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/sounds-of-kshmr-vol-3/samples?page=72",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T02:49:29.312Z",
+  "audio_file": "KSHMR_Acoustic_Drum_Loop_03_110_.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.4146875,
+  "preview_duration_seconds": 4.415
+}
