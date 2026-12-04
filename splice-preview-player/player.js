@@ -11,6 +11,7 @@
   const startTimeoutMs = 8000;
   const playbackTimeoutMs = 180000;
   const gapMs = 250;
+  const estimatedCreditUsd = 12.99 / 100;
   const previewRetryMs = 100;
   const previewReadyTimeoutMs = 800;
   const recordingPaddingMs = 100;
@@ -126,6 +127,7 @@
         white-space: nowrap;
       }
       .message { margin: 0; color: var(--muted); font-size: 12px; overflow-wrap: anywhere; }
+      .savings { margin: 6px 0 0; color: #e6e6e6; font: 700 11px/1.3 var(--mono); }
       .sample:not([hidden]) + .message { margin-top: 3px; }
       progress {
         display: block;
@@ -246,6 +248,7 @@
         <div class="readout" role="status" aria-atomic="true">
           <span class="sample" hidden></span>
           <p class="message">선택한 샘플부터 시작합니다.</p>
+          <p class="savings" hidden></p>
         </div>
         <progress aria-label="이 페이지에 저장된 샘플 수" value="0" max="1"></progress>
       </div>
@@ -263,6 +266,7 @@
 
   const consolePanel = shadow.querySelector(".console");
   const status = shadow.querySelector(".message");
+  const savings = shadow.querySelector(".savings");
   const stateLabel = shadow.querySelector(".state");
   const sampleLabel = shadow.querySelector(".sample");
   const completedLabel = shadow.querySelector(".count strong");
@@ -303,6 +307,23 @@
     stateLabel.textContent = stateNames[state];
     status.textContent = message;
     status.removeAttribute("title");
+  }
+
+  function showSavings(count) {
+    if (!Number.isFinite(count)) {
+      savings.hidden = true;
+      return;
+    }
+    const credits = Math.max(0, Math.trunc(count));
+    const dollars = (credits * estimatedCreditUsd).toFixed(2);
+    savings.textContent = `절약한 크레딧 ${credits.toLocaleString()} · 예상 $${dollars}`;
+    savings.title = `샘플 1개 = 1 크레딧 · Sounds 플랜 약 $${estimatedCreditUsd.toFixed(2)}/크레딧 기준`;
+    savings.hidden = false;
+  }
+
+  async function refreshSavings() {
+    const result = await chrome.runtime.sendMessage({ type: "countSavedSamples" }).catch(() => null);
+    showSavings(result?.ok ? result.count : null);
   }
 
   function showSelection(samples) {
@@ -922,6 +943,7 @@
       setRunning(false);
       syncPanel();
       void refreshSavedBadges();
+      void refreshSavings();
       if (finalState === "done" && autoPageEnabled()) {
         const moved = scheduleNextPage(run.activity);
         if (moved) showState("done", `${message} 다음 페이지로 이동합니다.`);
@@ -1009,6 +1031,7 @@
     if (!displayedTable) return;
     void refreshFolderName();
     if (!queue) void refreshSavedBadges();
+    if (!queue) void refreshSavings();
   });
   previousButton.addEventListener("click", () => moveSelection(-1));
   nextButton.addEventListener("click", () => moveSelection(1));
@@ -1037,5 +1060,6 @@
   });
   window.addEventListener("popstate", syncPanel);
   syncPanel();
+  void refreshSavings();
   new MutationObserver(syncPanel).observe(document.body, { childList: true, subtree: true });
 })();

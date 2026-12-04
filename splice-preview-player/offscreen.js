@@ -98,6 +98,19 @@ async function findSavedSamples(samples) {
   return { indices, keys, folderId: id, name: handle.name };
 }
 
+async function countSavedSamples() {
+  const { handle } = await requireFolder();
+  async function count(directory) {
+    let total = 0;
+    for await (const entry of directory.values()) {
+      if (entry.kind === "file" && entry.name.toLowerCase().endsWith(".json")) total += 1;
+      if (entry.kind === "directory") total += await count(entry);
+    }
+    return total;
+  }
+  return { count: await count(handle), name: handle.name };
+}
+
 async function writeFile(directory, name, blob, previousFile) {
   const file = await directory.getFileHandle(name, { create: true });
   let stream;
@@ -178,6 +191,7 @@ chrome.runtime.onMessage.addListener((message, sender, reply) => {
   let task;
   if (message.type === "folderStatus") task = folderStatus();
   if (message.type === "findSavedSamples") task = findSavedSamples(message.samples);
+  if (message.type === "countSavedSamples") task = countSavedSamples();
   if (message.type === "saveSample") task = saveSample(message);
   if (!task) return false;
   task.then(
