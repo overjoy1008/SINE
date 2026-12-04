@@ -26,7 +26,7 @@ chrome.runtime.onMessage.addListener((message, sender, reply) => {
   const fromSplice = sender.frameId === 0 &&
     /^https:\/\/(?:www\.)?splice\.com\//.test(sender.url || "");
   if (!fromSplice) return false;
-  if (!["configureFolder", "folderStatus", "findSavedSamples", "saveSample"].includes(message.type)) return false;
+  if (!["configureFolder", "folderStatus", "findSavedSamples", "countSavedSamples", "saveSample"].includes(message.type)) return false;
   const task = message.type === "configureFolder"
     ? openFolderSettings()
     : ensureOffscreen().then(() => chrome.runtime.sendMessage({ ...message, target: "recorder" }));

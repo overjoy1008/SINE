@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "SINE Splice Preview Player",
-  "version": "0.7.6",
+  "version": "0.7.7",
   "description": "Save Splice previews as individual WAV files with metadata.",
   "content_scripts": [
     {
