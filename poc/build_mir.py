@@ -15,10 +15,23 @@ def summarize(events, field):
     values = [abs(event[field]) for event in events if event[field] is not None]
     return round(float(np.median(values)), 4) if values else None
 
+def comparison_times(events, duration_s):
+    usable = [event for event in events if event["time_s"] < duration_s - 0.060]
+    strongest = sorted(usable, key=lambda event: -event["strength"])[:6]
+    return sorted(event["time_s"] for event in strongest)
+
+def compare_candidate(mix, mix_band, candidate, part, times):
+    candidate_band = focus_filter(candidate, part)
+    comparisons = [inspect_hit(mix, mix_band, candidate, candidate_band, part, time, imagery=True)
+                   for time in times]
+    return dict(band_median=summarize(comparisons, "band_waveform_r"),
+                wide_median=summarize(comparisons, "wide_attack_r"),
+                events=comparisons)
+
 def url_from(output, asset):
     return quote(Path(os.path.relpath(asset, output)).as_posix(), safe="/")
 
-def build(mix_path, predictions_path, inventory_path, out, title, source_label, comparison):
+def build(mix_path, predictions_path, inventory_path, out, title, source_label, comparison, live_url):
     out.mkdir(parents=True, exist_ok=True)
     catalog = read_json(inventory_path)
     originals = Path(catalog["root"])
@@ -35,23 +48,17 @@ def build(mix_path, predictions_path, inventory_path, out, title, source_label, 
         for sample_id in prediction["ranking_ids"]:
             path = originals / names[sample_id]
             candidates.append([path.name, url_from(out, path), top.get(sample_id, {}).get("score")])
-        best_events = sorted(prediction["events"], key=lambda e: -e["strength"])[:6]
-        times = sorted(e["time_s"] for e in best_events if e["time_s"] < len(mix) / RATE - 0.060)
+        times = comparison_times(prediction["events"], len(mix) / RATE)
         mix_band = focus_filter(mix, part)
         diagnoses = []
         for entry in prediction["top3"]:
             candidate = shot_mono(originals / entry["path"])
-            candidate_band = focus_filter(candidate, part)
-            comparisons = [inspect_hit(mix, mix_band, candidate, candidate_band, part, t, imagery=True)
-                           for t in times]
-            diagnoses.append(dict(band_median=summarize(comparisons, "band_waveform_r"),
-                                  wide_median=summarize(comparisons, "wide_attack_r"),
-                                  events=comparisons))
+            diagnoses.append(compare_candidate(mix, mix_band, candidate, part, times))
         parts[part] = dict(candidates=candidates, diagnoses=diagnoses, band_hz=BANDS[part],
                            onsets=[e["time_s"] for e in prediction["events"]],
                            onset_candidates=prediction.get("onset_candidates", 0),
                            status=prediction["status"])
-    data = dict(title=title, input_name=mix_path.name, source_label=source_label,
+    data = dict(title=title, input_name=mix_path.name, source_label=source_label, live_url=live_url,
                 comparison_url=url_from(out, comparison) if comparison else None,
                 duration_s=len(mix) / RATE, peaks=audio_peaks(audio), parts=parts)
     write_json(out / "signal-analysis.json", {
@@ -64,6 +71,10 @@ def build(mix_path, predictions_path, inventory_path, out, title, source_label, 
     serialized = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     page = template.replace("__SINE_PREDICTIONS_URL__", url_from(out, predictions_path))
     (out / "index.html").write_text(page.replace("__SINE_MIR__", serialized))
+    write_json(out / "review-config.json", dict(
+        source=str(mix_path.resolve()), predictions=str(predictions_path.resolve()),
+        inventory=str(inventory_path.resolve()),
+    ))
     for part, row in parts.items():
         if row["diagnoses"]:
             first = row["diagnoses"][0]
@@ -79,9 +90,10 @@ def main():
     cli.add_argument("--title", default="Heads Up")
     cli.add_argument("--source-label", default="원곡 믹스")
     cli.add_argument("--comparison", type=Path)
+    cli.add_argument("--live-url")
     args = cli.parse_args()
     build(args.mix, args.predictions, args.inventory, args.out, args.title,
-          args.source_label, args.comparison)
+          args.source_label, args.comparison, args.live_url)
 
 if __name__ == "__main__":
     main()

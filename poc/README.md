@@ -140,3 +140,22 @@ OPENBLAS_NUM_THREADS=1 python3 poc/build_mir.py --mix "$source_mix" \
 ```
 
 [정답을 아는 검증곡의 분리 후 평가](../outputs/sine-poc/holdout-demucs/evaluation.md)에서도 세 원샷이 각각 1위였습니다. Heads Up의 전후 후보 변화와 파형 상관은 정답을 모르는 상태에서 관찰한 결과입니다.
+
+## See Parts of You · 전체 후보 정밀 비교
+
+`See Parts of You (Minimal Mix) (Instrumental) [4824 wav].wav`의 전체 길이 271.54초를 Hybrid Demucs로 분리한 뒤 드럼 스템을 검색했습니다. 정답표 없이 이전 실험과 동일한 카탈로그와 검색기를 사용했습니다. 현재 검색은 한 악기당 강한 검출 시각을 최대 140개 사용합니다. 정밀 비교에서는 파트마다 같은 대표 타격 최대 6개를 모든 후보에 적용합니다.
+
+```bash
+run="$PWD/outputs/sine-poc"
+mix="/home/w-323/Downloads/See Parts of You (Minimal Mix) (Instrumental) [4824 wav].wav"
+export TORCH_HOME="$run/model-cache" OPENBLAS_NUM_THREADS=1
+"$run/separator-venv/bin/python" poc/separate_drums.py "$mix" --out "$run/see-parts-demucs/drums.wav"
+poc/search-blind "$run/see-parts-demucs/drums.wav" "$run/library/catalog.npz" "$run/see-parts-demucs/predictions.json"
+python3 poc/build_mir.py --mix "$run/see-parts-demucs/drums.wav" \
+  --predictions "$run/see-parts-demucs/predictions.json" --inventory "$run/library/inventory.json" \
+  --out "$run/see-parts-demucs-review" --title 'See Parts of You' \
+  --source-label 'Hybrid Demucs 드럼 스템' --live-url http://127.0.0.1:8765/see-parts-demucs-review/
+python3 poc/serve_mir.py --review "$run/see-parts-demucs-review" --port 8765
+```
+
+[전체 후보 리뷰 열기](http://127.0.0.1:8765/see-parts-demucs-review/). 로컬 리뷰에서 후보를 고르면 파형과 스펙트로그램이 계산됩니다. 정적 HTML은 상위 3개 정밀 비교를 미리 포함하며, 로컬 리뷰가 열려 있으면 해당 화면으로 이동하는 링크를 표시합니다. 로컬 리뷰는 127.0.0.1에만 열립니다.
