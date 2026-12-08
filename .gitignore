@@ -1,1 +1,4 @@
 /splice-samples/**/*.wav
+/outputs/
+/output/
+/.codex-attachments/

@@ -1,10 +1,28 @@
 # SINE
 
-**Suno/Splice Is Not Enough**
+<p align="center">
+  <a href="https://sine-demo-page.overjoy1008.chatgpt.site/">
+    <img src="logo-animation/exports/white-on-black-readme.gif" alt="Suno Is Not Enough → SINE" width="720">
+  </a>
+</p>
+
+<p align="center"><strong>Suno Is Not Enough</strong></p>
+
+<p align="center">
+  <a href="https://sine-demo-page.overjoy1008.chatgpt.site/">
+    <img src="https://img.shields.io/badge/SINE_DEMO-PLAY_%E2%96%B6-B8F2D5?style=for-the-badge&amp;labelColor=111111" alt="SINE Demo Page 열기" height="36">
+  </a>
+</p>
 
 SINE은 허밍이나 레퍼런스 음원으로 기존 샘플을 찾는 음악 제작 도구입니다. 머릿속 멜로디를 검색어로 옮기기 어렵거나, 레퍼런스에서 들리는 특정 악기의 소리를 찾고 싶을 때 쓸 수 있는 검색 경험을 기획합니다. Serum 2를 활용한 신스 사운드 재현과 Suno 연동 작곡 튜토리얼도 후속 아이디어로 검토합니다.
 
 [Notion 원안](https://app.notion.com/p/SINE-Suno-Splice-Is-Not-Enough-42a0c92994a080d1a652ce870306dee8) · [제품 기획서](PRODUCT_PLAN.md)
+
+## 공개 데모
+
+[**SINE Demo Page ↗**](https://sine-demo-page.overjoy1008.chatgpt.site/)
+
+Heads Up과 See Parts of You의 원곡·드럼 스템을 듣고, 악기별 샘플 후보를 비교할 수 있습니다. 미리 계산한 검색 결과를 제공하는 정적 데모입니다. [데모 구성과 로컬 실행 방법](web-demo/README.md)
 
 ## 현재 제공하는 기능
 

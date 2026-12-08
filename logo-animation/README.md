@@ -2,6 +2,8 @@
 
 **Suno Is Not Enough → SINE** · 4.5초 · 16:9
 
+프로젝트 README의 [검정 배경 GIF](exports/white-on-black-readme.gif)는 기존 [흰 로고·검정 배경 영상](exports/white-on-black-60fps.mp4)을 960 × 540, 15 fps로 변환한 것입니다. 로고 디자인과 애니메이션은 원본을 그대로 사용합니다.
+
 첫 화면에서는 글자가 0.08초 간격으로 20px 아래에서 올라옵니다. 소문자가 사라지면 S·I·N·E가 같은 크기를 유지하면서 중앙으로 모입니다. S와 I의 높이 비율은 약 2.35:1입니다.
 
 ## 웹에서 사용하기

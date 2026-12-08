@@ -1,6 +1,6 @@
 # SINE 제품 기획서
 
-**SINE · Suno/Splice Is Not Enough**
+**SINE · Suno Is Not Enough**
 
 **2026년 12월 3일 · v0.1 · 검토 초안**
 
