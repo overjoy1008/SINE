@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SINE 로고 애니메이션</title>
+<style>
+  body { max-width: 64rem; margin: 3rem auto; padding: 0 1rem; font: 1rem/1.5 system-ui, sans-serif; }
+  main { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 1.5rem; }
+  figure { margin: 0; }
+  figcaption { margin-bottom: .4rem; }
+  sine-logo { background-color: #999; }
+  button { margin-bottom: 1rem; }
+</style>
+<h1>SINE 로고 애니메이션</h1>
+<button type="button" id="replay">다시 재생</button>
+<main>
+  <figure><figcaption>검정 로고 · 흰 배경</figcaption><sine-logo ink="black" background="solid"></sine-logo></figure>
+  <figure><figcaption>흰 로고 · 검정 배경</figcaption><sine-logo ink="white" background="solid"></sine-logo></figure>
+  <figure><figcaption>검정 로고 · 투명 배경</figcaption><sine-logo ink="black" background="transparent"></sine-logo></figure>
+  <figure><figcaption>흰 로고 · 투명 배경</figcaption><sine-logo ink="white" background="transparent"></sine-logo></figure>
+</main>
+<script type="module">
+  import "./sine-logo.mjs";
+  document.querySelector("#replay").onclick = () => document.querySelectorAll("sine-logo").forEach(logo => logo.play());
+</script>
+</html>
