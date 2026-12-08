@@ -1,0 +1,35 @@
+{
+  "sample": "DS_VAH_120_keys_piano_chords_kuya_intro_D#min.wav",
+  "key": "D# min",
+  "bpm": 120,
+  "pack": "Vocal Afro House",
+  "pack_url": "https://splice.com/sounds/packs/dropgun-samples/vocal-afro-house",
+  "sample_type": "loop",
+  "tags": [
+    "deep house",
+    "house",
+    "keys",
+    "piano",
+    "chords",
+    "afro house"
+  ],
+  "instruments": [
+    "keys",
+    "piano"
+  ],
+  "genres": [
+    "deep house",
+    "house",
+    "afro house"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/packs/dropgun-samples/vocal-afro-house/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T11:07:55.205Z",
+  "audio_file": "DS_VAH_120_keys_piano_chords_kuya_intro_D#min.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 16.039166666666667,
+  "preview_duration_seconds": 16.039
+}

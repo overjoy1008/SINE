@@ -1,0 +1,34 @@
+{
+  "sample": "NP2_100_kit_imagine_keys_Ebmin.wav",
+  "key": "D# min",
+  "bpm": 100,
+  "pack": "Neon Pop 2",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/neon-pop-2",
+  "sample_type": "loop",
+  "tags": [
+    "keys",
+    "electric piano",
+    "pop",
+    "synthwave",
+    "synth-pop"
+  ],
+  "instruments": [
+    "keys",
+    "electric piano"
+  ],
+  "genres": [
+    "pop",
+    "synthwave",
+    "synth-pop"
+  ],
+  "duration": "0:19",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/neon-pop-2/samples?page=8",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T13:18:36.366Z",
+  "audio_file": "NP2_100_kit_imagine_keys_Ebmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 19.226104166666666,
+  "preview_duration_seconds": 19.226
+}

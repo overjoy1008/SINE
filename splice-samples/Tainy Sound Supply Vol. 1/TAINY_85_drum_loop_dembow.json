@@ -1,0 +1,33 @@
+{
+  "sample": "TAINY_85_drum_loop_dembow.wav",
+  "key": null,
+  "bpm": 85,
+  "pack": "Tainy Sound Supply Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/splice/tainy-pack",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "grooves",
+    "reggaeton",
+    "trap",
+    "pop"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "reggaeton",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:11",
+  "source_page": "https://splice.com/sounds/packs/splice/tainy-pack/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T11:41:27.771Z",
+  "audio_file": "TAINY_85_drum_loop_dembow.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 11.328,
+  "preview_duration_seconds": 11.328
+}

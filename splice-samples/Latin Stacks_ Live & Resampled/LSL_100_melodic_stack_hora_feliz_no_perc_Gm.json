@@ -1,0 +1,28 @@
+{
+  "sample": "LSL_100_melodic_stack_hora_feliz_no_perc_Gm.wav",
+  "key": "G min",
+  "bpm": 100,
+  "pack": "Latin Stacks: Live & Resampled",
+  "pack_url": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled",
+  "sample_type": "loop",
+  "tags": [
+    "music",
+    "live sounds",
+    "ensemble",
+    "latin american"
+  ],
+  "instruments": [],
+  "genres": [
+    "latin american"
+  ],
+  "duration": "0:19",
+  "source_page": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T12:01:32.031Z",
+  "audio_file": "LSL_100_melodic_stack_hora_feliz_no_perc_Gm.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 19.226104166666666,
+  "preview_duration_seconds": 19.226
+}

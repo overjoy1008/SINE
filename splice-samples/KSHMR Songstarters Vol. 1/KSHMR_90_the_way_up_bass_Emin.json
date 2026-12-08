@@ -1,0 +1,33 @@
+{
+  "sample": "KSHMR_90_the_way_up_bass_Emin.wav",
+  "key": "E min",
+  "bpm": 90,
+  "pack": "KSHMR Songstarters Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/kshmr-song-starters",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "bass",
+    "hip hop",
+    "chords",
+    "pop"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "hip hop",
+    "pop"
+  ],
+  "duration": "0:11",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/kshmr-song-starters/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:16:13.558Z",
+  "audio_file": "KSHMR_90_the_way_up_bass_Emin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 10.7101875,
+  "preview_duration_seconds": 10.71
+}

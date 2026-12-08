@@ -1,0 +1,31 @@
+{
+  "sample": "UMRU_vocal_yelp_distorted_Bb.wav",
+  "key": "A#",
+  "bpm": null,
+  "pack": "umru - sound cache vol 3",
+  "pack_url": "https://splice.com/sounds/packs/splice/umru-vol3-samplepack",
+  "sample_type": "one-shot",
+  "tags": [
+    "vocals",
+    "distorted",
+    "hyperpop",
+    "songwriting",
+    "arrangement"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "hyperpop"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/splice/umru-vol3-samplepack/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T11:48:55.776Z",
+  "audio_file": "UMRU_vocal_yelp_distorted_Bb.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.8097916666666667,
+  "preview_duration_seconds": 0.81
+}

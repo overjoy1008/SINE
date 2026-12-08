@@ -1,0 +1,34 @@
+{
+  "sample": "Fox_bass_loop_hot5th_03_87_f#.wav",
+  "key": "F#",
+  "bpm": 87,
+  "pack": "Fox Stevenson: Universal Samples Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/fox-stevenson-universal-samples-vol-1",
+  "sample_type": "loop",
+  "tags": [
+    "drum and bass",
+    "synth",
+    "bass",
+    "edm",
+    "tearout dubstep"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "drum and bass",
+    "edm",
+    "tearout dubstep"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/packs/disciple-samples/fox-stevenson-universal-samples-vol-1/samples?page=16",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T11:58:03.436Z",
+  "audio_file": "Fox_bass_loop_hot5th_03_87_f#.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 8.071833333333334,
+  "preview_duration_seconds": 8.072
+}

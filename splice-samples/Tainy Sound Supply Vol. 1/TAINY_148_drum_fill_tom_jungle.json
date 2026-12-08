@@ -1,0 +1,37 @@
+{
+  "sample": "TAINY_148_drum_fill_tom_jungle.wav",
+  "key": "D#",
+  "bpm": 148,
+  "pack": "Tainy Sound Supply Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/splice/tainy-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "percussion",
+    "drums",
+    "toms",
+    "fills",
+    "reggaeton",
+    "trap",
+    "pop"
+  ],
+  "instruments": [
+    "percussion",
+    "drums",
+    "toms"
+  ],
+  "genres": [
+    "reggaeton",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/splice/tainy-pack/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T11:42:41.642Z",
+  "audio_file": "TAINY_148_drum_fill_tom_jungle.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.432,
+  "preview_duration_seconds": 0.432
+}

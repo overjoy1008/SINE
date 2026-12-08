@@ -1,0 +1,42 @@
+{
+  "sample": "SO_RE_90_melodic_stack_grape_hoover_Gmin.wav",
+  "key": "G min",
+  "bpm": 90,
+  "pack": "Resampled Cinematic Soul",
+  "pack_url": "https://splice.com/sounds/packs/splice-originals/so_resampled_cinematic_soul",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "bass",
+    "music",
+    "vocals",
+    "cinematic",
+    "soul",
+    "hoover",
+    "rnb",
+    "layered",
+    "neo soul",
+    "70s"
+  ],
+  "instruments": [
+    "synth",
+    "bass",
+    "vocals"
+  ],
+  "genres": [
+    "cinematic",
+    "soul",
+    "rnb",
+    "neo soul"
+  ],
+  "duration": "0:21",
+  "source_page": "https://splice.com/sounds/packs/splice-originals/so_resampled_cinematic_soul/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T02:30:56.345Z",
+  "audio_file": "SO_RE_90_melodic_stack_grape_hoover_Gmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 21.368145833333333,
+  "preview_duration_seconds": 21.368
+}

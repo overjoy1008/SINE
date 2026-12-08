@@ -1,0 +1,34 @@
+{
+  "sample": "LYRE_97_vocal_hook_child_creepy_little_wet_Em.wav",
+  "key": "E min",
+  "bpm": 97,
+  "pack": "LYRE's Perfect Pop: K-Pop Edition",
+  "pack_url": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "wet",
+    "pop",
+    "hooks",
+    "k-pop",
+    "hyperpop"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T12:07:04.287Z",
+  "audio_file": "LYRE_97_vocal_hook_child_creepy_little_wet_Em.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 9.926520833333333,
+  "preview_duration_seconds": 9.927
+}

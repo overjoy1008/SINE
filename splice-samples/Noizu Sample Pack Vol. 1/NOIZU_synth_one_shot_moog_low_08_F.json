@@ -1,0 +1,33 @@
+{
+  "sample": "NOIZU_synth_one_shot_moog_low_08_F.wav",
+  "key": "F",
+  "bpm": null,
+  "pack": "Noizu Sample Pack Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/splice/noizu-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "house",
+    "tech house",
+    "analog",
+    "moog",
+    "low"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "house",
+    "tech house"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/splice/noizu-pack/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T02:36:25.142Z",
+  "audio_file": "NOIZU_synth_one_shot_moog_low_08_F.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.0563125,
+  "preview_duration_seconds": 3.056
+}

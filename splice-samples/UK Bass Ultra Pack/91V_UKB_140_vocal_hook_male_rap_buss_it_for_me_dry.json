@@ -1,0 +1,38 @@
+{
+  "sample": "91V_UKB_140_vocal_hook_male_rap_buss_it_for_me_dry.wav",
+  "key": null,
+  "bpm": 140,
+  "pack": "UK Bass Ultra Pack",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "male",
+    "dry",
+    "hooks",
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage",
+    "rap vocal"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T11:30:16.027Z",
+  "audio_file": "91V_UKB_140_vocal_hook_male_rap_buss_it_for_me_dry.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 6.8963125,
+  "preview_duration_seconds": 6.896
+}

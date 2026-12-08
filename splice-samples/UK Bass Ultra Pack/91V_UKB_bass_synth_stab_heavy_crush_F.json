@@ -1,0 +1,37 @@
+{
+  "sample": "91V_UKB_bass_synth_stab_heavy_crush_F.wav",
+  "key": "F",
+  "bpm": null,
+  "pack": "UK Bass Ultra Pack",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "bass",
+    "stabs",
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T11:29:51.903Z",
+  "audio_file": "91V_UKB_bass_synth_stab_heavy_crush_F.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.5746875,
+  "preview_duration_seconds": 0.575
+}

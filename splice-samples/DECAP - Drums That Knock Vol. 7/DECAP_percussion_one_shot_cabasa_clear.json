@@ -1,0 +1,31 @@
+{
+  "sample": "DECAP_percussion_one_shot_cabasa_clear.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "DECAP - Drums That Knock Vol. 7",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-7",
+  "sample_type": "one-shot",
+  "tags": [
+    "hip hop",
+    "percussion",
+    "cabasa",
+    "trap"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-7/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T14:16:40.895Z",
+  "audio_file": "DECAP_percussion_one_shot_cabasa_clear.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.6269375,
+  "preview_duration_seconds": 0.627
+}

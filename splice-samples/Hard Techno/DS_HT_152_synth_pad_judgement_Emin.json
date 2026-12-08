@@ -1,0 +1,33 @@
+{
+  "sample": "DS_HT_152_synth_pad_judgement_Emin.wav",
+  "key": "E min",
+  "bpm": 152,
+  "pack": "Hard Techno",
+  "pack_url": "https://splice.com/sounds/packs/dropgun-samples/hard-techno-2",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "pads",
+    "techno",
+    "edm",
+    "hard techno"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "techno",
+    "edm",
+    "hard techno"
+  ],
+  "duration": "0:13",
+  "source_page": "https://splice.com/sounds/packs/dropgun-samples/hard-techno-2/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T12:31:40.268Z",
+  "audio_file": "DS_HT_152_synth_pad_judgement_Emin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 12.669375,
+  "preview_duration_seconds": 12.669
+}

@@ -1,0 +1,40 @@
+{
+  "sample": "Lead_DirtySoap_105_D#.wav",
+  "key": "D#",
+  "bpm": 105,
+  "pack": "Televisor Nu Disco Dynamite",
+  "pack_url": "https://splice.com/sounds/packs/black-octopus/black-octopus-sound-televisor-nu-disco-dynamite",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "leads",
+    "house",
+    "disco",
+    "pop",
+    "nu disco",
+    "indie dance",
+    "french house"
+  ],
+  "instruments": [
+    "synth",
+    "leads"
+  ],
+  "genres": [
+    "house",
+    "disco",
+    "pop",
+    "nu disco",
+    "indie dance",
+    "french house"
+  ],
+  "duration": "0:09",
+  "source_page": "https://splice.com/sounds/packs/black-octopus/black-octopus-sound-televisor-nu-disco-dynamite/samples?page=12",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T10:28:07.417Z",
+  "audio_file": "Lead_DirtySoap_105_D#.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 9.195083333333333,
+  "preview_duration_seconds": 9.195
+}

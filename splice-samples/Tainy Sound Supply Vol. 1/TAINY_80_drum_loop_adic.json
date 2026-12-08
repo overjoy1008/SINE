@@ -1,0 +1,33 @@
+{
+  "sample": "TAINY_80_drum_loop_adic.wav",
+  "key": null,
+  "bpm": 80,
+  "pack": "Tainy Sound Supply Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/splice/tainy-pack",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "grooves",
+    "reggaeton",
+    "trap",
+    "pop"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "reggaeton",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/splice/tainy-pack/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T11:41:35.903Z",
+  "audio_file": "TAINY_80_drum_loop_adic.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 6.024,
+  "preview_duration_seconds": 6.024
+}

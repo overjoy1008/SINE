@@ -1,0 +1,33 @@
+{
+  "sample": "DECAP_electric_piano_chords_loop_when_youre_chill_100_Cmin.wav",
+  "key": "C min",
+  "bpm": 100,
+  "pack": "DECAP - Drums That Knock Vol. 7",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-7",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "chords",
+    "keys",
+    "electric piano",
+    "trap"
+  ],
+  "instruments": [
+    "keys",
+    "electric piano"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:19",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-7/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T14:21:27.177Z",
+  "audio_file": "DECAP_electric_piano_chords_loop_when_youre_chill_100_Cmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 19.226104166666666,
+  "preview_duration_seconds": 19.226
+}

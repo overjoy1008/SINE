@@ -1,0 +1,30 @@
+{
+  "sample": "MIXREADY_112_percussion_tamb_thinker.wav",
+  "key": null,
+  "bpm": 112,
+  "pack": "Power Tools Presents - MixReady",
+  "pack_url": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "tambourine",
+    "pop"
+  ],
+  "instruments": [
+    "percussion",
+    "tambourine"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T10:56:18.996Z",
+  "audio_file": "MIXREADY_112_percussion_tamb_thinker.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.1942708333333334,
+  "preview_duration_seconds": 2.194
+}

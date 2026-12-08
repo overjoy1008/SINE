@@ -1,0 +1,34 @@
+{
+  "sample": "NP2_bass_real_E.wav",
+  "key": "E",
+  "bpm": null,
+  "pack": "Neon Pop 2",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/neon-pop-2",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "bass",
+    "pop",
+    "synthwave",
+    "synth-pop"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "pop",
+    "synthwave",
+    "synth-pop"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/neon-pop-2/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T13:11:45.609Z",
+  "audio_file": "NP2_bass_real_E.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.33958333333333335,
+  "preview_duration_seconds": 0.34
+}

@@ -1,0 +1,32 @@
+{
+  "sample": "DECAP_DTK11_87_percussion_loop_kratom_wonky_flange.wav",
+  "key": null,
+  "bpm": 87,
+  "pack": "Drums That Knock 11",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "hip hop",
+    "trap",
+    "pop"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "hip hop",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:26:15.564Z",
+  "audio_file": "DECAP_DTK11_87_percussion_loop_kratom_wonky_flange.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 5.5640625,
+  "preview_duration_seconds": 5.564
+}

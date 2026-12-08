@@ -1,0 +1,32 @@
+{
+  "sample": "DECAP_melodic_one_shot_indonesian_xylophone_E.wav",
+  "key": "E",
+  "bpm": null,
+  "pack": "DECAP - Drums That Knock Vol. 7",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-7",
+  "sample_type": "one-shot",
+  "tags": [
+    "percussion",
+    "hip hop",
+    "mallets",
+    "xylophone",
+    "trap"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-7/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T14:19:06.631Z",
+  "audio_file": "DECAP_melodic_one_shot_indonesian_xylophone_E.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.4555,
+  "preview_duration_seconds": 2.455
+}

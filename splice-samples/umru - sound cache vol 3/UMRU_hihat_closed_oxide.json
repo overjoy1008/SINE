@@ -1,0 +1,31 @@
+{
+  "sample": "UMRU_hihat_closed_oxide.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "umru - sound cache vol 3",
+  "pack_url": "https://splice.com/sounds/packs/splice/umru-vol3-samplepack",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "hats",
+    "closed",
+    "hyperpop"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "hyperpop"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/splice/umru-vol3-samplepack/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T11:42:37.584Z",
+  "audio_file": "UMRU_hihat_closed_oxide.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.07835416666666667,
+  "preview_duration_seconds": 0.078
+}

@@ -1,0 +1,34 @@
+{
+  "sample": "SS_SD_108_vocal_verse_galey_Ebmaj.wav",
+  "key": "D# maj",
+  "bpm": 108,
+  "pack": "Afro Dancehall with Iss 814",
+  "pack_url": "https://splice.com/sounds/packs/splice-sessions/ss_afro_dancehall_iss814",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "male",
+    "dancehall",
+    "african",
+    "verse",
+    "afropop & afrobeats"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "dancehall",
+    "african",
+    "afropop & afrobeats"
+  ],
+  "duration": "0:14",
+  "source_page": "https://splice.com/sounds/packs/splice-sessions/ss_afro_dancehall_iss814/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T10:07:37.844Z",
+  "audio_file": "SS_SD_108_vocal_verse_galey_Ebmaj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 14.471833333333333,
+  "preview_duration_seconds": 14.472
+}

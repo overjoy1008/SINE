@@ -1,0 +1,30 @@
+{
+  "sample": "DECAP_DTK11_150_songstarter_desert_riff_guitar_G.wav",
+  "key": "G",
+  "bpm": 150,
+  "pack": "Drums That Knock 11",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "trap",
+    "pop",
+    "songstarters"
+  ],
+  "instruments": [],
+  "genres": [
+    "hip hop",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:13",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11/samples?page=9",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:31:22.695Z",
+  "audio_file": "DECAP_DTK11_150_songstarter_desert_riff_guitar_G.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 12.826104166666667,
+  "preview_duration_seconds": 12.826
+}

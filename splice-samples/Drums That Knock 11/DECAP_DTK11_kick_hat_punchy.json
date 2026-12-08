@@ -1,0 +1,36 @@
+{
+  "sample": "DECAP_DTK11_kick_hat_punchy.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Drums That Knock 11",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "kicks",
+    "hats",
+    "hip hop",
+    "trap",
+    "pop"
+  ],
+  "instruments": [
+    "drums",
+    "kicks",
+    "hats"
+  ],
+  "genres": [
+    "hip hop",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:26:06.057Z",
+  "audio_file": "DECAP_DTK11_kick_hat_punchy.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.2612083333333333,
+  "preview_duration_seconds": 0.261
+}

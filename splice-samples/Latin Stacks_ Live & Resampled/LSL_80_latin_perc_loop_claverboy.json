@@ -1,0 +1,30 @@
+{
+  "sample": "LSL_80_latin_perc_loop_claverboy.wav",
+  "key": null,
+  "bpm": 80,
+  "pack": "Latin Stacks: Live & Resampled",
+  "pack_url": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled",
+  "sample_type": "loop",
+  "tags": [
+    "live sounds",
+    "percussion",
+    "claves",
+    "latin american"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "latin american"
+  ],
+  "duration": "0:24",
+  "source_page": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T12:05:27.565Z",
+  "audio_file": "LSL_80_latin_perc_loop_claverboy.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 24.032645833333333,
+  "preview_duration_seconds": 24.033
+}

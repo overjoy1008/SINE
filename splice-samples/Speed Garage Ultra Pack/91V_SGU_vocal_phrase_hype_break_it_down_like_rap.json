@@ -1,0 +1,34 @@
+{
+  "sample": "91V_SGU_vocal_phrase_hype_break_it_down_like_rap.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Speed Garage Ultra Pack",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/speed-garage-ultra-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "vocals",
+    "phrases",
+    "bass house",
+    "uk garage",
+    "speed garage",
+    "rap vocal"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/91vocals/speed-garage-ultra-pack/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T12:01:54.446Z",
+  "audio_file": "91V_SGU_vocal_phrase_hype_break_it_down_like_rap.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.7052916666666667,
+  "preview_duration_seconds": 0.705
+}

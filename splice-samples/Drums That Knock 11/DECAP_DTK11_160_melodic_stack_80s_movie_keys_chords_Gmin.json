@@ -1,0 +1,30 @@
+{
+  "sample": "DECAP_DTK11_160_melodic_stack_80s_movie_keys_chords_Gmin.wav",
+  "key": "G min",
+  "bpm": 160,
+  "pack": "Drums That Knock 11",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "trap",
+    "pop",
+    "melodic stack"
+  ],
+  "instruments": [],
+  "genres": [
+    "hip hop",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:24",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11/samples?page=13",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:35:58.480Z",
+  "audio_file": "DECAP_DTK11_160_melodic_stack_80s_movie_keys_chords_Gmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 24.032645833333333,
+  "preview_duration_seconds": 24.033
+}

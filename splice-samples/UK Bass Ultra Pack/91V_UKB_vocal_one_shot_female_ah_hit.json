@@ -1,0 +1,35 @@
+{
+  "sample": "91V_UKB_vocal_one_shot_female_ah_hit.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "UK Bass Ultra Pack",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "vocals",
+    "female",
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack/samples?page=11",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T11:31:42.193Z",
+  "audio_file": "91V_UKB_vocal_one_shot_female_ah_hit.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.4440625,
+  "preview_duration_seconds": 0.444
+}

@@ -1,0 +1,34 @@
+{
+  "sample": "LYRE_kick_pop_dance_edm_powerful_punch.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "LYRE's Perfect Pop: K-Pop Edition",
+  "pack_url": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "kicks",
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "instruments": [
+    "drums",
+    "kicks"
+  ],
+  "genres": [
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T12:01:22.778Z",
+  "audio_file": "LYRE_kick_pop_dance_edm_powerful_punch.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.28733333333333333,
+  "preview_duration_seconds": 0.287
+}

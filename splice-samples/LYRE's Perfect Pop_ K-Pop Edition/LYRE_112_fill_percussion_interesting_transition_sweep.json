@@ -1,0 +1,33 @@
+{
+  "sample": "LYRE_112_fill_percussion_interesting_transition_sweep.wav",
+  "key": null,
+  "bpm": 112,
+  "pack": "LYRE's Perfect Pop: K-Pop Edition",
+  "pack_url": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition",
+  "sample_type": "one-shot",
+  "tags": [
+    "percussion",
+    "fills",
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T11:45:07.973Z",
+  "audio_file": "LYRE_112_fill_percussion_interesting_transition_sweep.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.1942708333333334,
+  "preview_duration_seconds": 2.194
+}

@@ -1,0 +1,36 @@
+{
+  "sample": "91V_UKB_synth_lead_spider_wob_A.wav",
+  "key": "A",
+  "bpm": null,
+  "pack": "UK Bass Ultra Pack",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "leads",
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "instruments": [
+    "synth",
+    "leads"
+  ],
+  "genres": [
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T11:24:32.605Z",
+  "audio_file": "91V_UKB_synth_lead_spider_wob_A.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.4963125,
+  "preview_duration_seconds": 0.496
+}

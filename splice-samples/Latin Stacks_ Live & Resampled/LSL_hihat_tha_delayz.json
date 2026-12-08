@@ -1,0 +1,32 @@
+{
+  "sample": "LSL_hihat_tha_delayz.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Latin Stacks: Live & Resampled",
+  "pack_url": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "hats",
+    "live sounds",
+    "closed",
+    "latin american"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "latin american"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T12:02:25.561Z",
+  "audio_file": "LSL_hihat_tha_delayz.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.5746875,
+  "preview_duration_seconds": 0.575
+}

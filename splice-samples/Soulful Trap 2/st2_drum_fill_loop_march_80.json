@@ -1,0 +1,37 @@
+{
+  "sample": "st2_drum_fill_loop_march_80.wav",
+  "key": "A",
+  "bpm": 80,
+  "pack": "Soulful Trap 2",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/sm223-soulful-trap-2",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "hip hop",
+    "soul",
+    "fills",
+    "trap",
+    "rnb",
+    "neo soul"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "hip hop",
+    "soul",
+    "trap",
+    "rnb",
+    "neo soul"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/sm223-soulful-trap-2/samples?page=13",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T03:31:29.118Z",
+  "audio_file": "st2_drum_fill_loop_march_80.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.7836666666666666,
+  "preview_duration_seconds": 0.784
+}

@@ -1,0 +1,32 @@
+{
+  "sample": "DECAP_drum_loop_trapgod_analog_144.wav",
+  "key": null,
+  "bpm": 144,
+  "pack": "DECAP - Drums That Knock Vol. 7",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-7",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "hip hop",
+    "grooves",
+    "analog",
+    "trap"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-7/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T14:18:47.681Z",
+  "audio_file": "DECAP_drum_loop_trapgod_analog_144.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 6.7134583333333335,
+  "preview_duration_seconds": 6.713
+}

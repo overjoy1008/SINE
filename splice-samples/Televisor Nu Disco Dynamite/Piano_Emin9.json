@@ -1,0 +1,42 @@
+{
+  "sample": "Piano_Emin9.wav",
+  "key": "E min",
+  "bpm": null,
+  "pack": "Televisor Nu Disco Dynamite",
+  "pack_url": "https://splice.com/sounds/packs/black-octopus/black-octopus-sound-televisor-nu-disco-dynamite",
+  "sample_type": "one-shot",
+  "tags": [
+    "live sounds",
+    "house",
+    "keys",
+    "piano",
+    "chords",
+    "disco",
+    "pop",
+    "nu disco",
+    "indie dance",
+    "french house"
+  ],
+  "instruments": [
+    "keys",
+    "piano"
+  ],
+  "genres": [
+    "house",
+    "disco",
+    "pop",
+    "nu disco",
+    "indie dance",
+    "french house"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/black-octopus/black-octopus-sound-televisor-nu-disco-dynamite/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T10:24:20.016Z",
+  "audio_file": "Piano_Emin9.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.2203958333333333,
+  "preview_duration_seconds": 2.22
+}

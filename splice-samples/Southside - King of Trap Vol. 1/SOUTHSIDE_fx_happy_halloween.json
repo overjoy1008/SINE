@@ -1,0 +1,32 @@
+{
+  "sample": "SOUTHSIDE_fx_happy_halloween.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Southside - King of Trap Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/splice/southside-king-of-trap-vol-1",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "hip hop",
+    "trap",
+    "screams"
+  ],
+  "instruments": [
+    "fx",
+    "screams"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:11",
+  "source_page": "https://splice.com/sounds/packs/splice/southside-king-of-trap-vol-1/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T13:08:10.479Z",
+  "audio_file": "SOUTHSIDE_fx_happy_halloween.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 11.284895833333334,
+  "preview_duration_seconds": 11.285
+}

@@ -1,0 +1,34 @@
+{
+  "sample": "NP2_100_drum_chemical_kick.wav",
+  "key": null,
+  "bpm": 100,
+  "pack": "Neon Pop 2",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/neon-pop-2",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "kicks",
+    "pop",
+    "synthwave",
+    "synth-pop"
+  ],
+  "instruments": [
+    "drums",
+    "kicks"
+  ],
+  "genres": [
+    "pop",
+    "synthwave",
+    "synth-pop"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/neon-pop-2/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T13:15:16.527Z",
+  "audio_file": "NP2_100_drum_chemical_kick.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.832645833333333,
+  "preview_duration_seconds": 4.833
+}

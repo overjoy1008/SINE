@@ -1,0 +1,30 @@
+{
+  "sample": "MIXREADY_snare_drum_machine_blaster.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Power Tools Presents - MixReady",
+  "pack_url": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "snares",
+    "pop"
+  ],
+  "instruments": [
+    "drums",
+    "snares"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T10:58:34.517Z",
+  "audio_file": "MIXREADY_snare_drum_machine_blaster.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.4701875,
+  "preview_duration_seconds": 0.47
+}

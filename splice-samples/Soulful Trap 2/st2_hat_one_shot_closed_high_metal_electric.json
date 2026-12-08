@@ -1,0 +1,41 @@
+{
+  "sample": "st2_hat_one_shot_closed_high_metal_electric.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Soulful Trap 2",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/sm223-soulful-trap-2",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "hats",
+    "hip hop",
+    "soul",
+    "closed",
+    "high",
+    "trap",
+    "rnb",
+    "metallic",
+    "neo soul"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "hip hop",
+    "soul",
+    "trap",
+    "rnb",
+    "neo soul"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/sm223-soulful-trap-2/samples?page=12",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T03:30:23.845Z",
+  "audio_file": "st2_hat_one_shot_closed_high_metal_electric.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.15672916666666667,
+  "preview_duration_seconds": 0.157
+}

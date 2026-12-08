@@ -1,0 +1,35 @@
+{
+  "sample": "BB3_90_drum_fill_hotdog.wav",
+  "key": null,
+  "bpm": 90,
+  "pack": "Breaks & Beats 3",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/breaks-and-beats-3",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "hip hop",
+    "fills",
+    "chillout",
+    "lo-fi hip hop",
+    "future soul"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "hip hop",
+    "chillout",
+    "lo-fi hip hop",
+    "future soul"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/breaks-and-beats-3/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T00:41:39.933Z",
+  "audio_file": "BB3_90_drum_fill_hotdog.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.7167291666666666,
+  "preview_duration_seconds": 2.717
+}

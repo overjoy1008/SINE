@@ -1,0 +1,31 @@
+{
+  "sample": "RSS2_70_vinyl_loop_runnin_Fmaj.wav",
+  "key": "F maj",
+  "bpm": 70,
+  "pack": "Reworked Soul Selections 2",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/reworked-soul-selections-2",
+  "sample_type": "loop",
+  "tags": [
+    "music",
+    "hip hop",
+    "soul",
+    "funk",
+    "layered"
+  ],
+  "instruments": [],
+  "genres": [
+    "hip hop",
+    "soul",
+    "funk"
+  ],
+  "duration": "0:14",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/reworked-soul-selections-2/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T11:33:33.343Z",
+  "audio_file": "RSS2_70_vinyl_loop_runnin_Fmaj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 13.740395833333332,
+  "preview_duration_seconds": 13.74
+}

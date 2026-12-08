@@ -1,0 +1,32 @@
+{
+  "sample": "T_TSMK5_124_fx_oneshot_riser_default.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Mark Knight Vol. 5 - Trademark Series",
+  "pack_url": "https://splice.com/sounds/packs/toolroom-records/mark-knight-vol-5-trademark-series",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "house",
+    "tech house",
+    "noise",
+    "risers"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "house",
+    "tech house"
+  ],
+  "duration": "0:23",
+  "source_page": "https://splice.com/sounds/packs/toolroom-records/mark-knight-vol-5-trademark-series/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T12:34:12.417Z",
+  "audio_file": "T_TSMK5_124_fx_oneshot_riser_default.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 23.275083333333335,
+  "preview_duration_seconds": 23.275
+}

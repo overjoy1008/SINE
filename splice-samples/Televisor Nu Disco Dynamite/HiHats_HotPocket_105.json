@@ -1,0 +1,40 @@
+{
+  "sample": "HiHats_HotPocket_105.wav",
+  "key": null,
+  "bpm": 105,
+  "pack": "Televisor Nu Disco Dynamite",
+  "pack_url": "https://splice.com/sounds/packs/black-octopus/black-octopus-sound-televisor-nu-disco-dynamite",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "hats",
+    "house",
+    "disco",
+    "pop",
+    "nu disco",
+    "indie dance",
+    "french house"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "house",
+    "disco",
+    "pop",
+    "nu disco",
+    "indie dance",
+    "french house"
+  ],
+  "duration": "0:18",
+  "source_page": "https://splice.com/sounds/packs/black-octopus/black-octopus-sound-televisor-nu-disco-dynamite/samples?page=14",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T10:31:06.941Z",
+  "audio_file": "HiHats_HotPocket_105.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 18.337958333333333,
+  "preview_duration_seconds": 18.338
+}

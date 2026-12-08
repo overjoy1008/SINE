@@ -1,0 +1,33 @@
+{
+  "sample": "MIXREADY_clap_machine_house_jacker.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Power Tools Presents - MixReady",
+  "pack_url": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready",
+  "sample_type": "one-shot",
+  "tags": [
+    "house",
+    "drums",
+    "claps",
+    "pop",
+    "drum machine"
+  ],
+  "instruments": [
+    "drums",
+    "claps"
+  ],
+  "genres": [
+    "house",
+    "pop"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T10:59:10.463Z",
+  "audio_file": "MIXREADY_clap_machine_house_jacker.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.4701875,
+  "preview_duration_seconds": 0.47
+}

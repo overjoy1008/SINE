@@ -1,0 +1,33 @@
+{
+  "sample": "UMRU_fx_screech_rave_stab.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "umru - sound cache vol 3",
+  "pack_url": "https://splice.com/sounds/packs/splice/umru-vol3-samplepack",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "stabs",
+    "experimental",
+    "game audio",
+    "hyperpop"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "experimental",
+    "game audio",
+    "hyperpop"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/splice/umru-vol3-samplepack/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T11:46:52.053Z",
+  "audio_file": "UMRU_fx_screech_rave_stab.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.8285625,
+  "preview_duration_seconds": 1.829
+}

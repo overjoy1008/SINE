@@ -1,0 +1,38 @@
+{
+  "sample": "st2_guitar_electric_one_shot_alabast_Amaj7.wav",
+  "key": "A maj",
+  "bpm": null,
+  "pack": "Soulful Trap 2",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/sm223-soulful-trap-2",
+  "sample_type": "one-shot",
+  "tags": [
+    "hip hop",
+    "guitar",
+    "soul",
+    "electric",
+    "chords",
+    "trap",
+    "rnb",
+    "neo soul"
+  ],
+  "instruments": [
+    "guitar"
+  ],
+  "genres": [
+    "hip hop",
+    "soul",
+    "trap",
+    "rnb",
+    "neo soul"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/sm223-soulful-trap-2/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T03:28:29.077Z",
+  "audio_file": "st2_guitar_electric_one_shot_alabast_Amaj7.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.493041666666667,
+  "preview_duration_seconds": 4.493
+}

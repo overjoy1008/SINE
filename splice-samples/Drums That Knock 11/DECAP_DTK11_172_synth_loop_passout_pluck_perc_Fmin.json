@@ -1,0 +1,36 @@
+{
+  "sample": "DECAP_DTK11_172_synth_loop_passout_pluck_perc_Fmin.wav",
+  "key": "F min",
+  "bpm": 172,
+  "pack": "Drums That Knock 11",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "percussion",
+    "hip hop",
+    "plucks",
+    "trap",
+    "pop"
+  ],
+  "instruments": [
+    "synth",
+    "percussion",
+    "plucks"
+  ],
+  "genres": [
+    "hip hop",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:11",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11/samples?page=14",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:37:55.081Z",
+  "audio_file": "DECAP_DTK11_172_synth_loop_passout_pluck_perc_Fmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 11.206520833333334,
+  "preview_duration_seconds": 11.207
+}

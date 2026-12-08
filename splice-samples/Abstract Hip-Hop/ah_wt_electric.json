@@ -1,0 +1,37 @@
+{
+  "sample": "ah_wt_electric.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Abstract Hip-Hop",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/sm153-abstract-hip-hop",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "downtempo",
+    "hip hop",
+    "guitar",
+    "electric",
+    "trip hop",
+    "boom bap"
+  ],
+  "instruments": [
+    "synth",
+    "guitar"
+  ],
+  "genres": [
+    "downtempo",
+    "hip hop",
+    "trip hop",
+    "boom bap"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/sm153-abstract-hip-hop/samples?page=8",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T11:21:05.446Z",
+  "audio_file": "ah_wt_electric.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.4963125,
+  "preview_duration_seconds": 0.496
+}

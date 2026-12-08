@@ -1,0 +1,36 @@
+{
+  "sample": "TAINY_120_melodic_loop_dh_Cmin.wav",
+  "key": "C min",
+  "bpm": 120,
+  "pack": "Tainy Sound Supply Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/splice/tainy-pack",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "leads",
+    "melody",
+    "reggaeton",
+    "trap",
+    "pop",
+    "layered"
+  ],
+  "instruments": [
+    "synth",
+    "leads"
+  ],
+  "genres": [
+    "reggaeton",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/packs/splice/tainy-pack/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T11:41:18.903Z",
+  "audio_file": "TAINY_120_melodic_loop_dh_Cmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 16.032,
+  "preview_duration_seconds": 16.032
+}

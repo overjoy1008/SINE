@@ -1,0 +1,39 @@
+{
+  "sample": "TAINY_88_percussion_loop_shaker_asieh.wav",
+  "key": null,
+  "bpm": 88,
+  "pack": "Tainy Sound Supply Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/splice/tainy-pack",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "fx",
+    "percussion",
+    "shakers",
+    "noise",
+    "reggaeton",
+    "trap",
+    "pop"
+  ],
+  "instruments": [
+    "drums",
+    "fx",
+    "percussion",
+    "shakers"
+  ],
+  "genres": [
+    "reggaeton",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:11",
+  "source_page": "https://splice.com/sounds/packs/splice/tainy-pack/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T11:42:41.118Z",
+  "audio_file": "TAINY_88_percussion_loop_shaker_asieh.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 10.944,
+  "preview_duration_seconds": 10.944
+}

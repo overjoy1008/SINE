@@ -1,0 +1,33 @@
+{
+  "sample": "KSHMR_83_drunken_kung_fu_fx_Fmin.wav",
+  "key": "F min",
+  "bpm": 83,
+  "pack": "KSHMR Songstarters Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/kshmr-song-starters",
+  "sample_type": "loop",
+  "tags": [
+    "fx",
+    "hip hop",
+    "noise",
+    "pop",
+    "hard",
+    "pulses"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "hip hop",
+    "pop"
+  ],
+  "duration": "0:23",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/kshmr-song-starters/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:19:58.029Z",
+  "audio_file": "KSHMR_83_drunken_kung_fu_fx_Fmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 23.170604166666667,
+  "preview_duration_seconds": 23.171
+}

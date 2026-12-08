@@ -1,0 +1,32 @@
+{
+  "sample": "91V_UKB_139_songstarter_lockin_intro_D#m.wav",
+  "key": "D# min",
+  "bpm": 139,
+  "pack": "UK Bass Ultra Pack",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack",
+  "sample_type": "loop",
+  "tags": [
+    "bass music",
+    "bass house",
+    "songstarters",
+    "uk garage",
+    "speed garage"
+  ],
+  "instruments": [],
+  "genres": [
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "duration": "0:14",
+  "source_page": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T11:20:45.745Z",
+  "audio_file": "91V_UKB_139_songstarter_lockin_intro_D#m.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 13.844895833333334,
+  "preview_duration_seconds": 13.845
+}

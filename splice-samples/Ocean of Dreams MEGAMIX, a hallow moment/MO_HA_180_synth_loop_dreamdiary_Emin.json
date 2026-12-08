@@ -1,0 +1,37 @@
+{
+  "sample": "MO_HA_180_synth_loop_dreamdiary_Emin.wav",
+  "key": "E min",
+  "bpm": 180,
+  "pack": "Ocean of Dreams MEGAMIX, a hallow moment",
+  "pack_url": "https://splice.com/sounds/packs/moment/ocean-of-dreams-megamix-a-hallow-moment",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "edm",
+    "keys",
+    "future bass",
+    "bass music",
+    "hyperpop",
+    "color bass"
+  ],
+  "instruments": [
+    "synth",
+    "keys"
+  ],
+  "genres": [
+    "edm",
+    "future bass",
+    "bass music",
+    "hyperpop"
+  ],
+  "duration": "0:21",
+  "source_page": "https://splice.com/sounds/packs/moment/ocean-of-dreams-megamix-a-hallow-moment/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T12:53:59.961Z",
+  "audio_file": "MO_HA_180_synth_loop_dreamdiary_Emin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 21.368145833333333,
+  "preview_duration_seconds": 21.368
+}

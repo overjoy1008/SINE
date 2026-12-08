@@ -1,0 +1,36 @@
+{
+  "sample": "MIXREADY_clap_live_tight_palm.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Power Tools Presents - MixReady",
+  "pack_url": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready",
+  "sample_type": "one-shot",
+  "tags": [
+    "live sounds",
+    "acoustic",
+    "drums",
+    "claps",
+    "percussion",
+    "snaps",
+    "pop",
+    "hand claps"
+  ],
+  "instruments": [
+    "drums",
+    "claps",
+    "percussion"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready/samples?page=11",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T11:05:35.204Z",
+  "audio_file": "MIXREADY_clap_live_tight_palm.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.3918333333333333,
+  "preview_duration_seconds": 0.392
+}

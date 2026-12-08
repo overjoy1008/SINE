@@ -1,0 +1,29 @@
+{
+  "sample": "MIXREADY_70_drums_grotty_stripped.wav",
+  "key": null,
+  "bpm": 70,
+  "pack": "Power Tools Presents - MixReady",
+  "pack_url": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "pop",
+    "stripped"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready/samples?page=9",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T11:03:50.053Z",
+  "audio_file": "MIXREADY_70_drums_grotty_stripped.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 6.8963125,
+  "preview_duration_seconds": 6.896
+}

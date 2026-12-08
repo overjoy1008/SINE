@@ -1,0 +1,35 @@
+{
+  "sample": "NOIZU_snare_loop_riser_06_124.wav",
+  "key": null,
+  "bpm": 124,
+  "pack": "Noizu Sample Pack Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/splice/noizu-pack",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "snares",
+    "fx",
+    "house",
+    "tech house",
+    "risers"
+  ],
+  "instruments": [
+    "drums",
+    "snares",
+    "fx"
+  ],
+  "genres": [
+    "house",
+    "tech house"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/splice/noizu-pack/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T02:40:34.398Z",
+  "audio_file": "NOIZU_snare_loop_riser_06_124.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 7.784479166666666,
+  "preview_duration_seconds": 7.784
+}

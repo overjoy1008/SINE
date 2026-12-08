@@ -1,0 +1,35 @@
+{
+  "sample": "DS_VAH_124_drum_fill_saiga_bongo.wav",
+  "key": null,
+  "bpm": 124,
+  "pack": "Vocal Afro House",
+  "pack_url": "https://splice.com/sounds/packs/dropgun-samples/vocal-afro-house",
+  "sample_type": "one-shot",
+  "tags": [
+    "deep house",
+    "house",
+    "percussion",
+    "bongos",
+    "fills",
+    "afro house"
+  ],
+  "instruments": [
+    "percussion",
+    "bongos"
+  ],
+  "genres": [
+    "deep house",
+    "house",
+    "afro house"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/dropgun-samples/vocal-afro-house/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T11:11:34.083Z",
+  "audio_file": "DS_VAH_124_drum_fill_saiga_bongo.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.9852916666666667,
+  "preview_duration_seconds": 1.985
+}

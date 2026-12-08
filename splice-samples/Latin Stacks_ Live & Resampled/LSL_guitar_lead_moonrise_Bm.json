@@ -1,0 +1,32 @@
+{
+  "sample": "LSL_guitar_lead_moonrise_Bm.wav",
+  "key": "B min",
+  "bpm": null,
+  "pack": "Latin Stacks: Live & Resampled",
+  "pack_url": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled",
+  "sample_type": "one-shot",
+  "tags": [
+    "live sounds",
+    "leads",
+    "guitar",
+    "electric",
+    "latin american"
+  ],
+  "instruments": [
+    "leads",
+    "guitar"
+  ],
+  "genres": [
+    "latin american"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T12:03:24.884Z",
+  "audio_file": "LSL_guitar_lead_moonrise_Bm.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.612229166666667,
+  "preview_duration_seconds": 2.612
+}

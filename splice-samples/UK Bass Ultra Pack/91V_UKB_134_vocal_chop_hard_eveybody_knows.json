@@ -1,0 +1,36 @@
+{
+  "sample": "91V_UKB_134_vocal_chop_hard_eveybody_knows.wav",
+  "key": null,
+  "bpm": 134,
+  "pack": "UK Bass Ultra Pack",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "hard",
+    "chops",
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T11:23:23.707Z",
+  "audio_file": "91V_UKB_134_vocal_chop_hard_eveybody_knows.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 7.209791666666667,
+  "preview_duration_seconds": 7.21
+}

@@ -1,0 +1,35 @@
+{
+  "sample": "MO_HA_impact_destroyer_Emin.wav",
+  "key": "E min",
+  "bpm": null,
+  "pack": "Ocean of Dreams MEGAMIX, a hallow moment",
+  "pack_url": "https://splice.com/sounds/packs/moment/ocean-of-dreams-megamix-a-hallow-moment",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "edm",
+    "impacts",
+    "future bass",
+    "bass music",
+    "hyperpop"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "edm",
+    "future bass",
+    "bass music",
+    "hyperpop"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/moment/ocean-of-dreams-megamix-a-hallow-moment/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T12:56:19.690Z",
+  "audio_file": "MO_HA_impact_destroyer_Emin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.2914166666666667,
+  "preview_duration_seconds": 3.291
+}

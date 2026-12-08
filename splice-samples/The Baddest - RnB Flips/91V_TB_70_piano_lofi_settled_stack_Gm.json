@@ -1,0 +1,35 @@
+{
+  "sample": "91V_TB_70_piano_lofi_settled_stack_Gm.wav",
+  "key": "G min",
+  "bpm": 70,
+  "pack": "The Baddest - RnB Flips",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/the-baddest-rnb-flips",
+  "sample_type": "loop",
+  "tags": [
+    "keys",
+    "piano",
+    "trap",
+    "rnb",
+    "lo-fi",
+    "drill"
+  ],
+  "instruments": [
+    "keys",
+    "piano"
+  ],
+  "genres": [
+    "trap",
+    "rnb",
+    "drill"
+  ],
+  "duration": "0:14",
+  "source_page": "https://splice.com/sounds/packs/91vocals/the-baddest-rnb-flips/samples?page=8",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T02:05:46.080Z",
+  "audio_file": "91V_TB_70_piano_lofi_settled_stack_Gm.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 13.740395833333332,
+  "preview_duration_seconds": 13.74
+}

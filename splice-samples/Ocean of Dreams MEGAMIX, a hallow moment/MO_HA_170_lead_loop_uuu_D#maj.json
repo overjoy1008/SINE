@@ -1,0 +1,39 @@
+{
+  "sample": "MO_HA_170_lead_loop_uuu_D#maj.wav",
+  "key": "D# maj",
+  "bpm": 170,
+  "pack": "Ocean of Dreams MEGAMIX, a hallow moment",
+  "pack_url": "https://splice.com/sounds/packs/moment/ocean-of-dreams-megamix-a-hallow-moment",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "leads",
+    "trance",
+    "edm",
+    "future bass",
+    "bass music",
+    "hyperpop",
+    "color bass"
+  ],
+  "instruments": [
+    "synth",
+    "leads"
+  ],
+  "genres": [
+    "trance",
+    "edm",
+    "future bass",
+    "bass music",
+    "hyperpop"
+  ],
+  "duration": "0:23",
+  "source_page": "https://splice.com/sounds/packs/moment/ocean-of-dreams-megamix-a-hallow-moment/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T12:54:28.360Z",
+  "audio_file": "MO_HA_170_lead_loop_uuu_D#maj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 22.622020833333334,
+  "preview_duration_seconds": 22.622
+}

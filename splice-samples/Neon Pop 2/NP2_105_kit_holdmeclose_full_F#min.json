@@ -1,0 +1,30 @@
+{
+  "sample": "NP2_105_kit_holdmeclose_full_F#min.wav",
+  "key": "F# min",
+  "bpm": 105,
+  "pack": "Neon Pop 2",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/neon-pop-2",
+  "sample_type": "loop",
+  "tags": [
+    "pop",
+    "synthwave",
+    "synth-pop",
+    "songstarters"
+  ],
+  "instruments": [],
+  "genres": [
+    "pop",
+    "synthwave",
+    "synth-pop"
+  ],
+  "duration": "0:18",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/neon-pop-2/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T13:17:16.011Z",
+  "audio_file": "NP2_105_kit_holdmeclose_full_F#min.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 18.311833333333333,
+  "preview_duration_seconds": 18.312
+}

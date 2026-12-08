@@ -1,0 +1,31 @@
+{
+  "sample": "LSL_150_brass_resampled_sleeze_bag_Dm.wav",
+  "key": "D min",
+  "bpm": 150,
+  "pack": "Latin Stacks: Live & Resampled",
+  "pack_url": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled",
+  "sample_type": "loop",
+  "tags": [
+    "live sounds",
+    "brass & woodwinds",
+    "trumpet",
+    "latin american"
+  ],
+  "instruments": [
+    "brass & woodwinds",
+    "trumpet"
+  ],
+  "genres": [
+    "latin american"
+  ],
+  "duration": "0:13",
+  "source_page": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled/samples?page=8",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T12:10:51.857Z",
+  "audio_file": "LSL_150_brass_resampled_sleeze_bag_Dm.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 12.826104166666667,
+  "preview_duration_seconds": 12.826
+}

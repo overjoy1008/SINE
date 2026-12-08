@@ -1,0 +1,36 @@
+{
+  "sample": "LYRE_cymbal_cool_filtering_crash_reverse.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "LYRE's Perfect Pop: K-Pop Edition",
+  "pack_url": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "cymbals",
+    "crash",
+    "reverse",
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "instruments": [
+    "drums",
+    "cymbals"
+  ],
+  "genres": [
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T12:00:26.979Z",
+  "audio_file": "LYRE_cymbal_cool_filtering_crash_reverse.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.96325,
+  "preview_duration_seconds": 4.963
+}

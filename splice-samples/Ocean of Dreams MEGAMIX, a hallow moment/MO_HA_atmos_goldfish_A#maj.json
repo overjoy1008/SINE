@@ -1,0 +1,35 @@
+{
+  "sample": "MO_HA_atmos_goldfish_A#maj.wav",
+  "key": "A# maj",
+  "bpm": null,
+  "pack": "Ocean of Dreams MEGAMIX, a hallow moment",
+  "pack_url": "https://splice.com/sounds/packs/moment/ocean-of-dreams-megamix-a-hallow-moment",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "atmospheres",
+    "edm",
+    "future bass",
+    "bass music",
+    "hyperpop"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "edm",
+    "future bass",
+    "bass music",
+    "hyperpop"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/moment/ocean-of-dreams-megamix-a-hallow-moment/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T12:56:46.934Z",
+  "audio_file": "MO_HA_atmos_goldfish_A#maj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 5.172229166666667,
+  "preview_duration_seconds": 5.172
+}

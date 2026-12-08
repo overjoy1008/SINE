@@ -1,0 +1,33 @@
+{
+  "sample": "SOUTHSIDE_148_piano_melody_easy_F#min.wav",
+  "key": "F# min",
+  "bpm": 148,
+  "pack": "Southside - King of Trap Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/splice/southside-king-of-trap-vol-1",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "keys",
+    "piano",
+    "melody",
+    "trap"
+  ],
+  "instruments": [
+    "keys",
+    "piano"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:13",
+  "source_page": "https://splice.com/sounds/packs/splice/southside-king-of-trap-vol-1/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T13:06:41.138Z",
+  "audio_file": "SOUTHSIDE_148_piano_melody_easy_F#min.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 13.008979166666666,
+  "preview_duration_seconds": 13.009
+}

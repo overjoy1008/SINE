@@ -1,0 +1,41 @@
+{
+  "sample": "electric_pianoLoop_BlackcurrantLeather_105_D#.wav",
+  "key": "D#",
+  "bpm": 105,
+  "pack": "Televisor Nu Disco Dynamite",
+  "pack_url": "https://splice.com/sounds/packs/black-octopus/black-octopus-sound-televisor-nu-disco-dynamite",
+  "sample_type": "loop",
+  "tags": [
+    "live sounds",
+    "house",
+    "keys",
+    "electric piano",
+    "disco",
+    "pop",
+    "nu disco",
+    "indie dance",
+    "french house"
+  ],
+  "instruments": [
+    "keys",
+    "electric piano"
+  ],
+  "genres": [
+    "house",
+    "disco",
+    "pop",
+    "nu disco",
+    "indie dance",
+    "french house"
+  ],
+  "duration": "0:18",
+  "source_page": "https://splice.com/sounds/packs/black-octopus/black-octopus-sound-televisor-nu-disco-dynamite/samples?page=8",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T10:21:46.715Z",
+  "audio_file": "electric_pianoLoop_BlackcurrantLeather_105_D#.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 18.050604166666666,
+  "preview_duration_seconds": 18.051
+}

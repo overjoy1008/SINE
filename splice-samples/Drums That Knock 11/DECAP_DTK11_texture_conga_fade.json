@@ -1,0 +1,37 @@
+{
+  "sample": "DECAP_DTK11_texture_conga_fade.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Drums That Knock 11",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "hip hop",
+    "percussion",
+    "conga",
+    "textures",
+    "trap",
+    "pop"
+  ],
+  "instruments": [
+    "fx",
+    "percussion",
+    "conga"
+  ],
+  "genres": [
+    "hip hop",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11/samples?page=14",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:37:19.913Z",
+  "audio_file": "DECAP_DTK11_texture_conga_fade.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.377125,
+  "preview_duration_seconds": 2.377
+}

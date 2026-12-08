@@ -1,0 +1,38 @@
+{
+  "sample": "DECAP_DTK11_90_percussion_loop_ride_noize_dirty.wav",
+  "key": null,
+  "bpm": 90,
+  "pack": "Drums That Knock 11",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "hip hop",
+    "drums",
+    "cymbals",
+    "rides",
+    "trap",
+    "pop",
+    "dirty"
+  ],
+  "instruments": [
+    "percussion",
+    "drums",
+    "cymbals"
+  ],
+  "genres": [
+    "hip hop",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:32:01.788Z",
+  "audio_file": "DECAP_DTK11_90_percussion_loop_ride_noize_dirty.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 5.381208333333333,
+  "preview_duration_seconds": 5.381
+}

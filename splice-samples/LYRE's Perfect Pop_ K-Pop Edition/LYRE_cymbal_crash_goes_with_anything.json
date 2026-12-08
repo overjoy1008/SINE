@@ -1,0 +1,35 @@
+{
+  "sample": "LYRE_cymbal_crash_goes_with_anything.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "LYRE's Perfect Pop: K-Pop Edition",
+  "pack_url": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "cymbals",
+    "crash",
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "instruments": [
+    "drums",
+    "cymbals"
+  ],
+  "genres": [
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T11:57:37.580Z",
+  "audio_file": "LYRE_cymbal_crash_goes_with_anything.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.048979166666666,
+  "preview_duration_seconds": 4.049
+}

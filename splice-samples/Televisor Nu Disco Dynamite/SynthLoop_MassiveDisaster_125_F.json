@@ -1,0 +1,38 @@
+{
+  "sample": "SynthLoop_MassiveDisaster_125_F.wav",
+  "key": "F",
+  "bpm": 125,
+  "pack": "Televisor Nu Disco Dynamite",
+  "pack_url": "https://splice.com/sounds/packs/black-octopus/black-octopus-sound-televisor-nu-disco-dynamite",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "house",
+    "disco",
+    "pop",
+    "nu disco",
+    "indie dance",
+    "french house"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "house",
+    "disco",
+    "pop",
+    "nu disco",
+    "indie dance",
+    "french house"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/black-octopus/black-octopus-sound-televisor-nu-disco-dynamite/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T10:24:41.910Z",
+  "audio_file": "SynthLoop_MassiveDisaster_125_F.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.8661041666666667,
+  "preview_duration_seconds": 3.866
+}

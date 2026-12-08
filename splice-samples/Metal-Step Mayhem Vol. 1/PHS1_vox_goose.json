@@ -1,0 +1,30 @@
+{
+  "sample": "PHS1_vox_goose.wav",
+  "key": null,
+  "bpm": 100,
+  "pack": "Metal-Step Mayhem Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/metal-step-mayhem",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "heavy metal",
+    "tearout dubstep"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "heavy metal",
+    "tearout dubstep"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/disciple-samples/metal-step-mayhem/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T12:43:05.896Z",
+  "audio_file": "PHS1_vox_goose.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.832645833333333,
+  "preview_duration_seconds": 4.833
+}

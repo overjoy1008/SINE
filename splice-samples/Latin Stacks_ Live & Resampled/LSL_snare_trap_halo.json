@@ -1,0 +1,31 @@
+{
+  "sample": "LSL_snare_trap_halo.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Latin Stacks: Live & Resampled",
+  "pack_url": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "snares",
+    "live sounds",
+    "latin american"
+  ],
+  "instruments": [
+    "drums",
+    "snares"
+  ],
+  "genres": [
+    "latin american"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T12:08:43.133Z",
+  "audio_file": "LSL_snare_trap_halo.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.15672916666666667,
+  "preview_duration_seconds": 0.157
+}

@@ -1,0 +1,32 @@
+{
+  "sample": "MIXREADY_110_drums_indie_pop_machine.wav",
+  "key": null,
+  "bpm": 110,
+  "pack": "Power Tools Presents - MixReady",
+  "pack_url": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "grooves",
+    "pop",
+    "indie",
+    "indie pop"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "pop",
+    "indie pop"
+  ],
+  "duration": "0:09",
+  "source_page": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T10:56:33.940Z",
+  "audio_file": "MIXREADY_110_drums_indie_pop_machine.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 8.777125,
+  "preview_duration_seconds": 8.777
+}

@@ -1,0 +1,32 @@
+{
+  "sample": "RSS2_80_resampled_loop_findaway_D#min.wav",
+  "key": "D# min",
+  "bpm": 80,
+  "pack": "Reworked Soul Selections 2",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/reworked-soul-selections-2",
+  "sample_type": "loop",
+  "tags": [
+    "music",
+    "hip hop",
+    "soul",
+    "funk",
+    "layered",
+    "resampled"
+  ],
+  "instruments": [],
+  "genres": [
+    "hip hop",
+    "soul",
+    "funk"
+  ],
+  "duration": "0:12",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/reworked-soul-selections-2/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T11:33:30.748Z",
+  "audio_file": "RSS2_80_resampled_loop_findaway_D#min.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 12.0424375,
+  "preview_duration_seconds": 12.042
+}

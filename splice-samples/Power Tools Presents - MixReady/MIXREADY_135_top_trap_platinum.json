@@ -1,0 +1,31 @@
+{
+  "sample": "MIXREADY_135_top_trap_platinum.wav",
+  "key": null,
+  "bpm": 135,
+  "pack": "Power Tools Presents - MixReady",
+  "pack_url": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "tops",
+    "trap",
+    "pop"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "trap",
+    "pop"
+  ],
+  "duration": "0:14",
+  "source_page": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T11:04:49.326Z",
+  "audio_file": "MIXREADY_135_top_trap_platinum.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 14.262854166666667,
+  "preview_duration_seconds": 14.263
+}

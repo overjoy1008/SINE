@@ -1,0 +1,37 @@
+{
+  "sample": "KSHMR_100_mexican_spaghetti_full_Cmin.wav",
+  "key": "C min",
+  "bpm": 100,
+  "pack": "KSHMR Songstarters Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/kshmr-song-starters",
+  "sample_type": "loop",
+  "tags": [
+    "brass & woodwinds",
+    "trumpet",
+    "hip hop",
+    "acoustic",
+    "guitar",
+    "pop",
+    "layered",
+    "hard"
+  ],
+  "instruments": [
+    "brass & woodwinds",
+    "trumpet",
+    "guitar"
+  ],
+  "genres": [
+    "hip hop",
+    "pop"
+  ],
+  "duration": "0:19",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/kshmr-song-starters/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:11:28.808Z",
+  "audio_file": "KSHMR_100_mexican_spaghetti_full_Cmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 19.226104166666666,
+  "preview_duration_seconds": 19.226
+}

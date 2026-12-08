@@ -1,0 +1,34 @@
+{
+  "sample": "LYRE_100_vocal_gang_lalala_powerful_anthem_wet_Emin.wav",
+  "key": "E min",
+  "bpm": 100,
+  "pack": "LYRE's Perfect Pop: K-Pop Edition",
+  "pack_url": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "wet",
+    "pop",
+    "chants",
+    "k-pop",
+    "hyperpop"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T11:45:37.827Z",
+  "audio_file": "LYRE_100_vocal_gang_lalala_powerful_anthem_wet_Emin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.832645833333333,
+  "preview_duration_seconds": 4.833
+}

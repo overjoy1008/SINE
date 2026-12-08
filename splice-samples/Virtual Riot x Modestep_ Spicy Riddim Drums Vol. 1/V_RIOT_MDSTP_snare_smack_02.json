@@ -1,0 +1,33 @@
+{
+  "sample": "V_RIOT_MDSTP_snare_smack_02.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Virtual Riot x Modestep: Spicy Riddim Drums Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/virtual-riot-modestep-spicy-riddim-drums-1",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "snares",
+    "drumstep",
+    "tearout dubstep",
+    "riddim dubstep"
+  ],
+  "instruments": [
+    "drums",
+    "snares"
+  ],
+  "genres": [
+    "drumstep",
+    "tearout dubstep"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/disciple-samples/virtual-riot-modestep-spicy-riddim-drums-1/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T11:34:32.686Z",
+  "audio_file": "V_RIOT_MDSTP_snare_smack_02.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.36570833333333336,
+  "preview_duration_seconds": 0.366
+}

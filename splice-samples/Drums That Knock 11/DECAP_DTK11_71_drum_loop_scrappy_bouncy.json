@@ -1,0 +1,33 @@
+{
+  "sample": "DECAP_DTK11_71_drum_loop_scrappy_bouncy.wav",
+  "key": null,
+  "bpm": 71,
+  "pack": "Drums That Knock 11",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "hip hop",
+    "grooves",
+    "trap",
+    "pop"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "hip hop",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:27",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:22:32.815Z",
+  "audio_file": "DECAP_DTK11_71_drum_loop_scrappy_bouncy.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 27.088979166666668,
+  "preview_duration_seconds": 27.089
+}

@@ -1,0 +1,32 @@
+{
+  "sample": "DECAP_DTK11_156_percussion_loop_footprint_trappy_off_kilter.wav",
+  "key": null,
+  "bpm": 156,
+  "pack": "Drums That Knock 11",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "hip hop",
+    "trap",
+    "pop"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "hip hop",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11/samples?page=13",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:35:41.294Z",
+  "audio_file": "DECAP_DTK11_156_percussion_loop_footprint_trappy_off_kilter.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 6.191,
+  "preview_duration_seconds": 6.191
+}

@@ -1,0 +1,29 @@
+{
+  "sample": "LSL_140_melodic_chopped_the_basik_brass_Cm.wav",
+  "key": "C min",
+  "bpm": 140,
+  "pack": "Latin Stacks: Live & Resampled",
+  "pack_url": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled",
+  "sample_type": "loop",
+  "tags": [
+    "music",
+    "live sounds",
+    "ensemble",
+    "latin american",
+    "chops"
+  ],
+  "instruments": [],
+  "genres": [
+    "latin american"
+  ],
+  "duration": "0:14",
+  "source_page": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T12:02:22.836Z",
+  "audio_file": "LSL_140_melodic_chopped_the_basik_brass_Cm.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 13.740395833333332,
+  "preview_duration_seconds": 13.74
+}

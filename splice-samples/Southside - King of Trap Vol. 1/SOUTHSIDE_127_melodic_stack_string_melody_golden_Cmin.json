@@ -1,0 +1,28 @@
+{
+  "sample": "SOUTHSIDE_127_melodic_stack_string_melody_golden_Cmin.wav",
+  "key": "C min",
+  "bpm": 127,
+  "pack": "Southside - King of Trap Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/splice/southside-king-of-trap-vol-1",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "trap",
+    "melodic stack"
+  ],
+  "instruments": [],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:15",
+  "source_page": "https://splice.com/sounds/packs/splice/southside-king-of-trap-vol-1/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T13:05:09.836Z",
+  "audio_file": "SOUTHSIDE_127_melodic_stack_string_melody_golden_Cmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 15.151,
+  "preview_duration_seconds": 15.151
+}

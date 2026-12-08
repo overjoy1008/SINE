@@ -1,0 +1,33 @@
+{
+  "sample": "PHS1_crash_good_01.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Metal-Step Mayhem Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/metal-step-mayhem",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "cymbals",
+    "crash",
+    "heavy metal",
+    "tearout dubstep"
+  ],
+  "instruments": [
+    "drums",
+    "cymbals"
+  ],
+  "genres": [
+    "heavy metal",
+    "tearout dubstep"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/disciple-samples/metal-step-mayhem/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T12:45:50.605Z",
+  "audio_file": "PHS1_crash_good_01.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.2391666666666667,
+  "preview_duration_seconds": 3.239
+}

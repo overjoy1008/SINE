@@ -1,0 +1,38 @@
+{
+  "sample": "SS_SD_tom_wood.wav",
+  "key": "F#",
+  "bpm": null,
+  "pack": "Afro Dancehall with Iss 814",
+  "pack_url": "https://splice.com/sounds/packs/splice-sessions/ss_afro_dancehall_iss814",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "drums",
+    "toms",
+    "sub",
+    "dancehall",
+    "african",
+    "afropop & afrobeats"
+  ],
+  "instruments": [
+    "synth",
+    "drums",
+    "toms",
+    "sub"
+  ],
+  "genres": [
+    "dancehall",
+    "african",
+    "afropop & afrobeats"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/splice-sessions/ss_afro_dancehall_iss814/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T09:55:01.858Z",
+  "audio_file": "SS_SD_tom_wood.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.8024375,
+  "preview_duration_seconds": 1.802
+}

@@ -1,0 +1,31 @@
+{
+  "sample": "91V_CT_85_songstarter_rockstar_reversed_Cm.wav",
+  "key": "C min",
+  "bpm": 85,
+  "pack": "Come Thru - Jersey Drill x RnB",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/come-thru-jersey-drill-x-rnb",
+  "sample_type": "loop",
+  "tags": [
+    "reverse",
+    "rnb",
+    "jersey club",
+    "drill",
+    "songstarters"
+  ],
+  "instruments": [],
+  "genres": [
+    "rnb",
+    "jersey club",
+    "drill"
+  ],
+  "duration": "0:23",
+  "source_page": "https://splice.com/sounds/packs/91vocals/come-thru-jersey-drill-x-rnb/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T13:02:11.627Z",
+  "audio_file": "91V_CT_85_songstarter_rockstar_reversed_Cm.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 22.622020833333334,
+  "preview_duration_seconds": 22.622
+}

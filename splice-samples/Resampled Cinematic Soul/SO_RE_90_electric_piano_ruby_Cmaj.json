@@ -1,0 +1,42 @@
+{
+  "sample": "SO_RE_90_electric_piano_ruby_Cmaj.wav",
+  "key": "C maj",
+  "bpm": 90,
+  "pack": "Resampled Cinematic Soul",
+  "pack_url": "https://splice.com/sounds/packs/splice-originals/so_resampled_cinematic_soul",
+  "sample_type": "loop",
+  "tags": [
+    "live sounds",
+    "cinematic",
+    "keys",
+    "piano",
+    "soul",
+    "electric",
+    "chords",
+    "electric piano",
+    "rnb",
+    "neo soul",
+    "70s"
+  ],
+  "instruments": [
+    "keys",
+    "piano",
+    "electric piano"
+  ],
+  "genres": [
+    "cinematic",
+    "soul",
+    "rnb",
+    "neo soul"
+  ],
+  "duration": "0:21",
+  "source_page": "https://splice.com/sounds/packs/splice-originals/so_resampled_cinematic_soul/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T02:33:47.646Z",
+  "audio_file": "SO_RE_90_electric_piano_ruby_Cmaj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 21.368145833333333,
+  "preview_duration_seconds": 21.368
+}

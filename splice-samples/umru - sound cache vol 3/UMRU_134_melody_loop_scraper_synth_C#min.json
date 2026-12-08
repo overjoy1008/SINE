@@ -1,0 +1,32 @@
+{
+  "sample": "UMRU_134_melody_loop_scraper_synth_C#min.wav",
+  "key": "C# min",
+  "bpm": 134,
+  "pack": "umru - sound cache vol 3",
+  "pack_url": "https://splice.com/sounds/packs/splice/umru-vol3-samplepack",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "vocals",
+    "melody",
+    "tonal",
+    "hyperpop"
+  ],
+  "instruments": [
+    "synth",
+    "vocals"
+  ],
+  "genres": [
+    "hyperpop"
+  ],
+  "duration": "0:14",
+  "source_page": "https://splice.com/sounds/packs/splice/umru-vol3-samplepack/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T11:43:30.502Z",
+  "audio_file": "UMRU_134_melody_loop_scraper_synth_C#min.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 14.367333333333333,
+  "preview_duration_seconds": 14.367
+}

@@ -1,0 +1,38 @@
+{
+  "sample": "KSHMR_90_hazy_reflections_full_Dmaj.wav",
+  "key": "D maj",
+  "bpm": 90,
+  "pack": "KSHMR Songstarters Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/kshmr-song-starters",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "drums",
+    "pads",
+    "vocals",
+    "hip hop",
+    "distorted",
+    "pop",
+    "layered",
+    "retro"
+  ],
+  "instruments": [
+    "synth",
+    "drums",
+    "vocals"
+  ],
+  "genres": [
+    "hip hop",
+    "pop"
+  ],
+  "duration": "0:21",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/kshmr-song-starters/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:20:43.818Z",
+  "audio_file": "KSHMR_90_hazy_reflections_full_Dmaj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 21.368145833333333,
+  "preview_duration_seconds": 21.368
+}

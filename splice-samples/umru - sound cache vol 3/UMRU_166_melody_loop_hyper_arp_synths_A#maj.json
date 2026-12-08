@@ -1,0 +1,32 @@
+{
+  "sample": "UMRU_166_melody_loop_hyper_arp_synths_A#maj.wav",
+  "key": "A# maj",
+  "bpm": 166,
+  "pack": "umru - sound cache vol 3",
+  "pack_url": "https://splice.com/sounds/packs/splice/umru-vol3-samplepack",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "arp",
+    "melody",
+    "tonal",
+    "hyperpop"
+  ],
+  "instruments": [
+    "synth",
+    "arp"
+  ],
+  "genres": [
+    "hyperpop"
+  ],
+  "duration": "0:23",
+  "source_page": "https://splice.com/sounds/packs/splice/umru-vol3-samplepack/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T11:48:51.812Z",
+  "audio_file": "UMRU_166_melody_loop_hyper_arp_synths_A#maj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 23.170604166666667,
+  "preview_duration_seconds": 23.171
+}

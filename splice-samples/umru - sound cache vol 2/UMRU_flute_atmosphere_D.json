@@ -1,0 +1,39 @@
+{
+  "sample": "UMRU_flute_atmosphere_D.wav",
+  "key": "D",
+  "bpm": null,
+  "pack": "umru - sound cache vol 2",
+  "pack_url": "https://splice.com/sounds/packs/splice/umru-sound-cache-vol-2",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "atmospheres",
+    "brass & woodwinds",
+    "flute",
+    "pop",
+    "future bass",
+    "trap edm",
+    "hyperpop"
+  ],
+  "instruments": [
+    "fx",
+    "brass & woodwinds",
+    "flute"
+  ],
+  "genres": [
+    "pop",
+    "future bass",
+    "trap edm",
+    "hyperpop"
+  ],
+  "duration": "0:13",
+  "source_page": "https://splice.com/sounds/packs/splice/umru-sound-cache-vol-2/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T00:59:21.379Z",
+  "audio_file": "UMRU_flute_atmosphere_D.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 12.930604166666667,
+  "preview_duration_seconds": 12.931
+}

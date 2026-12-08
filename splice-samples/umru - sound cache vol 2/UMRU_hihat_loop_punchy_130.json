@@ -1,0 +1,36 @@
+{
+  "sample": "UMRU_hihat_loop_punchy_130.wav",
+  "key": null,
+  "bpm": 130,
+  "pack": "umru - sound cache vol 2",
+  "pack_url": "https://splice.com/sounds/packs/splice/umru-sound-cache-vol-2",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "hats",
+    "pop",
+    "future bass",
+    "trap edm",
+    "hyperpop"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "pop",
+    "future bass",
+    "trap edm",
+    "hyperpop"
+  ],
+  "duration": "0:15",
+  "source_page": "https://splice.com/sounds/packs/splice/umru-sound-cache-vol-2/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T00:52:08.462Z",
+  "audio_file": "UMRU_hihat_loop_punchy_130.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 14.811416666666666,
+  "preview_duration_seconds": 14.811
+}

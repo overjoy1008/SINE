@@ -1,0 +1,35 @@
+{
+  "sample": "DS_HT_vocal_phrase_female_body_techno_love_dry_Amin.wav",
+  "key": "A min",
+  "bpm": null,
+  "pack": "Hard Techno",
+  "pack_url": "https://splice.com/sounds/packs/dropgun-samples/hard-techno-2",
+  "sample_type": "one-shot",
+  "tags": [
+    "vocals",
+    "techno",
+    "edm",
+    "female",
+    "dry",
+    "hard techno",
+    "phrases"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "techno",
+    "edm",
+    "hard techno"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/dropgun-samples/hard-techno-2/samples?page=15",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T12:43:11.412Z",
+  "audio_file": "DS_HT_vocal_phrase_female_body_techno_love_dry_Amin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.4367291666666666,
+  "preview_duration_seconds": 1.437
+}

@@ -1,0 +1,34 @@
+{
+  "sample": "DECAP_DTK11_161_percussion_loop_otto_shaker_dynamic.wav",
+  "key": null,
+  "bpm": 161,
+  "pack": "Drums That Knock 11",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "percussion",
+    "shakers",
+    "trap",
+    "pop"
+  ],
+  "instruments": [
+    "percussion",
+    "shakers"
+  ],
+  "genres": [
+    "hip hop",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:12",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:24:57.223Z",
+  "audio_file": "DECAP_DTK11_161_percussion_loop_otto_shaker_dynamic.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 11.9640625,
+  "preview_duration_seconds": 11.964
+}

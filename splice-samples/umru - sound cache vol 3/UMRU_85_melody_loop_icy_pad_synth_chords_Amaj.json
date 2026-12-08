@@ -1,0 +1,32 @@
+{
+  "sample": "UMRU_85_melody_loop_icy_pad_synth_chords_Amaj.wav",
+  "key": "A maj",
+  "bpm": 85,
+  "pack": "umru - sound cache vol 3",
+  "pack_url": "https://splice.com/sounds/packs/splice/umru-vol3-samplepack",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "pads",
+    "chords",
+    "melody",
+    "tonal",
+    "hyperpop"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "hyperpop"
+  ],
+  "duration": "0:23",
+  "source_page": "https://splice.com/sounds/packs/splice/umru-vol3-samplepack/samples?page=9",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T11:53:04.648Z",
+  "audio_file": "UMRU_85_melody_loop_icy_pad_synth_chords_Amaj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 22.622020833333334,
+  "preview_duration_seconds": 22.622
+}

@@ -1,0 +1,38 @@
+{
+  "sample": "SO_RE_90_guitar_azure_Fmin.wav",
+  "key": "F min",
+  "bpm": 90,
+  "pack": "Resampled Cinematic Soul",
+  "pack_url": "https://splice.com/sounds/packs/splice-originals/so_resampled_cinematic_soul",
+  "sample_type": "loop",
+  "tags": [
+    "live sounds",
+    "cinematic",
+    "guitar",
+    "soul",
+    "electric",
+    "chords",
+    "rnb",
+    "neo soul",
+    "70s"
+  ],
+  "instruments": [
+    "guitar"
+  ],
+  "genres": [
+    "cinematic",
+    "soul",
+    "rnb",
+    "neo soul"
+  ],
+  "duration": "0:21",
+  "source_page": "https://splice.com/sounds/packs/splice-originals/so_resampled_cinematic_soul/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T02:25:44.184Z",
+  "audio_file": "SO_RE_90_guitar_azure_Fmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 21.368145833333333,
+  "preview_duration_seconds": 21.368
+}
