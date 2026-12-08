@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="두 곡의 드럼 스템과 악기별 원샷 검색 후보를 비교하는 SINE 데모">
+  <title>SINE — Drum Search</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="logo-animation/sine-logo.mjs"></script>
+  <script defer src="tracks.js"></script>
+  <script defer src="preview-files.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="bar">
+    <sine-logo ink="white" background="transparent"></sine-logo>
+    <a class="github-link" href="https://github.com/overjoy1008/SINE" target="_blank" rel="noopener noreferrer" aria-label="SINE GitHub 저장소 열기" title="GitHub">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .75a11.25 11.25 0 0 0-3.558 21.922c.563.104.768-.244.768-.542 0-.267-.01-.975-.015-1.914-3.13.68-3.791-1.508-3.791-1.508-.512-1.3-1.25-1.646-1.25-1.646-1.022-.7.078-.686.078-.686 1.13.08 1.725 1.16 1.725 1.16 1.004 1.72 2.634 1.224 3.275.936.102-.727.393-1.224.715-1.506-2.499-.284-5.126-1.25-5.126-5.566 0-1.23.44-2.233 1.16-3.021-.117-.285-.503-1.43.11-2.98 0 0 .945-.302 3.094 1.154A10.79 10.79 0 0 1 12 6.175c.956.005 1.918.13 2.816.379 2.148-1.456 3.091-1.154 3.091-1.154.615 1.55.23 2.695.113 2.98.722.788 1.158 1.792 1.158 3.021 0 4.328-2.631 5.279-5.138 5.558.404.35.764 1.042.764 2.1 0 1.517-.014 2.741-.014 3.113 0 .3.203.651.774.54A11.252 11.252 0 0 0 12 .75Z"/></svg>
+    </a>
+  </header>
+  <main class="layout">
+    <aside class="left" aria-label="입력 및 악기">
+      <div class="upload-placeholder" aria-disabled="true" aria-label="Upload — 업로드 준비 중, 현재 이용 불가">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m-4 4 4-4 4 4M4 15v5h16v-5"/></svg>
+        <strong>Upload</strong>
+        <span>음원을 올려 샘플 찾기</span>
+        <span class="upload-status">Coming Soon... · 현재 이용 불가</span>
+      </div>
+      <section class="project-intro" aria-label="SINE 소개">
+        <h2>어떤 곡이든 괜찮습니다. 샘플을 찾아드립니다.</h2>
+        <p>레퍼런스 곡, Suno로 만든 초안, 원본 샘플을 잊어버린 작업물을 올려보세요. AI가 동일한/유사한 Splice 샘플을 찾아드립니다.</p>
+      </section>
+      <h1>Proof of Concept (2곡)</h1>
+      <nav id="songs" class="songs" aria-label="곡 선택"></nav>
+      <section class="transport" aria-labelledby="transport-heading">
+        <h2 id="transport-heading">Hybrid Demucs (악기 분리)</h2>
+        <div class="track" id="original-track">
+          <div class="track-title"><button class="round" id="original-play" type="button" aria-label="원곡 재생">▶</button><strong>원곡</strong><span id="original-time"></span></div>
+          <canvas id="original-wave" aria-hidden="true"></canvas>
+        </div>
+        <div class="track" id="drums-track">
+          <div class="track-title"><button class="round" id="drums-play" type="button" aria-label="드럼 추출 오디오 재생">▶</button><strong>드럼 추출 오디오</strong><span id="drums-time"></span></div>
+          <canvas id="drums-wave" aria-hidden="true"></canvas>
+        </div>
+        <audio id="reference" preload="metadata"></audio>
+      </section>
+    </aside>
+    <section class="right" aria-labelledby="results-heading">
+      <div class="results-top">
+        <div><h2 id="results-heading">Splice Samples</h2></div>
+        <p class="count" id="count"></p>
+      </div>
+      <section class="instrument" aria-labelledby="instrument-heading">
+        <h2 id="instrument-heading">악기</h2>
+        <div id="parts" class="parts"></div>
+      </section>
+      <p id="sample-state" class="sr-only" aria-live="polite"></p>
+      <audio id="sample" preload="none"></audio>
+      <div class="table-label" aria-hidden="true"><span>Rank</span><span>Pack</span><span></span><span>Filename</span><span>Waveform</span><span>Time</span><span>Key</span><span>BPM</span><span>Source</span></div>
+      <ol id="results" aria-label="상위 샘플"></ol>
+      <p class="footnote">위·아래 키로 후보 이동 · 왼쪽 키로 처음부터 다시 듣기. 행을 누르면 해당 샘플이 재생됩니다.</p>
+    </section>
+  </main>
+</body>
+</html>
