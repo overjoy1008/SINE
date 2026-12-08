@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SINE · 샘플 검색 리뷰</title>
+<style>
+:root{color-scheme:light;--paper:#f1f3ef;--surface:#fff;--ink:#17251e;--muted:#4d5c53;--line:#d9e1d9;--green:#176048;--mint:#bffbd9;--night:#14241d;--night-muted:#adbdaf;--actual:#a5efca;--found:#efc488}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Noto Sans CJK KR","Malgun Gothic",system-ui,sans-serif}
+button,audio{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #2b8b69;outline-offset:3px}
+main{width:min(1120px,calc(100% - 56px));margin:auto;padding:35px 0 52px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding-bottom:19px}
+.brand{font-size:1.2rem;letter-spacing:.13em;font-weight:800}.brand small{font-size:.79rem;letter-spacing:0;color:var(--muted);margin-left:9px;font-weight:500}
+.track-buttons,.part-buttons{display:flex;gap:7px;flex-wrap:wrap}
+.segment{border:1px solid var(--line);border-radius:9px;background:var(--surface);color:var(--ink);padding:7px 13px;font-size:.88rem;font-weight:600;min-height:39px}
+.segment[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}
+h1,h2,p{margin:0}h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.1;letter-spacing:-.065em;margin-bottom:8px}
+h2{font-size:1.12rem;letter-spacing:-.02em}.intro{padding:27px 0 21px;display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap}
+.meta,.hint{font-size:.88rem;color:var(--muted)}.hint{margin-top:5px}
+.timeline{background:var(--night);border-radius:18px;color:white;padding:20px 22px 13px}.timeline .heading{display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.legend{display:flex;align-items:center;gap:15px;color:var(--night-muted);font-size:.79rem}
+.legend span{display:flex;align-items:center;gap:6px}.square,.dot{display:inline-block;width:8px;height:8px;background:var(--actual)}.dot{border-radius:50%;background:var(--found)}
+canvas{display:block;width:100%;height:182px;cursor:crosshair}
+.record{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:8px;border-top:1px solid #32463c}
+.record p{font-size:.83rem;color:var(--night-muted)}audio{width:min(100%,345px);height:39px}
+.details{display:grid;grid-template-columns:1fr .92fr;gap:16px;margin-top:16px;align-items:start}
+.panel{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:17px 19px;min-width:0}
+.listen-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:13px}
+.listen-group{min-width:0}.listen-group p{font-size:.8rem;color:var(--green);font-weight:700;margin:0 0 5px}
+.listen-group button,.mix-button{display:block;width:100%;text-align:left;padding:7px 9px;border:1px solid var(--line);background:white;border-radius:8px;color:var(--ink);font-size:.86rem;margin-top:6px;min-height:38px}
+.listen-group button[aria-pressed=true],.mix-button[aria-pressed=true]{background:#def7e8;border-color:#98c8aa}
+.listen-group button:disabled{opacity:.48;cursor:default}
+.identity{padding-bottom:12px;margin-top:8px;border-bottom:1px solid var(--line);font-size:.89rem;color:var(--green);font-weight:700}
+.identity[data-match=no]{color:#874b0f}
+.metrics{font-size:.81rem;color:var(--muted);margin-top:9px}
+.results{margin-top:11px;list-style:none;padding:0;margin-bottom:0}.results li{display:grid;grid-template-columns:21px minmax(0,1fr) auto;gap:8px;align-items:baseline;padding:8px 0;border-top:1px solid var(--line);font-size:.81rem}
+.results code,.source-name{overflow-wrap:anywhere;font-family:ui-monospace,monospace}.source-name{font-size:.81rem;margin-top:5px}.score{font-variant-numeric:tabular-nums;color:var(--muted)}
+.proof{margin-top:12px;border-top:1px solid var(--line);padding-top:9px;font-size:.8rem;color:var(--muted)}.proof a{color:var(--green)}
+@media(max-width:690px){main{width:calc(100% - 28px);padding-top:19px}header{align-items:flex-start;flex-direction:column}.details{grid-template-columns:1fr}.timeline{padding:15px 13px 12px}.panel{padding:14px}.intro{padding-top:20px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="brand">SINE <small>샘플 검색 리뷰</small></div>
+  <nav class="track-buttons" id="tracks" aria-label="실험 선택"></nav>
+  <a href="../heads-up-review/index.html" class="segment">Heads Up 드럼 검색</a>
+</header>
+<section class="intro">
+  <div><h1 id="title"></h1><p class="meta" id="meta"></p></div>
+  <nav class="part-buttons" id="parts" aria-label="악기 선택"></nav>
+</section>
+<section class="timeline" aria-labelledby="timeline-title">
+  <div class="heading">
+    <h2 id="timeline-title">파형과 타격</h2>
+    <div class="legend"><span><i class="square"></i>실제 타격</span><span><i class="dot"></i>검색 타격</span></div>
+  </div>
+  <canvas id="wave" role="img" aria-label="원곡 파형과 실제 및 검색 타격 위치"></canvas>
+  <div class="record">
+    <p id="playing" aria-live="polite">원곡 믹스</p>
+    <audio id="player" controls preload="metadata" aria-label="선택한 소리 재생"></audio>
+  </div>
+</section>
+<div class="details">
+  <section class="panel" aria-labelledby="listen-title">
+    <h2 id="listen-title">소리 비교</h2>
+    <button class="mix-button" data-source="mix" type="button">원곡 믹스</button>
+    <div class="listen-grid">
+      <div class="listen-group">
+        <p>실제 사용</p>
+        <button data-source="truth" type="button">실제 파트만</button>
+        <button data-source="source" type="button">실제 원샷</button>
+      </div>
+      <div class="listen-group">
+        <p>검색 1위</p>
+        <button data-source="found" type="button">검색 타이밍으로 연주</button>
+        <button data-source="candidate" type="button">검색 1위 원샷</button>
+      </div>
+    </div>
+    <p class="hint">두 원샷은 같은 음량 정규화를 적용했습니다. 파트 연주는 각자의 타격 위치와 강도를 사용합니다.</p>
+  </section>
+  <section class="panel" aria-labelledby="result-title">
+    <h2 id="result-title">검색 결과 · Top 3</h2>
+    <p class="identity" id="identity"></p>
+    <p class="metrics">실제 사용 파일</p><p class="source-name" id="source-name"></p>
+    <ol class="results" id="results"></ol>
+    <p class="metrics" id="timing"></p>
+    <p class="proof" id="proof"></p>
+  </section>
+</div>
+</main>
+<script id="data" type="application/json">__SINE_TRACKS__</script>
+<script>
+"use strict";
+const tracks = JSON.parse(document.getElementById("data").textContent);
+const $ = id => document.getElementById(id);
+const canvas = $("wave");
+const player = $("player");
+const context = canvas.getContext("2d");
+const sourceNames = {
+  mix: "원곡 믹스", truth: "실제 파트만", source: "실제 원샷",
+  found: "검색 타이밍으로 연주", candidate: "검색 1위 원샷"
+};
+let track = tracks[0];
+let part = Object.keys(track.parts)[0];
+let source = "mix";
+let changeSource = 0;
+const partNames = {Kick:"킥", Snare:"스네어", Clap:"클랩", "Hi-hat":"하이햇"};
+
+function renderButtons(container, choices, selected, onClick) {
+  container.replaceChildren(...choices.map(([value, label]) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "segment";
+    button.textContent = label;
+    button.setAttribute("aria-pressed", String(value === selected));
+    button.addEventListener("click", () => onClick(value));
+    return button;
+  }));
+}
+function isFullSong(kind) {
+  return kind !== "source" && kind !== "candidate";
+}
+function setAudio(next, play, keepPosition) {
+  const when = keepPosition && isFullSong(source) && isFullSong(next) ? player.currentTime : 0;
+  const file = next === "mix" ? "mix.wav" : part.toLowerCase() + "-" + next + ".wav";
+  const path = track.key + "/" + file;
+  const token = ++changeSource;
+  source = next;
+  if (player.getAttribute("src") !== path) {
+    player.src = path;
+    if (when > 0) {
+      player.addEventListener("loadedmetadata", () => {
+        if (token === changeSource) player.currentTime = Math.min(when, player.duration);
+      }, {once:true});
+    }
+  }
+  document.querySelectorAll("[data-source]").forEach(button => {
+    button.setAttribute("aria-pressed", String(button.dataset.source === source));
+  });
+  $("playing").textContent = source === "mix" ? sourceNames[source] : partNames[part] + " · " + sourceNames[source];
+  if (play) player.play().catch(error => {
+    if (token === changeSource && error.name !== "AbortError") $("playing").textContent = "재생할 수 없습니다. 오디오 파일 경로를 확인하세요.";
+  });
+  draw();
+}
+function render() {
+  const row = track.parts[part];
+  $("title").textContent = track.label;
+  $("meta").textContent = track.bpm + " BPM · " + track.duration_s.toFixed(2) + "초 · 시드 " + track.seed;
+  renderButtons($("tracks"), tracks.map(x => [x.key, x.label]), track.key, key => {
+    const next = tracks.find(item => item.key === key);
+    if (track === next) return;
+    track = next;
+    if (!track.parts[part]) part = Object.keys(track.parts)[0];
+    render();
+    setAudio("mix", false, false);
+    $("tracks").querySelector('[aria-pressed="true"]').focus();
+  });
+  renderButtons($("parts"), Object.keys(track.parts).map(key => [key, partNames[key]]), part, key => {
+    if (part === key) return;
+    part = key;
+    const playing = !player.paused;
+    const next = track.parts[key].top.length || !["found", "candidate"].includes(source) ? source : "mix";
+    render();
+    setAudio(next, playing, true);
+    $("parts").querySelector('[aria-pressed="true"]').focus();
+  });
+  const checked = Boolean(row.same_bytes);
+  $("identity").dataset.match = checked ? "yes" : "no";
+  $("identity").textContent = checked ? "원본과 1위 파일의 SHA-256 일치" :
+    (track.key === "excluded" ? "원본 제외 · 대체 후보" : "원본과 1위 파일이 다름");
+  $("source-name").textContent = row.filename;
+  $("results").replaceChildren(...row.top.map(candidate => {
+    const li = document.createElement("li");
+    const rank = document.createElement("span");
+    const filename = document.createElement("code");
+    const score = document.createElement("span");
+    rank.textContent = candidate.rank + ".";
+    filename.textContent = candidate.filename;
+    score.className = "score";
+    score.textContent = candidate.score.toFixed(3);
+    li.append(rank, filename, score);
+    return li;
+  }));
+  const timing = row.timing;
+  const rank = row.rank ? "정답 " + row.rank + " / " + row.candidates + "위" : "후보 " + row.candidates + "개";
+  $("timing").textContent = rank + " · 타격 일치 " + timing.matched + "/" + timing.expected +
+    " · 검색 " + timing.detected + "회 · 거리 점수는 낮을수록 유사";
+  const proof = $("proof");
+  proof.replaceChildren();
+  const link = document.createElement("a");
+  link.href = track.key + "/identity-check.json";
+  link.textContent = "파일 해시와 재합성 기록";
+  if (track.proof) proof.append("1위 샘플로 믹스 재합성 · 최대 " + track.proof.max_lsb + " PCM 단계 차이 · ");
+  proof.append(link);
+  for (const kind of ["found", "candidate"]) document.querySelector('[data-source="' + kind + '"]').disabled = !row.top.length;
+  draw();
+}
+function draw() {
+  const box = canvas.getBoundingClientRect();
+  if (!box.width) return;
+  const scale = window.devicePixelRatio || 1;
+  canvas.width = Math.round(box.width * scale);
+  canvas.height = Math.round(box.height * scale);
+  context.setTransform(scale, 0, 0, scale, 0, 0);
+  const width = box.width;
+  const height = box.height;
+  const inset = 7;
+  const chartWidth = width - 2 * inset;
+  const plotX = time => inset + chartWidth * time / track.duration_s;
+  const row = track.parts[part];
+  const colors = getComputedStyle(document.documentElement);
+  const middle = 65;
+  const foundY = 138;
+  context.font = "11px system-ui";
+  context.textBaseline = "bottom";
+  for (let t = 0; t <= track.duration_s; t += width >= 550 ? 2 : 4) {
+    const x = plotX(t);
+    context.fillStyle = "#32463c";
+    context.fillRect(x, 9, 1, height - 31);
+    context.fillStyle = colors.getPropertyValue("--night-muted");
+    context.fillText(t + "초", x, height - 5);
+  }
+  const step = chartWidth / track.peaks.length;
+  context.fillStyle = "#6b8e7a";
+  track.peaks.forEach((peak, i) => {
+    const radius = Math.max(0.5, peak * 54);
+    context.fillRect(inset + i * step, middle - radius, Math.max(0.8, step * 0.78), radius * 2);
+  });
+  context.fillStyle = colors.getPropertyValue("--actual");
+  row.actual.forEach(t => context.fillRect(plotX(t) - 2, 116, 4, 9));
+  context.fillStyle = colors.getPropertyValue("--found");
+  row.found.forEach(t => {
+    context.beginPath();
+    context.arc(plotX(t), foundY, 2.3, 0, Math.PI * 2);
+    context.fill();
+  });
+  if (isFullSong(source)) {
+    const pos = plotX(player.currentTime);
+    context.fillStyle = "#fff";
+    context.fillRect(pos, 9, 1, height - 31);
+  }
+}
+document.querySelectorAll("[data-source]").forEach(button => {
+  button.addEventListener("click", () => setAudio(button.dataset.source, true, true));
+});
+canvas.addEventListener("click", event => {
+  const width = canvas.getBoundingClientRect().width;
+  const time = track.duration_s * Math.max(0, Math.min(1, (event.offsetX - 7) / (width - 14)));
+  if (!isFullSong(source)) setAudio("mix", false, false);
+  if (player.readyState > 0) player.currentTime = time;
+  else player.addEventListener("loadedmetadata", () => player.currentTime = time, {once:true});
+});
+player.addEventListener("timeupdate", draw);
+new ResizeObserver(draw).observe(canvas);
+render();
+setAudio("mix", false, false);
+</script>
+</body>
+</html>
