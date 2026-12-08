@@ -1,0 +1,33 @@
+{
+  "sample": "DECAP_DTK11_siren_descend.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Drums That Knock 11",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "hip hop",
+    "siren",
+    "trap",
+    "pop"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "hip hop",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11/samples?page=13",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:35:28.683Z",
+  "audio_file": "DECAP_DTK11_siren_descend.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 6.24325,
+  "preview_duration_seconds": 6.243
+}

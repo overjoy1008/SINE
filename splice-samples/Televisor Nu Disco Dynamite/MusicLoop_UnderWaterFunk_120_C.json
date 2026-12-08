@@ -1,0 +1,36 @@
+{
+  "sample": "MusicLoop_UnderWaterFunk_120_C.wav",
+  "key": "C",
+  "bpm": 120,
+  "pack": "Televisor Nu Disco Dynamite",
+  "pack_url": "https://splice.com/sounds/packs/black-octopus/black-octopus-sound-televisor-nu-disco-dynamite",
+  "sample_type": "loop",
+  "tags": [
+    "music",
+    "house",
+    "disco",
+    "pop",
+    "nu disco",
+    "indie dance",
+    "french house"
+  ],
+  "instruments": [],
+  "genres": [
+    "house",
+    "disco",
+    "pop",
+    "nu disco",
+    "indie dance",
+    "french house"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/black-octopus/black-octopus-sound-televisor-nu-disco-dynamite/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T10:15:33.374Z",
+  "audio_file": "MusicLoop_UnderWaterFunk_120_C.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 8.045708333333334,
+  "preview_duration_seconds": 8.046
+}

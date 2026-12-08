@@ -1,0 +1,37 @@
+{
+  "sample": "UMRU_vocal_popular_01.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "umru - sound cache vol 2",
+  "pack_url": "https://splice.com/sounds/packs/splice/umru-sound-cache-vol-2",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "vocals",
+    "pop",
+    "future bass",
+    "pitched",
+    "trap edm",
+    "hyperpop"
+  ],
+  "instruments": [
+    "fx",
+    "vocals"
+  ],
+  "genres": [
+    "pop",
+    "future bass",
+    "trap edm",
+    "hyperpop"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/splice/umru-sound-cache-vol-2/samples?page=12",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:01:04.570Z",
+  "audio_file": "UMRU_vocal_popular_01.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.5412083333333333,
+  "preview_duration_seconds": 1.541
+}

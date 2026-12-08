@@ -1,0 +1,28 @@
+{
+  "sample": "MIXREADY_percussion_clank_experimental_silhouette.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Power Tools Presents - MixReady",
+  "pack_url": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready",
+  "sample_type": "one-shot",
+  "tags": [
+    "percussion",
+    "pop"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T11:00:35.505Z",
+  "audio_file": "MIXREADY_percussion_clank_experimental_silhouette.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.996729166666667,
+  "preview_duration_seconds": 3.997
+}

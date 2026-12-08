@@ -1,0 +1,40 @@
+{
+  "sample": "SO_RE_shaker_ochre.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Resampled Cinematic Soul",
+  "pack_url": "https://splice.com/sounds/packs/splice-originals/so_resampled_cinematic_soul",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "live sounds",
+    "cinematic",
+    "soul",
+    "percussion",
+    "shakers",
+    "rnb",
+    "neo soul",
+    "70s"
+  ],
+  "instruments": [
+    "drums",
+    "percussion",
+    "shakers"
+  ],
+  "genres": [
+    "cinematic",
+    "soul",
+    "rnb",
+    "neo soul"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/splice-originals/so_resampled_cinematic_soul/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T02:21:15.764Z",
+  "audio_file": "SO_RE_shaker_ochre.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.4440625,
+  "preview_duration_seconds": 0.444
+}

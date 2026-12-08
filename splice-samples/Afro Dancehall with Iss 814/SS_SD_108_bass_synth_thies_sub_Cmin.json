@@ -1,0 +1,36 @@
+{
+  "sample": "SS_SD_108_bass_synth_thies_sub_Cmin.wav",
+  "key": "C min",
+  "bpm": 108,
+  "pack": "Afro Dancehall with Iss 814",
+  "pack_url": "https://splice.com/sounds/packs/splice-sessions/ss_afro_dancehall_iss814",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "bass",
+    "sub",
+    "dancehall",
+    "african",
+    "afropop & afrobeats"
+  ],
+  "instruments": [
+    "synth",
+    "bass",
+    "sub"
+  ],
+  "genres": [
+    "dancehall",
+    "african",
+    "afropop & afrobeats"
+  ],
+  "duration": "0:18",
+  "source_page": "https://splice.com/sounds/packs/splice-sessions/ss_afro_dancehall_iss814/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T10:01:48.533Z",
+  "audio_file": "SS_SD_108_bass_synth_thies_sub_Cmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 17.8155,
+  "preview_duration_seconds": 17.816
+}

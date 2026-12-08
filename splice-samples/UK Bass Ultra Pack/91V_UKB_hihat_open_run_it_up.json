@@ -1,0 +1,37 @@
+{
+  "sample": "91V_UKB_hihat_open_run_it_up.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "UK Bass Ultra Pack",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "hats",
+    "open",
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T11:17:53.383Z",
+  "audio_file": "91V_UKB_hihat_open_run_it_up.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.23508333333333334,
+  "preview_duration_seconds": 0.235
+}

@@ -1,0 +1,36 @@
+{
+  "sample": "DS_HT_160_vocal_hook_female_papi_bridge_dry_Bbmin.wav",
+  "key": "A# min",
+  "bpm": 160,
+  "pack": "Hard Techno",
+  "pack_url": "https://splice.com/sounds/packs/dropgun-samples/hard-techno-2",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "techno",
+    "edm",
+    "female",
+    "dry",
+    "hard techno",
+    "hooks",
+    "bridge"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "techno",
+    "edm",
+    "hard techno"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/dropgun-samples/hard-techno-2/samples?page=17",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T12:45:43.384Z",
+  "audio_file": "DS_HT_160_vocal_hook_female_papi_bridge_dry_Bbmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 6.034270833333333,
+  "preview_duration_seconds": 6.034
+}

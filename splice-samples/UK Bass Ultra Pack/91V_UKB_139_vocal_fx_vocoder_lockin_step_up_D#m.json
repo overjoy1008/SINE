@@ -1,0 +1,40 @@
+{
+  "sample": "91V_UKB_139_vocal_fx_vocoder_lockin_step_up_D#m.wav",
+  "key": "D# min",
+  "bpm": 139,
+  "pack": "UK Bass Ultra Pack",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack",
+  "sample_type": "loop",
+  "tags": [
+    "fx",
+    "vocals",
+    "synth",
+    "vocoder",
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "instruments": [
+    "fx",
+    "vocals",
+    "synth",
+    "vocoder"
+  ],
+  "genres": [
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack/samples?page=9",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T11:29:01.042Z",
+  "audio_file": "91V_UKB_139_vocal_fx_vocoder_lockin_step_up_D#m.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.500395833333333,
+  "preview_duration_seconds": 3.5
+}

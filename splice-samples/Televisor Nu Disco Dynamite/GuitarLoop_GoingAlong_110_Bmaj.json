@@ -1,0 +1,40 @@
+{
+  "sample": "GuitarLoop_GoingAlong_110_Bmaj.wav",
+  "key": "B maj",
+  "bpm": 110,
+  "pack": "Televisor Nu Disco Dynamite",
+  "pack_url": "https://splice.com/sounds/packs/black-octopus/black-octopus-sound-televisor-nu-disco-dynamite",
+  "sample_type": "loop",
+  "tags": [
+    "live sounds",
+    "house",
+    "guitar",
+    "electric",
+    "disco",
+    "pop",
+    "nu disco",
+    "indie dance",
+    "french house"
+  ],
+  "instruments": [
+    "guitar"
+  ],
+  "genres": [
+    "house",
+    "disco",
+    "pop",
+    "nu disco",
+    "indie dance",
+    "french house"
+  ],
+  "duration": "0:09",
+  "source_page": "https://splice.com/sounds/packs/black-octopus/black-octopus-sound-televisor-nu-disco-dynamite/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T10:25:03.319Z",
+  "audio_file": "GuitarLoop_GoingAlong_110_Bmaj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 8.777125,
+  "preview_duration_seconds": 8.777
+}

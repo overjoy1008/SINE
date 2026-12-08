@@ -1,0 +1,33 @@
+{
+  "sample": "91V_TB_snap_natural.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "The Baddest - RnB Flips",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/the-baddest-rnb-flips",
+  "sample_type": "one-shot",
+  "tags": [
+    "percussion",
+    "snaps",
+    "trap",
+    "rnb",
+    "drill"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "trap",
+    "rnb",
+    "drill"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/91vocals/the-baddest-rnb-flips/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:56:53.090Z",
+  "audio_file": "91V_TB_snap_natural.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.36570833333333336,
+  "preview_duration_seconds": 0.366
+}

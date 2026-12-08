@@ -1,0 +1,36 @@
+{
+  "sample": "UMRU_flute_topbass_lo_C.wav",
+  "key": "C",
+  "bpm": null,
+  "pack": "umru - sound cache vol 2",
+  "pack_url": "https://splice.com/sounds/packs/splice/umru-sound-cache-vol-2",
+  "sample_type": "one-shot",
+  "tags": [
+    "brass & woodwinds",
+    "flute",
+    "pop",
+    "future bass",
+    "trap edm",
+    "hyperpop"
+  ],
+  "instruments": [
+    "brass & woodwinds",
+    "flute"
+  ],
+  "genres": [
+    "pop",
+    "future bass",
+    "trap edm",
+    "hyperpop"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/splice/umru-sound-cache-vol-2/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T00:59:13.157Z",
+  "audio_file": "UMRU_flute_topbass_lo_C.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 5.407333333333334,
+  "preview_duration_seconds": 5.407
+}

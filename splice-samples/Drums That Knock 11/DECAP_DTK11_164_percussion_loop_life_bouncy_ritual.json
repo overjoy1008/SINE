@@ -1,0 +1,32 @@
+{
+  "sample": "DECAP_DTK11_164_percussion_loop_life_bouncy_ritual.wav",
+  "key": null,
+  "bpm": 164,
+  "pack": "Drums That Knock 11",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "hip hop",
+    "trap",
+    "pop"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "hip hop",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:12",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:22:45.992Z",
+  "audio_file": "DECAP_DTK11_164_percussion_loop_life_bouncy_ritual.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 11.755083333333333,
+  "preview_duration_seconds": 11.755
+}

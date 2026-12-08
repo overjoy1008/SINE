@@ -1,0 +1,27 @@
+{
+  "sample": "MIXREADY_85_drums_rhythmbox_seven_tees_stripped.wav",
+  "key": null,
+  "bpm": 85,
+  "pack": "Power Tools Presents - MixReady",
+  "pack_url": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready",
+  "sample_type": "loop",
+  "tags": [
+    "pop",
+    "stripped",
+    "drum machine"
+  ],
+  "instruments": [],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:11",
+  "source_page": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready/samples?page=9",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T11:03:56.549Z",
+  "audio_file": "MIXREADY_85_drums_rhythmbox_seven_tees_stripped.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 11.337125,
+  "preview_duration_seconds": 11.337
+}

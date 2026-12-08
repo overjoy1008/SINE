@@ -1,0 +1,31 @@
+{
+  "sample": "LSL_140_hihat_loop_strict_fours.wav",
+  "key": null,
+  "bpm": 140,
+  "pack": "Latin Stacks: Live & Resampled",
+  "pack_url": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "hats",
+    "live sounds",
+    "latin american"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "latin american"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T12:02:52.792Z",
+  "audio_file": "LSL_140_hihat_loop_strict_fours.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 6.8963125,
+  "preview_duration_seconds": 6.896
+}

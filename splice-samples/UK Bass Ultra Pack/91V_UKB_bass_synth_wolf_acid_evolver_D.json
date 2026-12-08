@@ -1,0 +1,36 @@
+{
+  "sample": "91V_UKB_bass_synth_wolf_acid_evolver_D.wav",
+  "key": "D",
+  "bpm": null,
+  "pack": "UK Bass Ultra Pack",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "bass",
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack/samples?page=9",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T11:28:40.409Z",
+  "audio_file": "91V_UKB_bass_synth_wolf_acid_evolver_D.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 5.7469375,
+  "preview_duration_seconds": 5.747
+}

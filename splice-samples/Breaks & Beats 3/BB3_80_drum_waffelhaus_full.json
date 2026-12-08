@@ -1,0 +1,37 @@
+{
+  "sample": "BB3_80_drum_waffelhaus_full.wav",
+  "key": null,
+  "bpm": 80,
+  "pack": "Breaks & Beats 3",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/breaks-and-beats-3",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "breaks",
+    "hip hop",
+    "grooves",
+    "chillout",
+    "lo-fi hip hop",
+    "future soul"
+  ],
+  "instruments": [
+    "drums",
+    "breaks"
+  ],
+  "genres": [
+    "hip hop",
+    "chillout",
+    "lo-fi hip hop",
+    "future soul"
+  ],
+  "duration": "0:12",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/breaks-and-beats-3/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T00:37:46.876Z",
+  "audio_file": "BB3_80_drum_waffelhaus_full.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 12.0424375,
+  "preview_duration_seconds": 12.042
+}

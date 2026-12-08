@@ -1,0 +1,38 @@
+{
+  "sample": "MO_HA_808_flash_D.wav",
+  "key": "D",
+  "bpm": null,
+  "pack": "Ocean of Dreams MEGAMIX, a hallow moment",
+  "pack_url": "https://splice.com/sounds/packs/moment/ocean-of-dreams-megamix-a-hallow-moment",
+  "sample_type": "one-shot",
+  "tags": [
+    "bass",
+    "edm",
+    "808",
+    "trap",
+    "future bass",
+    "bass music",
+    "hyperpop"
+  ],
+  "instruments": [
+    "bass",
+    "808"
+  ],
+  "genres": [
+    "edm",
+    "trap",
+    "future bass",
+    "bass music",
+    "hyperpop"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/moment/ocean-of-dreams-megamix-a-hallow-moment/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T12:58:20.629Z",
+  "audio_file": "MO_HA_808_flash_D.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.7501875,
+  "preview_duration_seconds": 1.75
+}

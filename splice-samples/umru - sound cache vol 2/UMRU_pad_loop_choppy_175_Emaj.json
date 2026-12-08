@@ -1,0 +1,36 @@
+{
+  "sample": "UMRU_pad_loop_choppy_175_Emaj.wav",
+  "key": "E maj",
+  "bpm": 175,
+  "pack": "umru - sound cache vol 2",
+  "pack_url": "https://splice.com/sounds/packs/splice/umru-sound-cache-vol-2",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "pads",
+    "chords",
+    "pop",
+    "future bass",
+    "trap edm",
+    "hyperpop"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "pop",
+    "future bass",
+    "trap edm",
+    "hyperpop"
+  ],
+  "duration": "0:11",
+  "source_page": "https://splice.com/sounds/packs/splice/umru-sound-cache-vol-2/samples?page=11",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:00:51.641Z",
+  "audio_file": "UMRU_pad_loop_choppy_175_Emaj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 10.997541666666667,
+  "preview_duration_seconds": 10.998
+}

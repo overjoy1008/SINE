@@ -1,0 +1,32 @@
+{
+  "sample": "UMRU_143_drum_loop_potent_full.wav",
+  "key": null,
+  "bpm": 143,
+  "pack": "umru - sound cache vol 3",
+  "pack_url": "https://splice.com/sounds/packs/splice/umru-vol3-samplepack",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "drums",
+    "kicks",
+    "hyperpop"
+  ],
+  "instruments": [
+    "synth",
+    "drums",
+    "kicks"
+  ],
+  "genres": [
+    "hyperpop"
+  ],
+  "duration": "0:13",
+  "source_page": "https://splice.com/sounds/packs/splice/umru-vol3-samplepack/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T11:44:58.951Z",
+  "audio_file": "UMRU_143_drum_loop_potent_full.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 13.453041666666667,
+  "preview_duration_seconds": 13.453
+}

@@ -1,0 +1,36 @@
+{
+  "sample": "LYRE_vocal_oneshot_impact_wah_pitched_yell_hype_vocal_C.wav",
+  "key": "C",
+  "bpm": null,
+  "pack": "LYRE's Perfect Pop: K-Pop Edition",
+  "pack_url": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "vocals",
+    "impacts",
+    "pop",
+    "wah",
+    "k-pop",
+    "hyperpop"
+  ],
+  "instruments": [
+    "fx",
+    "vocals"
+  ],
+  "genres": [
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T12:03:54.446Z",
+  "audio_file": "LYRE_vocal_oneshot_impact_wah_pitched_yell_hype_vocal_C.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.5526458333333335,
+  "preview_duration_seconds": 3.553
+}

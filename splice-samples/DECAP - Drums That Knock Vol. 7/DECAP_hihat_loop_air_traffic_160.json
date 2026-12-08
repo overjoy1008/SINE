@@ -1,0 +1,32 @@
+{
+  "sample": "DECAP_hihat_loop_air_traffic_160.wav",
+  "key": null,
+  "bpm": 160,
+  "pack": "DECAP - Drums That Knock Vol. 7",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-7",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "hats",
+    "hip hop",
+    "trap"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:12",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-7/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T14:21:13.481Z",
+  "audio_file": "DECAP_hihat_loop_air_traffic_160.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 12.0424375,
+  "preview_duration_seconds": 12.042
+}

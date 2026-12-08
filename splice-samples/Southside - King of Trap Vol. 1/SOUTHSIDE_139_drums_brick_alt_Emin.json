@@ -1,0 +1,29 @@
+{
+  "sample": "SOUTHSIDE_139_drums_brick_alt_Emin.wav",
+  "key": "E min",
+  "bpm": 139,
+  "pack": "Southside - King of Trap Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/splice/southside-king-of-trap-vol-1",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "grooves",
+    "trap"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "trap"
+  ],
+  "duration": "0:14",
+  "source_page": "https://splice.com/sounds/packs/splice/southside-king-of-trap-vol-1/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T13:01:03.641Z",
+  "audio_file": "SOUTHSIDE_139_drums_brick_alt_Emin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 13.844895833333334,
+  "preview_duration_seconds": 13.845
+}

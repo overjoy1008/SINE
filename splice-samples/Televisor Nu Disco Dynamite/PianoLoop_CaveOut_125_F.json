@@ -1,0 +1,41 @@
+{
+  "sample": "PianoLoop_CaveOut_125_F.wav",
+  "key": "F",
+  "bpm": 125,
+  "pack": "Televisor Nu Disco Dynamite",
+  "pack_url": "https://splice.com/sounds/packs/black-octopus/black-octopus-sound-televisor-nu-disco-dynamite",
+  "sample_type": "loop",
+  "tags": [
+    "live sounds",
+    "house",
+    "keys",
+    "piano",
+    "disco",
+    "pop",
+    "nu disco",
+    "indie dance",
+    "french house"
+  ],
+  "instruments": [
+    "keys",
+    "piano"
+  ],
+  "genres": [
+    "house",
+    "disco",
+    "pop",
+    "nu disco",
+    "indie dance",
+    "french house"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/black-octopus/black-octopus-sound-televisor-nu-disco-dynamite/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T10:20:43.623Z",
+  "audio_file": "PianoLoop_CaveOut_125_F.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 7.706104166666667,
+  "preview_duration_seconds": 7.706
+}

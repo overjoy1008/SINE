@@ -1,0 +1,41 @@
+{
+  "sample": "electric_pianoLoop_SmoothTwiddle_120_F#.wav",
+  "key": "F#",
+  "bpm": 120,
+  "pack": "Televisor Nu Disco Dynamite",
+  "pack_url": "https://splice.com/sounds/packs/black-octopus/black-octopus-sound-televisor-nu-disco-dynamite",
+  "sample_type": "loop",
+  "tags": [
+    "live sounds",
+    "house",
+    "keys",
+    "electric piano",
+    "disco",
+    "pop",
+    "nu disco",
+    "indie dance",
+    "french house"
+  ],
+  "instruments": [
+    "keys",
+    "electric piano"
+  ],
+  "genres": [
+    "house",
+    "disco",
+    "pop",
+    "nu disco",
+    "indie dance",
+    "french house"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/black-octopus/black-octopus-sound-televisor-nu-disco-dynamite/samples?page=12",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T10:27:26.186Z",
+  "audio_file": "electric_pianoLoop_SmoothTwiddle_120_F#.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 8.045708333333334,
+  "preview_duration_seconds": 8.046
+}

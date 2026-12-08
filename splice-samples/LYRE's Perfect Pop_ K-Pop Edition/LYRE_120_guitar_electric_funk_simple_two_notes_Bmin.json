@@ -1,0 +1,34 @@
+{
+  "sample": "LYRE_120_guitar_electric_funk_simple_two_notes_Bmin.wav",
+  "key": "B min",
+  "bpm": 120,
+  "pack": "LYRE's Perfect Pop: K-Pop Edition",
+  "pack_url": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition",
+  "sample_type": "loop",
+  "tags": [
+    "pop",
+    "guitar",
+    "electric guitar",
+    "k-pop",
+    "hyperpop"
+  ],
+  "instruments": [
+    "guitar",
+    "electric guitar"
+  ],
+  "genres": [
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T11:57:51.595Z",
+  "audio_file": "LYRE_120_guitar_electric_funk_simple_two_notes_Bmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 8.045708333333334,
+  "preview_duration_seconds": 8.046
+}

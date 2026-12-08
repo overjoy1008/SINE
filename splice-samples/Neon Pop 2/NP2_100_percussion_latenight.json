@@ -1,0 +1,33 @@
+{
+  "sample": "NP2_100_percussion_latenight.wav",
+  "key": null,
+  "bpm": 100,
+  "pack": "Neon Pop 2",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/neon-pop-2",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "tops",
+    "pop",
+    "synthwave",
+    "synth-pop"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "pop",
+    "synthwave",
+    "synth-pop"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/neon-pop-2/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T13:09:57.735Z",
+  "audio_file": "NP2_100_percussion_latenight.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.832645833333333,
+  "preview_duration_seconds": 4.833
+}

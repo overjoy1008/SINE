@@ -1,0 +1,34 @@
+{
+  "sample": "91V_TB_95_vocal_hook_hard_to_let_go_dry_D#m.wav",
+  "key": "D# min",
+  "bpm": 95,
+  "pack": "The Baddest - RnB Flips",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/the-baddest-rnb-flips",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "trap",
+    "dry",
+    "rnb",
+    "hooks",
+    "drill"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "trap",
+    "rnb",
+    "drill"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/packs/91vocals/the-baddest-rnb-flips/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T02:10:21.122Z",
+  "audio_file": "91V_TB_95_vocal_hook_hard_to_let_go_dry_D#m.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 10.1355,
+  "preview_duration_seconds": 10.136
+}

@@ -1,0 +1,34 @@
+{
+  "sample": "LYRE_125_vocal_hook_ah_run_group_wet_Cmin.wav",
+  "key": "C min",
+  "bpm": 125,
+  "pack": "LYRE's Perfect Pop: K-Pop Edition",
+  "pack_url": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "wet",
+    "pop",
+    "hooks",
+    "k-pop",
+    "hyperpop"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "duration": "0:15",
+  "source_page": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T12:04:14.874Z",
+  "audio_file": "LYRE_125_vocal_hook_ah_run_group_wet_Cmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 15.412229166666666,
+  "preview_duration_seconds": 15.412
+}

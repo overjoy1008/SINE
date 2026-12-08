@@ -1,0 +1,41 @@
+{
+  "sample": "st2_percussion_one_shot_high_sharp_shimmer.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Soulful Trap 2",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/sm223-soulful-trap-2",
+  "sample_type": "one-shot",
+  "tags": [
+    "percussion",
+    "hip hop",
+    "soul",
+    "drums",
+    "cymbals",
+    "high",
+    "trap",
+    "rnb",
+    "neo soul"
+  ],
+  "instruments": [
+    "percussion",
+    "drums",
+    "cymbals"
+  ],
+  "genres": [
+    "hip hop",
+    "soul",
+    "trap",
+    "rnb",
+    "neo soul"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/sm223-soulful-trap-2/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T03:16:16.297Z",
+  "audio_file": "st2_percussion_one_shot_high_sharp_shimmer.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.33958333333333335,
+  "preview_duration_seconds": 0.34
+}

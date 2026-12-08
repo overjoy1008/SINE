@@ -1,0 +1,42 @@
+{
+  "sample": "st2_percussion_one_shot_high_synthetic_crackle.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Soulful Trap 2",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/sm223-soulful-trap-2",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "percussion",
+    "fx",
+    "hip hop",
+    "soul",
+    "vinyl",
+    "high",
+    "trap",
+    "rnb",
+    "neo soul"
+  ],
+  "instruments": [
+    "synth",
+    "percussion",
+    "fx"
+  ],
+  "genres": [
+    "hip hop",
+    "soul",
+    "trap",
+    "rnb",
+    "neo soul"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/sm223-soulful-trap-2/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T03:22:43.627Z",
+  "audio_file": "st2_percussion_one_shot_high_synthetic_crackle.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.4889791666666667,
+  "preview_duration_seconds": 1.489
+}

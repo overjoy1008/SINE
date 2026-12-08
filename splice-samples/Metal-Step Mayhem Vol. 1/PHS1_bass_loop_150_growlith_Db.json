@@ -1,0 +1,32 @@
+{
+  "sample": "PHS1_bass_loop_150_growlith_Db.wav",
+  "key": "C#",
+  "bpm": 150,
+  "pack": "Metal-Step Mayhem Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/metal-step-mayhem",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "bass",
+    "heavy metal",
+    "tearout dubstep"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "heavy metal",
+    "tearout dubstep"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/disciple-samples/metal-step-mayhem/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T12:45:21.505Z",
+  "audio_file": "PHS1_bass_loop_150_growlith_Db.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.6457083333333333,
+  "preview_duration_seconds": 1.646
+}

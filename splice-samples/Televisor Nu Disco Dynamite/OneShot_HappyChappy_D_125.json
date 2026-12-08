@@ -1,0 +1,36 @@
+{
+  "sample": "OneShot_HappyChappy_D_125.wav",
+  "key": "D",
+  "bpm": 125,
+  "pack": "Televisor Nu Disco Dynamite",
+  "pack_url": "https://splice.com/sounds/packs/black-octopus/black-octopus-sound-televisor-nu-disco-dynamite",
+  "sample_type": "one-shot",
+  "tags": [
+    "music",
+    "house",
+    "disco",
+    "pop",
+    "nu disco",
+    "indie dance",
+    "french house"
+  ],
+  "instruments": [],
+  "genres": [
+    "house",
+    "disco",
+    "pop",
+    "nu disco",
+    "indie dance",
+    "french house"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/black-octopus/black-octopus-sound-televisor-nu-disco-dynamite/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T10:14:42.045Z",
+  "audio_file": "OneShot_HappyChappy_D_125.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.037541666666667,
+  "preview_duration_seconds": 2.038
+}

@@ -1,0 +1,36 @@
+{
+  "sample": "BB3_clap_digi.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Breaks & Beats 3",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/breaks-and-beats-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "hip hop",
+    "drums",
+    "claps",
+    "chillout",
+    "lo-fi hip hop",
+    "future soul"
+  ],
+  "instruments": [
+    "drums",
+    "claps"
+  ],
+  "genres": [
+    "hip hop",
+    "chillout",
+    "lo-fi hip hop",
+    "future soul"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/breaks-and-beats-3/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T00:36:19.282Z",
+  "audio_file": "BB3_clap_digi.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.2612083333333333,
+  "preview_duration_seconds": 0.261
+}

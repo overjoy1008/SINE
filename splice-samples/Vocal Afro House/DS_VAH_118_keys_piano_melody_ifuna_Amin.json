@@ -1,0 +1,34 @@
+{
+  "sample": "DS_VAH_118_keys_piano_melody_ifuna_Amin.wav",
+  "key": "A min",
+  "bpm": 118,
+  "pack": "Vocal Afro House",
+  "pack_url": "https://splice.com/sounds/packs/dropgun-samples/vocal-afro-house",
+  "sample_type": "loop",
+  "tags": [
+    "deep house",
+    "house",
+    "keys",
+    "piano",
+    "afro house"
+  ],
+  "instruments": [
+    "keys",
+    "piano"
+  ],
+  "genres": [
+    "deep house",
+    "house",
+    "afro house"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/dropgun-samples/vocal-afro-house/samples?page=22",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T11:28:52.912Z",
+  "audio_file": "DS_VAH_118_keys_piano_melody_ifuna_Amin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.101208333333333,
+  "preview_duration_seconds": 4.101
+}

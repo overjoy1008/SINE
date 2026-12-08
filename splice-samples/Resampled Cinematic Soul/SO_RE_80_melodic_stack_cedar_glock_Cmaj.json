@@ -1,0 +1,39 @@
+{
+  "sample": "SO_RE_80_melodic_stack_cedar_glock_Cmaj.wav",
+  "key": "C maj",
+  "bpm": 80,
+  "pack": "Resampled Cinematic Soul",
+  "pack_url": "https://splice.com/sounds/packs/splice-originals/so_resampled_cinematic_soul",
+  "sample_type": "loop",
+  "tags": [
+    "music",
+    "live sounds",
+    "vocals",
+    "cinematic",
+    "soul",
+    "chords",
+    "rnb",
+    "layered",
+    "neo soul",
+    "70s"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "cinematic",
+    "soul",
+    "rnb",
+    "neo soul"
+  ],
+  "duration": "0:24",
+  "source_page": "https://splice.com/sounds/packs/splice-originals/so_resampled_cinematic_soul/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T02:24:39.401Z",
+  "audio_file": "SO_RE_80_melodic_stack_cedar_glock_Cmaj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 24.032645833333333,
+  "preview_duration_seconds": 24.033
+}

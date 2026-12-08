@@ -1,0 +1,35 @@
+{
+  "sample": "91V_TB_perc_timbale_reverse_hit.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "The Baddest - RnB Flips",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/the-baddest-rnb-flips",
+  "sample_type": "one-shot",
+  "tags": [
+    "reverse",
+    "percussion",
+    "timbales",
+    "trap",
+    "rnb",
+    "drill"
+  ],
+  "instruments": [
+    "percussion",
+    "timbales"
+  ],
+  "genres": [
+    "trap",
+    "rnb",
+    "drill"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/91vocals/the-baddest-rnb-flips/samples?page=8",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T02:05:06.857Z",
+  "audio_file": "91V_TB_perc_timbale_reverse_hit.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.377125,
+  "preview_duration_seconds": 2.377
+}

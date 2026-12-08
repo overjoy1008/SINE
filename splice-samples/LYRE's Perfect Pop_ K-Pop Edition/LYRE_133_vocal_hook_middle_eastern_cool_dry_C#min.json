@@ -1,0 +1,34 @@
+{
+  "sample": "LYRE_133_vocal_hook_middle_eastern_cool_dry_C#min.wav",
+  "key": "C# min",
+  "bpm": 133,
+  "pack": "LYRE's Perfect Pop: K-Pop Edition",
+  "pack_url": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "dry",
+    "pop",
+    "hooks",
+    "k-pop",
+    "hyperpop"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T12:02:31.538Z",
+  "audio_file": "LYRE_133_vocal_hook_middle_eastern_cool_dry_C#min.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 7.262020833333334,
+  "preview_duration_seconds": 7.262
+}

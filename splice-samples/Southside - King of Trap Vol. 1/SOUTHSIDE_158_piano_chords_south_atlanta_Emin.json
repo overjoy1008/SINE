@@ -1,0 +1,33 @@
+{
+  "sample": "SOUTHSIDE_158_piano_chords_south_atlanta_Emin.wav",
+  "key": "E min",
+  "bpm": 158,
+  "pack": "Southside - King of Trap Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/splice/southside-king-of-trap-vol-1",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "keys",
+    "piano",
+    "chords",
+    "trap"
+  ],
+  "instruments": [
+    "keys",
+    "piano"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:12",
+  "source_page": "https://splice.com/sounds/packs/splice/southside-king-of-trap-vol-1/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T13:01:34.962Z",
+  "audio_file": "SOUTHSIDE_158_piano_chords_south_atlanta_Emin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 12.199166666666667,
+  "preview_duration_seconds": 12.199
+}

@@ -1,0 +1,36 @@
+{
+  "sample": "NP2_bass_dark_Eb.wav",
+  "key": "D#",
+  "bpm": null,
+  "pack": "Neon Pop 2",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/neon-pop-2",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "bass",
+    "sub",
+    "pop",
+    "synthwave",
+    "synth-pop"
+  ],
+  "instruments": [
+    "synth",
+    "bass",
+    "sub"
+  ],
+  "genres": [
+    "pop",
+    "synthwave",
+    "synth-pop"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/neon-pop-2/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T13:14:44.409Z",
+  "audio_file": "NP2_bass_dark_Eb.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.638354166666667,
+  "preview_duration_seconds": 2.638
+}

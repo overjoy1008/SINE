@@ -1,0 +1,32 @@
+{
+  "sample": "VR_HBD3_160_synth_bass_loop_OldWobs_X.wav",
+  "key": null,
+  "bpm": 160,
+  "pack": "Virtual Riot - Heavy Bass Design Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/virtual-riot-heavy-bass-design-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "bass",
+    "dubstep",
+    "tearout dubstep"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "dubstep",
+    "tearout dubstep"
+  ],
+  "duration": "0:12",
+  "source_page": "https://splice.com/sounds/packs/disciple-samples/virtual-riot-heavy-bass-design-vol-3/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T12:00:48.787Z",
+  "audio_file": "VR_HBD3_160_synth_bass_loop_OldWobs_X.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 12.0424375,
+  "preview_duration_seconds": 12.042
+}

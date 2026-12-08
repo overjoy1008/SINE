@@ -1,0 +1,38 @@
+{
+  "sample": "Perc_SmallDrum.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Televisor Nu Disco Dynamite",
+  "pack_url": "https://splice.com/sounds/packs/black-octopus/black-octopus-sound-televisor-nu-disco-dynamite",
+  "sample_type": "one-shot",
+  "tags": [
+    "percussion",
+    "house",
+    "disco",
+    "pop",
+    "nu disco",
+    "indie dance",
+    "french house"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "house",
+    "disco",
+    "pop",
+    "nu disco",
+    "indie dance",
+    "french house"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/black-octopus/black-octopus-sound-televisor-nu-disco-dynamite/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T10:15:44.998Z",
+  "audio_file": "Perc_SmallDrum.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.5746875,
+  "preview_duration_seconds": 0.575
+}

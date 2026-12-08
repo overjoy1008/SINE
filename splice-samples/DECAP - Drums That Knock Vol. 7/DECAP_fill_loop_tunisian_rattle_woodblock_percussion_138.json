@@ -1,0 +1,35 @@
+{
+  "sample": "DECAP_fill_loop_tunisian_rattle_woodblock_percussion_138.wav",
+  "key": null,
+  "bpm": 137,
+  "pack": "DECAP - Drums That Knock Vol. 7",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-7",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "hip hop",
+    "fills",
+    "percussion",
+    "woodblock",
+    "trap"
+  ],
+  "instruments": [
+    "drums",
+    "percussion",
+    "woodblock"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-7/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T14:20:38.741Z",
+  "audio_file": "DECAP_fill_loop_tunisian_rattle_woodblock_percussion_138.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.5526458333333335,
+  "preview_duration_seconds": 3.553
+}

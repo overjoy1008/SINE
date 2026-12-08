@@ -1,0 +1,32 @@
+{
+  "sample": "DECAP_DTK11_124_percussion_loop_insane_psycho.wav",
+  "key": null,
+  "bpm": 124,
+  "pack": "Drums That Knock 11",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "hip hop",
+    "trap",
+    "pop"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "hip hop",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:15",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11/samples?page=14",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:37:04.989Z",
+  "audio_file": "DECAP_DTK11_124_percussion_loop_insane_psycho.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 15.516729166666666,
+  "preview_duration_seconds": 15.517
+}

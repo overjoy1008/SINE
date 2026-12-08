@@ -1,0 +1,33 @@
+{
+  "sample": "91V_TB_80_bass_guitar_prove_your_love_Em.wav",
+  "key": "E min",
+  "bpm": 80,
+  "pack": "The Baddest - RnB Flips",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/the-baddest-rnb-flips",
+  "sample_type": "loop",
+  "tags": [
+    "bass",
+    "trap",
+    "rnb",
+    "electric bass",
+    "drill"
+  ],
+  "instruments": [
+    "bass"
+  ],
+  "genres": [
+    "trap",
+    "rnb",
+    "drill"
+  ],
+  "duration": "0:12",
+  "source_page": "https://splice.com/sounds/packs/91vocals/the-baddest-rnb-flips/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T02:03:30.442Z",
+  "audio_file": "91V_TB_80_bass_guitar_prove_your_love_Em.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 12.0424375,
+  "preview_duration_seconds": 12.042
+}

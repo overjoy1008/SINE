@@ -1,0 +1,35 @@
+{
+  "sample": "91V_CT_perc_shaker_diva_mid.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Come Thru - Jersey Drill x RnB",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/come-thru-jersey-drill-x-rnb",
+  "sample_type": "one-shot",
+  "tags": [
+    "percussion",
+    "shakers",
+    "rnb",
+    "mid",
+    "jersey club",
+    "drill"
+  ],
+  "instruments": [
+    "percussion",
+    "shakers"
+  ],
+  "genres": [
+    "rnb",
+    "jersey club",
+    "drill"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/91vocals/come-thru-jersey-drill-x-rnb/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T13:08:46.761Z",
+  "audio_file": "91V_CT_perc_shaker_diva_mid.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.15672916666666667,
+  "preview_duration_seconds": 0.157
+}

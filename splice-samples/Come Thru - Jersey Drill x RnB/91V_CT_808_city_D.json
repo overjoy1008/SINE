@@ -1,0 +1,36 @@
+{
+  "sample": "91V_CT_808_city_D.wav",
+  "key": "D",
+  "bpm": null,
+  "pack": "Come Thru - Jersey Drill x RnB",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/come-thru-jersey-drill-x-rnb",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "bass",
+    "808",
+    "rnb",
+    "jersey club",
+    "drill"
+  ],
+  "instruments": [
+    "synth",
+    "bass",
+    "808"
+  ],
+  "genres": [
+    "rnb",
+    "jersey club",
+    "drill"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/91vocals/come-thru-jersey-drill-x-rnb/samples?page=8",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T13:17:11.206Z",
+  "audio_file": "91V_CT_808_city_D.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.56,
+  "preview_duration_seconds": 2.56
+}

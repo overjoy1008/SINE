@@ -1,0 +1,36 @@
+{
+  "sample": "91V_UKB_synth_chord_stab_owl_Dm.wav",
+  "key": "D min",
+  "bpm": null,
+  "pack": "UK Bass Ultra Pack",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "chords",
+    "stabs",
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack/samples?page=11",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T11:31:25.603Z",
+  "audio_file": "91V_UKB_synth_chord_stab_owl_Dm.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.9142708333333334,
+  "preview_duration_seconds": 0.914
+}

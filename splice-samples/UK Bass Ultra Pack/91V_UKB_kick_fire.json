@@ -1,0 +1,36 @@
+{
+  "sample": "91V_UKB_kick_fire.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "UK Bass Ultra Pack",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "kicks",
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "instruments": [
+    "drums",
+    "kicks"
+  ],
+  "genres": [
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T11:22:00.344Z",
+  "audio_file": "91V_UKB_kick_fire.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.28733333333333333,
+  "preview_duration_seconds": 0.287
+}

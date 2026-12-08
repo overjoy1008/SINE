@@ -1,0 +1,37 @@
+{
+  "sample": "91V_UKB_vocal_fx_one_shot_male_shh.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "UK Bass Ultra Pack",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "vocals",
+    "male",
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "instruments": [
+    "fx",
+    "vocals"
+  ],
+  "genres": [
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack/samples?page=15",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T11:37:28.477Z",
+  "audio_file": "91V_UKB_vocal_fx_one_shot_male_shh.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.0448958333333334,
+  "preview_duration_seconds": 1.045
+}

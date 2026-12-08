@@ -1,0 +1,39 @@
+{
+  "sample": "DECAP_DTK11_152_synth_bass_loop_piano_dirty_lo_fi_Fmin.wav",
+  "key": "F min",
+  "bpm": 152,
+  "pack": "Drums That Knock 11",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "bass",
+    "hip hop",
+    "keys",
+    "piano",
+    "trap",
+    "pop",
+    "dirty"
+  ],
+  "instruments": [
+    "synth",
+    "bass",
+    "keys",
+    "piano"
+  ],
+  "genres": [
+    "hip hop",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:13",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11/samples?page=11",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:33:24.822Z",
+  "audio_file": "DECAP_DTK11_152_synth_bass_loop_piano_dirty_lo_fi_Fmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 12.669375,
+  "preview_duration_seconds": 12.669
+}

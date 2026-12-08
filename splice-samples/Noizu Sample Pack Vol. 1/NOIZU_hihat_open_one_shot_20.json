@@ -1,0 +1,33 @@
+{
+  "sample": "NOIZU_hihat_open_one_shot_20.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Noizu Sample Pack Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/splice/noizu-pack",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "hats",
+    "house",
+    "tech house",
+    "open"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "house",
+    "tech house"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/splice/noizu-pack/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T02:35:00.031Z",
+  "audio_file": "NOIZU_hihat_open_one_shot_20.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.28733333333333333,
+  "preview_duration_seconds": 0.287
+}

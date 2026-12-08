@@ -1,0 +1,29 @@
+{
+  "sample": "MIXREADY_102_percussion_hyper_distorted_crushed_C#.wav",
+  "key": "C#",
+  "bpm": 102,
+  "pack": "Power Tools Presents - MixReady",
+  "pack_url": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "distorted",
+    "pop"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T11:01:36.102Z",
+  "audio_file": "MIXREADY_102_percussion_hyper_distorted_crushed_C#.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.754270833333333,
+  "preview_duration_seconds": 4.754
+}

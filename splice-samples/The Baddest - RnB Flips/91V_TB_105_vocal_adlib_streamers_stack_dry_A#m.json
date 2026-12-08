@@ -1,0 +1,35 @@
+{
+  "sample": "91V_TB_105_vocal_adlib_streamers_stack_dry_A#m.wav",
+  "key": "A# min",
+  "bpm": 105,
+  "pack": "The Baddest - RnB Flips",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/the-baddest-rnb-flips",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "choir",
+    "trap",
+    "dry",
+    "rnb",
+    "adlib",
+    "drill"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "trap",
+    "rnb",
+    "drill"
+  ],
+  "duration": "0:09",
+  "source_page": "https://splice.com/sounds/packs/91vocals/the-baddest-rnb-flips/samples?page=9",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T02:08:36.945Z",
+  "audio_file": "91V_TB_105_vocal_adlib_streamers_stack_dry_A#m.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 9.168979166666666,
+  "preview_duration_seconds": 9.169
+}

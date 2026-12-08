@@ -1,0 +1,36 @@
+{
+  "sample": "TAINY_94_percussion_loop_clap_yqa.wav",
+  "key": null,
+  "bpm": 94,
+  "pack": "Tainy Sound Supply Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/splice/tainy-pack",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "drums",
+    "claps",
+    "reggaeton",
+    "trap",
+    "pop"
+  ],
+  "instruments": [
+    "percussion",
+    "drums",
+    "claps"
+  ],
+  "genres": [
+    "reggaeton",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/packs/splice/tainy-pack/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T11:41:38.157Z",
+  "audio_file": "TAINY_94_percussion_loop_clap_yqa.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 10.248,
+  "preview_duration_seconds": 10.248
+}

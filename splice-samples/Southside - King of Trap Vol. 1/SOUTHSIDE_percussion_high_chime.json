@@ -1,0 +1,31 @@
+{
+  "sample": "SOUTHSIDE_percussion_high_chime.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Southside - King of Trap Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/splice/southside-king-of-trap-vol-1",
+  "sample_type": "one-shot",
+  "tags": [
+    "hip hop",
+    "percussion",
+    "chimes",
+    "trap"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/splice/southside-king-of-trap-vol-1/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T13:06:53.802Z",
+  "audio_file": "SOUTHSIDE_percussion_high_chime.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.5412083333333333,
+  "preview_duration_seconds": 1.541
+}

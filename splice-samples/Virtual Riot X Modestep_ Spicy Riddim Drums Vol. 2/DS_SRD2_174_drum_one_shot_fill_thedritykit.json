@@ -1,0 +1,34 @@
+{
+  "sample": "DS_SRD2_174_drum_one_shot_fill_thedritykit.wav",
+  "key": null,
+  "bpm": 174,
+  "pack": "Virtual Riot X Modestep: Spicy Riddim Drums Vol. 2",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/virtual-riot-x-modestep-spicy-riddim-drums-vol-2",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "dubstep",
+    "fills",
+    "tearout dubstep",
+    "bass music",
+    "riddim dubstep"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "dubstep",
+    "tearout dubstep",
+    "bass music"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/disciple-samples/virtual-riot-x-modestep-spicy-riddim-drums-vol-2/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T02:22:26.125Z",
+  "audio_file": "DS_SRD2_174_drum_one_shot_fill_thedritykit.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 5.5640625,
+  "preview_duration_seconds": 5.564
+}

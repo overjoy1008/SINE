@@ -1,0 +1,33 @@
+{
+  "sample": "LYRE_140_drum_fill_pitched_tom_jersey_club.wav",
+  "key": null,
+  "bpm": 140,
+  "pack": "LYRE's Perfect Pop: K-Pop Edition",
+  "pack_url": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "fills",
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T12:03:00.934Z",
+  "audio_file": "LYRE_140_drum_fill_pitched_tom_jersey_club.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.8881458333333333,
+  "preview_duration_seconds": 0.888
+}

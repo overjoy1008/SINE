@@ -1,0 +1,30 @@
+{
+  "sample": "LSL_100_latin_perc_loop_la_campana_top.wav",
+  "key": null,
+  "bpm": 100,
+  "pack": "Latin Stacks: Live & Resampled",
+  "pack_url": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "live sounds",
+    "tops",
+    "latin american"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "latin american"
+  ],
+  "duration": "0:19",
+  "source_page": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T12:03:56.562Z",
+  "audio_file": "LSL_100_latin_perc_loop_la_campana_top.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 19.226104166666666,
+  "preview_duration_seconds": 19.226
+}

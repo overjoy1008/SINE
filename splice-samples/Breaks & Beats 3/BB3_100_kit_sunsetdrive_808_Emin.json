@@ -1,0 +1,38 @@
+{
+  "sample": "BB3_100_kit_sunsetdrive_808_Emin.wav",
+  "key": "E min",
+  "bpm": 100,
+  "pack": "Breaks & Beats 3",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/breaks-and-beats-3",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "drums",
+    "hip hop",
+    "808",
+    "chillout",
+    "lo-fi hip hop",
+    "future soul"
+  ],
+  "instruments": [
+    "synth",
+    "drums",
+    "808"
+  ],
+  "genres": [
+    "hip hop",
+    "chillout",
+    "lo-fi hip hop",
+    "future soul"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/breaks-and-beats-3/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T00:42:57.701Z",
+  "audio_file": "BB3_100_kit_sunsetdrive_808_Emin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 9.639166666666666,
+  "preview_duration_seconds": 9.639
+}

@@ -1,0 +1,36 @@
+{
+  "sample": "OneShot_SequinNail_D#.wav",
+  "key": "D#",
+  "bpm": null,
+  "pack": "Televisor Nu Disco Dynamite",
+  "pack_url": "https://splice.com/sounds/packs/black-octopus/black-octopus-sound-televisor-nu-disco-dynamite",
+  "sample_type": "one-shot",
+  "tags": [
+    "music",
+    "house",
+    "disco",
+    "pop",
+    "nu disco",
+    "indie dance",
+    "french house"
+  ],
+  "instruments": [],
+  "genres": [
+    "house",
+    "disco",
+    "pop",
+    "nu disco",
+    "indie dance",
+    "french house"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/black-octopus/black-octopus-sound-televisor-nu-disco-dynamite/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T10:17:16.600Z",
+  "audio_file": "OneShot_SequinNail_D#.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.5746875,
+  "preview_duration_seconds": 0.575
+}

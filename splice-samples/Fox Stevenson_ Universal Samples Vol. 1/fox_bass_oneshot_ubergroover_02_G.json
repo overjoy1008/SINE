@@ -1,0 +1,36 @@
+{
+  "sample": "fox_bass_oneshot_ubergroover_02_G.wav",
+  "key": "G",
+  "bpm": null,
+  "pack": "Fox Stevenson: Universal Samples Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/fox-stevenson-universal-samples-vol-1",
+  "sample_type": "one-shot",
+  "tags": [
+    "drum and bass",
+    "synth",
+    "bass",
+    "drums",
+    "edm",
+    "tearout dubstep"
+  ],
+  "instruments": [
+    "synth",
+    "bass",
+    "drums"
+  ],
+  "genres": [
+    "drum and bass",
+    "edm",
+    "tearout dubstep"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/disciple-samples/fox-stevenson-universal-samples-vol-1/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T11:49:49.038Z",
+  "audio_file": "fox_bass_oneshot_ubergroover_02_G.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.3918333333333333,
+  "preview_duration_seconds": 0.392
+}

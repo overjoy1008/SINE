@@ -1,0 +1,36 @@
+{
+  "sample": "NP2_100_kit_allnightlong_funky_guitar_F#maj.wav",
+  "key": "F# maj",
+  "bpm": 100,
+  "pack": "Neon Pop 2",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/neon-pop-2",
+  "sample_type": "loop",
+  "tags": [
+    "electric",
+    "pop",
+    "funky",
+    "synthwave",
+    "guitar",
+    "electric guitar",
+    "synth-pop"
+  ],
+  "instruments": [
+    "guitar",
+    "electric guitar"
+  ],
+  "genres": [
+    "pop",
+    "synthwave",
+    "synth-pop"
+  ],
+  "duration": "0:19",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/neon-pop-2/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T13:11:40.524Z",
+  "audio_file": "NP2_100_kit_allnightlong_funky_guitar_F#maj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 19.226104166666666,
+  "preview_duration_seconds": 19.226
+}

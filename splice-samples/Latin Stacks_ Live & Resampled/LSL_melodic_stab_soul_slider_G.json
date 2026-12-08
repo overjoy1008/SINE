@@ -1,0 +1,33 @@
+{
+  "sample": "LSL_melodic_stab_soul_slider_G.wav",
+  "key": "G",
+  "bpm": null,
+  "pack": "Latin Stacks: Live & Resampled",
+  "pack_url": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled",
+  "sample_type": "one-shot",
+  "tags": [
+    "brass & woodwinds",
+    "live sounds",
+    "soul",
+    "stabs",
+    "melody",
+    "latin american"
+  ],
+  "instruments": [
+    "brass & woodwinds"
+  ],
+  "genres": [
+    "soul",
+    "latin american"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T12:08:21.660Z",
+  "audio_file": "LSL_melodic_stab_soul_slider_G.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.0187708333333334,
+  "preview_duration_seconds": 1.019
+}

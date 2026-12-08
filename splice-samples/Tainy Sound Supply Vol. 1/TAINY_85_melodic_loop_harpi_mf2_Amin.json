@@ -1,0 +1,37 @@
+{
+  "sample": "TAINY_85_melodic_loop_harpi_mf2_Amin.wav",
+  "key": "A min",
+  "bpm": 85,
+  "pack": "Tainy Sound Supply Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/splice/tainy-pack",
+  "sample_type": "loop",
+  "tags": [
+    "fx",
+    "strings",
+    "melody",
+    "plucks",
+    "reggaeton",
+    "trap",
+    "pop"
+  ],
+  "instruments": [
+    "fx",
+    "strings",
+    "plucks"
+  ],
+  "genres": [
+    "reggaeton",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:11",
+  "source_page": "https://splice.com/sounds/packs/splice/tainy-pack/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T11:42:28.946Z",
+  "audio_file": "TAINY_85_melodic_loop_harpi_mf2_Amin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 11.328,
+  "preview_duration_seconds": 11.328
+}

@@ -1,0 +1,33 @@
+{
+  "sample": "DS_VAH_percussion_darbouka_maple.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Vocal Afro House",
+  "pack_url": "https://splice.com/sounds/packs/dropgun-samples/vocal-afro-house",
+  "sample_type": "one-shot",
+  "tags": [
+    "deep house",
+    "house",
+    "percussion",
+    "darbuka",
+    "afro house"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "deep house",
+    "house",
+    "afro house"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/dropgun-samples/vocal-afro-house/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T11:07:17.231Z",
+  "audio_file": "DS_VAH_percussion_darbouka_maple.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.18285416666666668,
+  "preview_duration_seconds": 0.183
+}

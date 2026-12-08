@@ -1,0 +1,36 @@
+{
+  "sample": "TAINY_90_melodic_loop_lead_wet_rample_Ebmin.wav",
+  "key": "D# min",
+  "bpm": 90,
+  "pack": "Tainy Sound Supply Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/splice/tainy-pack",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "leads",
+    "melody",
+    "reggaeton",
+    "trap",
+    "wet",
+    "pop"
+  ],
+  "instruments": [
+    "synth",
+    "leads"
+  ],
+  "genres": [
+    "reggaeton",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:11",
+  "source_page": "https://splice.com/sounds/packs/splice/tainy-pack/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T11:41:24.997Z",
+  "audio_file": "TAINY_90_melodic_loop_lead_wet_rample_Ebmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 10.704,
+  "preview_duration_seconds": 10.704
+}

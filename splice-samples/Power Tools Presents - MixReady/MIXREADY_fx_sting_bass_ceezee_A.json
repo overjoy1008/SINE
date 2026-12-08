@@ -1,0 +1,31 @@
+{
+  "sample": "MIXREADY_fx_sting_bass_ceezee_A.wav",
+  "key": "A",
+  "bpm": null,
+  "pack": "Power Tools Presents - MixReady",
+  "pack_url": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready",
+  "sample_type": "one-shot",
+  "tags": [
+    "bass",
+    "fx",
+    "pop",
+    "stinger"
+  ],
+  "instruments": [
+    "bass",
+    "fx"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T11:04:57.564Z",
+  "audio_file": "MIXREADY_fx_sting_bass_ceezee_A.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 16.143666666666668,
+  "preview_duration_seconds": 16.144
+}

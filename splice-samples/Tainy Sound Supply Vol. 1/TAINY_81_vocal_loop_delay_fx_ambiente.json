@@ -1,0 +1,35 @@
+{
+  "sample": "TAINY_81_vocal_loop_delay_fx_ambiente.wav",
+  "key": "D",
+  "bpm": 81,
+  "pack": "Tainy Sound Supply Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/splice/tainy-pack",
+  "sample_type": "loop",
+  "tags": [
+    "fx",
+    "vocals",
+    "male",
+    "reggaeton",
+    "trap",
+    "pop"
+  ],
+  "instruments": [
+    "fx",
+    "vocals"
+  ],
+  "genres": [
+    "reggaeton",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/splice/tainy-pack/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T11:42:24.078Z",
+  "audio_file": "TAINY_81_vocal_loop_delay_fx_ambiente.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3,
+  "preview_duration_seconds": 3
+}

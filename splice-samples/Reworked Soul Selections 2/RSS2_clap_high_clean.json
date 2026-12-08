@@ -1,0 +1,34 @@
+{
+  "sample": "RSS2_clap_high_clean.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Reworked Soul Selections 2",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/reworked-soul-selections-2",
+  "sample_type": "one-shot",
+  "tags": [
+    "hip hop",
+    "soul",
+    "drums",
+    "claps",
+    "funk"
+  ],
+  "instruments": [
+    "drums",
+    "claps"
+  ],
+  "genres": [
+    "hip hop",
+    "soul",
+    "funk"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/reworked-soul-selections-2/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T11:36:34.487Z",
+  "audio_file": "RSS2_clap_high_clean.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.3918333333333333,
+  "preview_duration_seconds": 0.392
+}

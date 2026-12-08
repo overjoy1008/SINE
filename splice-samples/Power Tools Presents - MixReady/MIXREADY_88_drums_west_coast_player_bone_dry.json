@@ -1,0 +1,30 @@
+{
+  "sample": "MIXREADY_88_drums_west_coast_player_bone_dry.wav",
+  "key": null,
+  "bpm": 88,
+  "pack": "Power Tools Presents - MixReady",
+  "pack_url": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "grooves",
+    "pop",
+    "west coast"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:11",
+  "source_page": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T10:55:52.955Z",
+  "audio_file": "MIXREADY_88_drums_west_coast_player_bone_dry.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 10.945291666666666,
+  "preview_duration_seconds": 10.945
+}

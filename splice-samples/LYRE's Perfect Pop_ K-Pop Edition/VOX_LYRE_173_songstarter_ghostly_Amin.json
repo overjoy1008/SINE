@@ -1,0 +1,30 @@
+{
+  "sample": "VOX_LYRE_173_songstarter_ghostly_Amin.wav",
+  "key": "A min",
+  "bpm": 173,
+  "pack": "LYRE's Perfect Pop: K-Pop Edition",
+  "pack_url": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition",
+  "sample_type": "loop",
+  "tags": [
+    "pop",
+    "k-pop",
+    "hyperpop",
+    "songstarters"
+  ],
+  "instruments": [],
+  "genres": [
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "duration": "0:22",
+  "source_page": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T12:00:15.622Z",
+  "audio_file": "VOX_LYRE_173_songstarter_ghostly_Amin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 22.2301875,
+  "preview_duration_seconds": 22.23
+}

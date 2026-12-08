@@ -1,0 +1,31 @@
+{
+  "sample": "LSL_perc_natural_marraca.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Latin Stacks: Live & Resampled",
+  "pack_url": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled",
+  "sample_type": "one-shot",
+  "tags": [
+    "live sounds",
+    "percussion",
+    "shakers",
+    "latin american"
+  ],
+  "instruments": [
+    "percussion",
+    "shakers"
+  ],
+  "genres": [
+    "latin american"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T12:02:15.837Z",
+  "audio_file": "LSL_perc_natural_marraca.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.7314166666666667,
+  "preview_duration_seconds": 0.731
+}

@@ -1,0 +1,31 @@
+{
+  "sample": "PHS1_6string_sustain_06_F.wav",
+  "key": "F",
+  "bpm": 75,
+  "pack": "Metal-Step Mayhem Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/metal-step-mayhem",
+  "sample_type": "one-shot",
+  "tags": [
+    "guitar",
+    "electric",
+    "heavy metal",
+    "tearout dubstep"
+  ],
+  "instruments": [
+    "guitar"
+  ],
+  "genres": [
+    "heavy metal",
+    "tearout dubstep"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/disciple-samples/metal-step-mayhem/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T12:48:12.597Z",
+  "audio_file": "PHS1_6string_sustain_06_F.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 6.426104166666667,
+  "preview_duration_seconds": 6.426
+}

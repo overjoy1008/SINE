@@ -1,0 +1,34 @@
+{
+  "sample": "DS_HT_154_vocal_chop_magnetic_dry_Amin.wav",
+  "key": "A min",
+  "bpm": 154,
+  "pack": "Hard Techno",
+  "pack_url": "https://splice.com/sounds/packs/dropgun-samples/hard-techno-2",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "techno",
+    "edm",
+    "dry",
+    "hard techno",
+    "chops"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "techno",
+    "edm",
+    "hard techno"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/dropgun-samples/hard-techno-2/samples?page=17",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T12:45:24.311Z",
+  "audio_file": "DS_HT_154_vocal_chop_magnetic_dry_Amin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.1608125,
+  "preview_duration_seconds": 3.161
+}

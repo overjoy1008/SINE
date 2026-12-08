@@ -1,0 +1,31 @@
+{
+  "sample": "UMRU_130_hihat_open_timed.wav",
+  "key": null,
+  "bpm": 130,
+  "pack": "umru - sound cache vol 3",
+  "pack_url": "https://splice.com/sounds/packs/splice/umru-vol3-samplepack",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "hats",
+    "open",
+    "hyperpop"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "hyperpop"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/splice/umru-vol3-samplepack/samples?page=8",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T11:50:06.137Z",
+  "audio_file": "UMRU_130_hihat_open_timed.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.28,
+  "preview_duration_seconds": 1.28
+}

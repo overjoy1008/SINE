@@ -1,0 +1,29 @@
+{
+  "sample": "LSL_rimshot_white_rum.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Latin Stacks: Live & Resampled",
+  "pack_url": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "live sounds",
+    "latin american"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "latin american"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T12:01:25.250Z",
+  "audio_file": "LSL_rimshot_white_rum.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.23508333333333334,
+  "preview_duration_seconds": 0.235
+}

@@ -1,0 +1,34 @@
+{
+  "sample": "LYRE_95_percussion_tambourine_trashy.wav",
+  "key": null,
+  "bpm": 95,
+  "pack": "LYRE's Perfect Pop: K-Pop Edition",
+  "pack_url": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "tambourine",
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "instruments": [
+    "percussion",
+    "tambourine"
+  ],
+  "genres": [
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T12:00:29.384Z",
+  "audio_file": "LYRE_95_percussion_tambourine_trashy.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 10.1355,
+  "preview_duration_seconds": 10.136
+}

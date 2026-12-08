@@ -1,0 +1,31 @@
+{
+  "sample": "VR_HBD3_vocal_shout_one_shot_honeycomb_BangYourHead_scream.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Virtual Riot - Heavy Bass Design Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/virtual-riot-heavy-bass-design-vol-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "vocals",
+    "dubstep",
+    "shouts",
+    "tearout dubstep"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "dubstep",
+    "tearout dubstep"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/disciple-samples/virtual-riot-heavy-bass-design-vol-3/samples?page=16",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T12:12:13.092Z",
+  "audio_file": "VR_HBD3_vocal_shout_one_shot_honeycomb_BangYourHead_scream.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.6718333333333333,
+  "preview_duration_seconds": 1.672
+}

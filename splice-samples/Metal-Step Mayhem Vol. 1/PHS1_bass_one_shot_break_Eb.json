@@ -1,0 +1,32 @@
+{
+  "sample": "PHS1_bass_one_shot_break_Eb.wav",
+  "key": "D#",
+  "bpm": null,
+  "pack": "Metal-Step Mayhem Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/metal-step-mayhem",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "bass",
+    "heavy metal",
+    "tearout dubstep"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "heavy metal",
+    "tearout dubstep"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/disciple-samples/metal-step-mayhem/samples?page=12",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T12:49:54.725Z",
+  "audio_file": "PHS1_bass_one_shot_break_Eb.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.4440625,
+  "preview_duration_seconds": 0.444
+}

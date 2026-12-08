@@ -1,0 +1,34 @@
+{
+  "sample": "DS_VAH_122_fx_riser_ngiyajola_noise.wav",
+  "key": null,
+  "bpm": 122,
+  "pack": "Vocal Afro House",
+  "pack_url": "https://splice.com/sounds/packs/dropgun-samples/vocal-afro-house",
+  "sample_type": "loop",
+  "tags": [
+    "fx",
+    "deep house",
+    "house",
+    "noise",
+    "risers",
+    "afro house"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "deep house",
+    "house",
+    "afro house"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/dropgun-samples/vocal-afro-house/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T11:11:36.090Z",
+  "audio_file": "DS_VAH_122_fx_riser_ngiyajola_noise.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 7.9150833333333335,
+  "preview_duration_seconds": 7.915
+}

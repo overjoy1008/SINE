@@ -1,0 +1,32 @@
+{
+  "sample": "VR_HBD3_170_synth_bass_loop_ResonatorDnB_Fmin.wav",
+  "key": "F min",
+  "bpm": 170,
+  "pack": "Virtual Riot - Heavy Bass Design Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/virtual-riot-heavy-bass-design-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "bass",
+    "dubstep",
+    "tearout dubstep"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "dubstep",
+    "tearout dubstep"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/disciple-samples/virtual-riot-heavy-bass-design-vol-3/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T12:02:16.216Z",
+  "audio_file": "VR_HBD3_170_synth_bass_loop_ResonatorDnB_Fmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 5.6946875,
+  "preview_duration_seconds": 5.695
+}

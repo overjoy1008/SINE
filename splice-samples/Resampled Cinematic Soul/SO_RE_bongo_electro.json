@@ -1,0 +1,40 @@
+{
+  "sample": "SO_RE_bongo_electro.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Resampled Cinematic Soul",
+  "pack_url": "https://splice.com/sounds/packs/splice-originals/so_resampled_cinematic_soul",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "live sounds",
+    "cinematic",
+    "soul",
+    "percussion",
+    "bongos",
+    "rnb",
+    "neo soul",
+    "70s"
+  ],
+  "instruments": [
+    "drums",
+    "percussion",
+    "bongos"
+  ],
+  "genres": [
+    "cinematic",
+    "soul",
+    "rnb",
+    "neo soul"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/splice-originals/so_resampled_cinematic_soul/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T02:21:59.262Z",
+  "audio_file": "SO_RE_bongo_electro.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.4889791666666667,
+  "preview_duration_seconds": 1.489
+}

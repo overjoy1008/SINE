@@ -1,0 +1,35 @@
+{
+  "sample": "DECAP_DTK11_bongo_double_plat_acoustic.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Drums That Knock 11",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11",
+  "sample_type": "one-shot",
+  "tags": [
+    "hip hop",
+    "acoustic",
+    "percussion",
+    "bongos",
+    "trap",
+    "pop"
+  ],
+  "instruments": [
+    "percussion",
+    "bongos"
+  ],
+  "genres": [
+    "hip hop",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:28:08.385Z",
+  "audio_file": "DECAP_DTK11_bongo_double_plat_acoustic.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.6269375,
+  "preview_duration_seconds": 0.627
+}

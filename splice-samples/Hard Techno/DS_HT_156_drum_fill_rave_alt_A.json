@@ -1,0 +1,33 @@
+{
+  "sample": "DS_HT_156_drum_fill_rave_alt_A.wav",
+  "key": "A",
+  "bpm": 156,
+  "pack": "Hard Techno",
+  "pack_url": "https://splice.com/sounds/packs/dropgun-samples/hard-techno-2",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "techno",
+    "edm",
+    "fills",
+    "hard techno"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "techno",
+    "edm",
+    "hard techno"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/dropgun-samples/hard-techno-2/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T12:26:11.166Z",
+  "audio_file": "DS_HT_156_drum_fill_rave_alt_A.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.5673333333333332,
+  "preview_duration_seconds": 1.567
+}

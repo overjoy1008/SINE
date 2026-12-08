@@ -1,0 +1,33 @@
+{
+  "sample": "LSL_150_melodic_resampled_tito_vintage_D#m.wav",
+  "key": "D# min",
+  "bpm": 150,
+  "pack": "Latin Stacks: Live & Resampled",
+  "pack_url": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled",
+  "sample_type": "loop",
+  "tags": [
+    "music",
+    "live sounds",
+    "ensemble",
+    "keys",
+    "piano",
+    "latin american"
+  ],
+  "instruments": [
+    "keys",
+    "piano"
+  ],
+  "genres": [
+    "latin american"
+  ],
+  "duration": "0:13",
+  "source_page": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T12:06:33.982Z",
+  "audio_file": "LSL_150_melodic_resampled_tito_vintage_D#m.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 12.826104166666667,
+  "preview_duration_seconds": 12.826
+}

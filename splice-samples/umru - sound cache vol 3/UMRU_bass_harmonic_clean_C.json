@@ -1,0 +1,33 @@
+{
+  "sample": "UMRU_bass_harmonic_clean_C.wav",
+  "key": "C",
+  "bpm": null,
+  "pack": "umru - sound cache vol 3",
+  "pack_url": "https://splice.com/sounds/packs/splice/umru-vol3-samplepack",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "bass",
+    "sub",
+    "tonal",
+    "hyperpop"
+  ],
+  "instruments": [
+    "synth",
+    "bass",
+    "sub"
+  ],
+  "genres": [
+    "hyperpop"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/splice/umru-vol3-samplepack/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T11:49:46.381Z",
+  "audio_file": "UMRU_bass_harmonic_clean_C.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.884895833333333,
+  "preview_duration_seconds": 4.885
+}

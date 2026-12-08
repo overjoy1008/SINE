@@ -1,0 +1,34 @@
+{
+  "sample": "DECAP_percussion_loop_clave_bounce_116.wav",
+  "key": null,
+  "bpm": 116,
+  "pack": "DECAP - Drums That Knock Vol. 7",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-7",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "tops",
+    "hip hop",
+    "percussion",
+    "claves",
+    "trap"
+  ],
+  "instruments": [
+    "drums",
+    "percussion"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-7/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T14:21:40.776Z",
+  "audio_file": "DECAP_percussion_loop_clave_bounce_116.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 8.3069375,
+  "preview_duration_seconds": 8.307
+}

@@ -1,0 +1,38 @@
+{
+  "sample": "DECAP_DTK11_808_wah_sweep_bass_C.wav",
+  "key": "C",
+  "bpm": null,
+  "pack": "Drums That Knock 11",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11",
+  "sample_type": "one-shot",
+  "tags": [
+    "bass",
+    "fx",
+    "hip hop",
+    "808",
+    "sweeps",
+    "trap",
+    "pop",
+    "wah"
+  ],
+  "instruments": [
+    "bass",
+    "fx",
+    "808"
+  ],
+  "genres": [
+    "hip hop",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11/samples?page=14",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:37:20.353Z",
+  "audio_file": "DECAP_DTK11_808_wah_sweep_bass_C.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.8097916666666667,
+  "preview_duration_seconds": 0.81
+}

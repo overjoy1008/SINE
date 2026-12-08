@@ -1,0 +1,34 @@
+{
+  "sample": "DS_HT_drum_clap_party.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Hard Techno",
+  "pack_url": "https://splice.com/sounds/packs/dropgun-samples/hard-techno-2",
+  "sample_type": "one-shot",
+  "tags": [
+    "techno",
+    "drums",
+    "claps",
+    "edm",
+    "hard techno"
+  ],
+  "instruments": [
+    "drums",
+    "claps"
+  ],
+  "genres": [
+    "techno",
+    "edm",
+    "hard techno"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/dropgun-samples/hard-techno-2/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T12:28:18.895Z",
+  "audio_file": "DS_HT_drum_clap_party.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.28733333333333333,
+  "preview_duration_seconds": 0.287
+}

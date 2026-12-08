@@ -1,0 +1,32 @@
+{
+  "sample": "MIXREADY_115_hihat_electronic_electrode.wav",
+  "key": null,
+  "bpm": 115,
+  "pack": "Power Tools Presents - MixReady",
+  "pack_url": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "hats",
+    "electro",
+    "pop"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "electro",
+    "pop"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready/samples?page=8",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T11:02:48.705Z",
+  "audio_file": "MIXREADY_115_hihat_electronic_electrode.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 8.385291666666667,
+  "preview_duration_seconds": 8.385
+}

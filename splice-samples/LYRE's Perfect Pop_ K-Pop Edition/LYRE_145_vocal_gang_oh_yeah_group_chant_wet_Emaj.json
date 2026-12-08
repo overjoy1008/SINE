@@ -1,0 +1,34 @@
+{
+  "sample": "LYRE_145_vocal_gang_oh_yeah_group_chant_wet_Emaj.wav",
+  "key": "E maj",
+  "bpm": 145,
+  "pack": "LYRE's Perfect Pop: K-Pop Edition",
+  "pack_url": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "wet",
+    "pop",
+    "chants",
+    "k-pop",
+    "hyperpop"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T12:03:36.767Z",
+  "audio_file": "LYRE_145_vocal_gang_oh_yeah_group_chant_wet_Emaj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.3436666666666666,
+  "preview_duration_seconds": 3.344
+}

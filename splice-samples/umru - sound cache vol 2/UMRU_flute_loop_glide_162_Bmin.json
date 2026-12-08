@@ -1,0 +1,36 @@
+{
+  "sample": "UMRU_flute_loop_glide_162_Bmin.wav",
+  "key": "B min",
+  "bpm": 162,
+  "pack": "umru - sound cache vol 2",
+  "pack_url": "https://splice.com/sounds/packs/splice/umru-sound-cache-vol-2",
+  "sample_type": "loop",
+  "tags": [
+    "brass & woodwinds",
+    "flute",
+    "pop",
+    "future bass",
+    "trap edm",
+    "hyperpop"
+  ],
+  "instruments": [
+    "brass & woodwinds",
+    "flute"
+  ],
+  "genres": [
+    "pop",
+    "future bass",
+    "trap edm",
+    "hyperpop"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/splice/umru-sound-cache-vol-2/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T00:55:10.839Z",
+  "audio_file": "UMRU_flute_loop_glide_162_Bmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 5.955916666666667,
+  "preview_duration_seconds": 5.956
+}

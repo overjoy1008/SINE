@@ -1,0 +1,27 @@
+{
+  "sample": "LSL_130_double_bass_lucha_Am.wav",
+  "key": "A min",
+  "bpm": 130,
+  "pack": "Latin Stacks: Live & Resampled",
+  "pack_url": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled",
+  "sample_type": "loop",
+  "tags": [
+    "bass",
+    "live sounds",
+    "acoustic"
+  ],
+  "instruments": [
+    "bass"
+  ],
+  "genres": [],
+  "duration": "0:15",
+  "source_page": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T12:01:47.234Z",
+  "audio_file": "LSL_130_double_bass_lucha_Am.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 14.811416666666666,
+  "preview_duration_seconds": 14.811
+}

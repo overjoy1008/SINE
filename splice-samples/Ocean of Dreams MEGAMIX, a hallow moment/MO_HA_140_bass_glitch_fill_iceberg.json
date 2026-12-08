@@ -1,0 +1,42 @@
+{
+  "sample": "MO_HA_140_bass_glitch_fill_iceberg.wav",
+  "key": null,
+  "bpm": 140,
+  "pack": "Ocean of Dreams MEGAMIX, a hallow moment",
+  "pack_url": "https://splice.com/sounds/packs/moment/ocean-of-dreams-megamix-a-hallow-moment",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "bass",
+    "dubstep",
+    "edm",
+    "fills",
+    "glitch",
+    "future bass",
+    "tearout dubstep",
+    "bass music",
+    "hyperpop"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "dubstep",
+    "edm",
+    "future bass",
+    "tearout dubstep",
+    "bass music",
+    "hyperpop"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/moment/ocean-of-dreams-megamix-a-hallow-moment/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T12:53:00.014Z",
+  "audio_file": "MO_HA_140_bass_glitch_fill_iceberg.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.8881458333333333,
+  "preview_duration_seconds": 0.888
+}

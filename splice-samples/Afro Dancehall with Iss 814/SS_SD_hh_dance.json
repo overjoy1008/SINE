@@ -1,0 +1,35 @@
+{
+  "sample": "SS_SD_hh_dance.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Afro Dancehall with Iss 814",
+  "pack_url": "https://splice.com/sounds/packs/splice-sessions/ss_afro_dancehall_iss814",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "hats",
+    "closed",
+    "dancehall",
+    "african",
+    "afropop & afrobeats"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "dancehall",
+    "african",
+    "afropop & afrobeats"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/splice-sessions/ss_afro_dancehall_iss814/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T10:00:49.224Z",
+  "audio_file": "SS_SD_hh_dance.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.13060416666666666,
+  "preview_duration_seconds": 0.131
+}

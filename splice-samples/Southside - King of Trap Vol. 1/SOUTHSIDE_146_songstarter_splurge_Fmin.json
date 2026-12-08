@@ -1,0 +1,28 @@
+{
+  "sample": "SOUTHSIDE_146_songstarter_splurge_Fmin.wav",
+  "key": "F min",
+  "bpm": 146,
+  "pack": "Southside - King of Trap Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/splice/southside-king-of-trap-vol-1",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "trap",
+    "songstarters"
+  ],
+  "instruments": [],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:13",
+  "source_page": "https://splice.com/sounds/packs/splice/southside-king-of-trap-vol-1/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T13:04:35.753Z",
+  "audio_file": "SOUTHSIDE_146_songstarter_splurge_Fmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 13.191833333333333,
+  "preview_duration_seconds": 13.192
+}

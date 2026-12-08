@@ -1,0 +1,37 @@
+{
+  "sample": "LYRE_115_vocal_fx_transition_reverse_sweep_fiiltered_G.wav",
+  "key": "G",
+  "bpm": 115,
+  "pack": "LYRE's Perfect Pop: K-Pop Edition",
+  "pack_url": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition",
+  "sample_type": "loop",
+  "tags": [
+    "fx",
+    "vocals",
+    "transitions",
+    "reverse",
+    "sweeps",
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "instruments": [
+    "fx",
+    "vocals"
+  ],
+  "genres": [
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T11:58:45.281Z",
+  "audio_file": "LYRE_115_vocal_fx_transition_reverse_sweep_fiiltered_G.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 8.385291666666667,
+  "preview_duration_seconds": 8.385
+}

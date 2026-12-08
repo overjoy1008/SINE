@@ -1,0 +1,34 @@
+{
+  "sample": "LYRE_97_vocal_gang_oh_wee_oh_saturated_anthem_Em.wav",
+  "key": "E min",
+  "bpm": 97,
+  "pack": "LYRE's Perfect Pop: K-Pop Edition",
+  "pack_url": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "distorted",
+    "pop",
+    "chants",
+    "k-pop",
+    "hyperpop"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T12:07:10.674Z",
+  "audio_file": "LYRE_97_vocal_gang_oh_wee_oh_saturated_anthem_Em.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.989375,
+  "preview_duration_seconds": 4.989
+}

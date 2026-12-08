@@ -1,0 +1,28 @@
+{
+  "sample": "LSL_150_melodic_resampled_grindhouse_march_D#m.wav",
+  "key": "D# min",
+  "bpm": 150,
+  "pack": "Latin Stacks: Live & Resampled",
+  "pack_url": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled",
+  "sample_type": "loop",
+  "tags": [
+    "music",
+    "live sounds",
+    "ensemble",
+    "latin american"
+  ],
+  "instruments": [],
+  "genres": [
+    "latin american"
+  ],
+  "duration": "0:26",
+  "source_page": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T12:05:09.443Z",
+  "audio_file": "LSL_150_melodic_resampled_grindhouse_march_D#m.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 25.626104166666668,
+  "preview_duration_seconds": 25.626
+}

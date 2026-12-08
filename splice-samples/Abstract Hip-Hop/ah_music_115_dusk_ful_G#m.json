@@ -1,0 +1,32 @@
+{
+  "sample": "ah_music_115_dusk_ful_G#m.wav",
+  "key": "G# min",
+  "bpm": 115,
+  "pack": "Abstract Hip-Hop",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/sm153-abstract-hip-hop",
+  "sample_type": "loop",
+  "tags": [
+    "music",
+    "downtempo",
+    "hip hop",
+    "trip hop",
+    "boom bap"
+  ],
+  "instruments": [],
+  "genres": [
+    "downtempo",
+    "hip hop",
+    "trip hop",
+    "boom bap"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/sm153-abstract-hip-hop/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T11:16:27.888Z",
+  "audio_file": "ah_music_115_dusk_ful_G#m.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 8.385291666666667,
+  "preview_duration_seconds": 8.385
+}

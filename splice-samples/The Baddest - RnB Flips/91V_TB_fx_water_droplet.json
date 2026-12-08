@@ -1,0 +1,33 @@
+{
+  "sample": "91V_TB_fx_water_droplet.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "The Baddest - RnB Flips",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/the-baddest-rnb-flips",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "trap",
+    "rnb",
+    "water",
+    "drill"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "trap",
+    "rnb",
+    "drill"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/91vocals/the-baddest-rnb-flips/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:52:14.740Z",
+  "audio_file": "91V_TB_fx_water_droplet.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.0448958333333334,
+  "preview_duration_seconds": 1.045
+}

@@ -1,0 +1,32 @@
+{
+  "sample": "UMRU_165_drum_loop_obnoxious.wav",
+  "key": null,
+  "bpm": 165,
+  "pack": "umru - sound cache vol 3",
+  "pack_url": "https://splice.com/sounds/packs/splice/umru-vol3-samplepack",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "drums",
+    "kicks",
+    "hyperpop"
+  ],
+  "instruments": [
+    "synth",
+    "drums",
+    "kicks"
+  ],
+  "genres": [
+    "hyperpop"
+  ],
+  "duration": "0:12",
+  "source_page": "https://splice.com/sounds/packs/splice/umru-vol3-samplepack/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T11:45:12.473Z",
+  "audio_file": "UMRU_165_drum_loop_obnoxious.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 11.676729166666666,
+  "preview_duration_seconds": 11.677
+}
