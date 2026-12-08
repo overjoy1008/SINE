@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+set -euo pipefail
+if [[ $# != 3 ]]; then
+  echo "Usage: $0 MIX.wav CATALOG.npz PREDICTIONS.json" >&2
+  exit 2
+fi
+engine=$(cd -- "$(dirname -- "$0")" && pwd)
+mix=$(realpath -e -- "$1")
+catalog=$(realpath -e -- "$2")
+destination=$3
+scratch=$(mktemp -d)
+trap 'rm -rf -- "$scratch"' EXIT
+
+bwrap --unshare-user --unshare-pid --unshare-ipc --unshare-uts --die-with-parent --clearenv \
+  --ro-bind /usr /usr --symlink usr/lib /lib --symlink usr/lib64 /lib64 \
+  --ro-bind /etc/ld.so.cache /etc/ld.so.cache --ro-bind /etc/alternatives /etc/alternatives \
+  --dev /dev --tmpfs /tmp --setenv PATH /usr/bin --setenv LC_ALL C.UTF-8 \
+  --setenv OPENBLAS_NUM_THREADS 1 --setenv PYTHONDONTWRITEBYTECODE 1 \
+  --ro-bind "$engine/audio.py" /engine/audio.py \
+  --ro-bind "$engine/search.py" /engine/search.py \
+  --ro-bind "$mix" /input/mix.wav --ro-bind "$catalog" /input/catalog.npz \
+  --bind "$scratch" /result --chdir /input \
+  /usr/bin/bash -c '
+    entries=( * )
+    [[ ${entries[*]} == "catalog.npz mix.wav" && ! -e /engine/make_demo.py ]] || exit 1
+    exec /usr/bin/python3 /engine/search.py --mix mix.wav --catalog catalog.npz --out /result/predictions.json
+  '
+cp -- "$scratch/predictions.json" "$destination"
