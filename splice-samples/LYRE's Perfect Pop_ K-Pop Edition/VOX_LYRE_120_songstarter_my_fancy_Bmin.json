@@ -1,0 +1,30 @@
+{
+  "sample": "VOX_LYRE_120_songstarter_my_fancy_Bmin.wav",
+  "key": "B min",
+  "bpm": 120,
+  "pack": "LYRE's Perfect Pop: K-Pop Edition",
+  "pack_url": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition",
+  "sample_type": "loop",
+  "tags": [
+    "pop",
+    "k-pop",
+    "hyperpop",
+    "songstarters"
+  ],
+  "instruments": [],
+  "genres": [
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T12:01:38.404Z",
+  "audio_file": "VOX_LYRE_120_songstarter_my_fancy_Bmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 8.045708333333334,
+  "preview_duration_seconds": 8.046
+}

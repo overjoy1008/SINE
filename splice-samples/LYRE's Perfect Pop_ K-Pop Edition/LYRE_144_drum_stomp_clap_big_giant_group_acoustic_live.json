@@ -1,0 +1,33 @@
+{
+  "sample": "LYRE_144_drum_stomp_clap_big_giant_group_acoustic_live.wav",
+  "key": null,
+  "bpm": 144,
+  "pack": "LYRE's Perfect Pop: K-Pop Edition",
+  "pack_url": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "pop",
+    "stripped",
+    "k-pop",
+    "hyperpop"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "duration": "0:13",
+  "source_page": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T11:59:31.938Z",
+  "audio_file": "LYRE_144_drum_stomp_clap_big_giant_group_acoustic_live.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 13.3746875,
+  "preview_duration_seconds": 13.375
+}

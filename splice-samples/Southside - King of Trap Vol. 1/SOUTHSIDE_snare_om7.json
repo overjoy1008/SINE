@@ -1,0 +1,32 @@
+{
+  "sample": "SOUTHSIDE_snare_om7.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Southside - King of Trap Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/splice/southside-king-of-trap-vol-1",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "snares",
+    "hip hop",
+    "trap"
+  ],
+  "instruments": [
+    "drums",
+    "snares"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/splice/southside-king-of-trap-vol-1/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T13:01:41.906Z",
+  "audio_file": "SOUTHSIDE_snare_om7.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.18285416666666668,
+  "preview_duration_seconds": 0.183
+}

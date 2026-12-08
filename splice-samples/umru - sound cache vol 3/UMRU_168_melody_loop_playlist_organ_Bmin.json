@@ -1,0 +1,32 @@
+{
+  "sample": "UMRU_168_melody_loop_playlist_organ_Bmin.wav",
+  "key": "B min",
+  "bpm": 168,
+  "pack": "umru - sound cache vol 3",
+  "pack_url": "https://splice.com/sounds/packs/splice/umru-vol3-samplepack",
+  "sample_type": "loop",
+  "tags": [
+    "keys",
+    "organ",
+    "melody",
+    "tonal",
+    "hyperpop"
+  ],
+  "instruments": [
+    "keys",
+    "organ"
+  ],
+  "genres": [
+    "hyperpop"
+  ],
+  "duration": "0:23",
+  "source_page": "https://splice.com/sounds/packs/splice/umru-vol3-samplepack/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T11:45:07.923Z",
+  "audio_file": "UMRU_168_melody_loop_playlist_organ_Bmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 22.88325,
+  "preview_duration_seconds": 22.883
+}

@@ -1,0 +1,32 @@
+{
+  "sample": "VR_HBD3_176_synth_bass_loop__NeuroJumps_E.wav",
+  "key": "E",
+  "bpm": 176,
+  "pack": "Virtual Riot - Heavy Bass Design Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/virtual-riot-heavy-bass-design-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "bass",
+    "dubstep",
+    "tearout dubstep"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "dubstep",
+    "tearout dubstep"
+  ],
+  "duration": "0:22",
+  "source_page": "https://splice.com/sounds/packs/disciple-samples/virtual-riot-heavy-bass-design-vol-3/samples?page=20",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T12:16:02.479Z",
+  "audio_file": "VR_HBD3_176_synth_bass_loop__NeuroJumps_E.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 21.864479166666666,
+  "preview_duration_seconds": 21.864
+}

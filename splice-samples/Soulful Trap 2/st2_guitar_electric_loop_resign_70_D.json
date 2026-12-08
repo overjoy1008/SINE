@@ -1,0 +1,38 @@
+{
+  "sample": "st2_guitar_electric_loop_resign_70_D.wav",
+  "key": "D",
+  "bpm": 70,
+  "pack": "Soulful Trap 2",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/sm223-soulful-trap-2",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "guitar",
+    "soul",
+    "electric",
+    "chords",
+    "trap",
+    "rnb",
+    "neo soul"
+  ],
+  "instruments": [
+    "guitar"
+  ],
+  "genres": [
+    "hip hop",
+    "soul",
+    "trap",
+    "rnb",
+    "neo soul"
+  ],
+  "duration": "0:14",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/sm223-soulful-trap-2/samples?page=12",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T03:31:01.165Z",
+  "audio_file": "st2_guitar_electric_loop_resign_70_D.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 13.740395833333332,
+  "preview_duration_seconds": 13.74
+}

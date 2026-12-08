@@ -1,0 +1,33 @@
+{
+  "sample": "UMRU_fx_texture_carbon_drainage_system.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "umru - sound cache vol 3",
+  "pack_url": "https://splice.com/sounds/packs/splice/umru-vol3-samplepack",
+  "sample_type": "loop",
+  "tags": [
+    "fx",
+    "textures",
+    "experimental",
+    "game audio",
+    "hyperpop"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "experimental",
+    "game audio",
+    "hyperpop"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/splice/umru-vol3-samplepack/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T11:47:02.432Z",
+  "audio_file": "UMRU_fx_texture_carbon_drainage_system.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.231833333333333,
+  "preview_duration_seconds": 4.232
+}

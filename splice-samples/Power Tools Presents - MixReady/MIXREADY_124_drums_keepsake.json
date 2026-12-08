@@ -1,0 +1,29 @@
+{
+  "sample": "MIXREADY_124_drums_keepsake.wav",
+  "key": null,
+  "bpm": 124,
+  "pack": "Power Tools Presents - MixReady",
+  "pack_url": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "grooves",
+    "pop"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T11:05:14.149Z",
+  "audio_file": "MIXREADY_124_drums_keepsake.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 7.784479166666666,
+  "preview_duration_seconds": 7.784
+}

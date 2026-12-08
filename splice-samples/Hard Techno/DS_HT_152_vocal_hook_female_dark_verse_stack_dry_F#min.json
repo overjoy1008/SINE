@@ -1,0 +1,37 @@
+{
+  "sample": "DS_HT_152_vocal_hook_female_dark_verse_stack_dry_F#min.wav",
+  "key": "F# min",
+  "bpm": 152,
+  "pack": "Hard Techno",
+  "pack_url": "https://splice.com/sounds/packs/dropgun-samples/hard-techno-2",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "techno",
+    "edm",
+    "female",
+    "dry",
+    "hard techno",
+    "layered",
+    "hooks",
+    "verse"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "techno",
+    "edm",
+    "hard techno"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/dropgun-samples/hard-techno-2/samples?page=15",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T12:42:28.489Z",
+  "audio_file": "DS_HT_152_vocal_hook_female_dark_verse_stack_dry_F#min.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 6.34775,
+  "preview_duration_seconds": 6.348
+}

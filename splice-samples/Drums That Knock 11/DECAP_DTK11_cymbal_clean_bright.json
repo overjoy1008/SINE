@@ -1,0 +1,37 @@
+{
+  "sample": "DECAP_DTK11_cymbal_clean_bright.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Drums That Knock 11",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "hats",
+    "hip hop",
+    "cymbals",
+    "trap",
+    "pop",
+    "bright"
+  ],
+  "instruments": [
+    "drums",
+    "hats",
+    "cymbals"
+  ],
+  "genres": [
+    "hip hop",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11/samples?page=9",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:30:37.001Z",
+  "audio_file": "DECAP_DTK11_cymbal_clean_bright.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.533875,
+  "preview_duration_seconds": 2.534
+}

@@ -1,0 +1,32 @@
+{
+  "sample": "SOUTHSIDE_140_synth_melody_911_verse_D#min.wav",
+  "key": "D# min",
+  "bpm": 140,
+  "pack": "Southside - King of Trap Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/splice/southside-king-of-trap-vol-1",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "hip hop",
+    "melody",
+    "trap",
+    "verse"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:14",
+  "source_page": "https://splice.com/sounds/packs/splice/southside-king-of-trap-vol-1/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T13:02:11.558Z",
+  "audio_file": "SOUTHSIDE_140_synth_melody_911_verse_D#min.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 13.740395833333332,
+  "preview_duration_seconds": 13.74
+}

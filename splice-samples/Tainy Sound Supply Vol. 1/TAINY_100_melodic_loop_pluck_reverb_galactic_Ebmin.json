@@ -1,0 +1,36 @@
+{
+  "sample": "TAINY_100_melodic_loop_pluck_reverb_galactic_Ebmin.wav",
+  "key": "D# min",
+  "bpm": 100,
+  "pack": "Tainy Sound Supply Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/splice/tainy-pack",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "melody",
+    "plucks",
+    "reggaeton",
+    "trap",
+    "wet",
+    "pop"
+  ],
+  "instruments": [
+    "synth",
+    "plucks"
+  ],
+  "genres": [
+    "reggaeton",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/packs/splice/tainy-pack/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T11:43:22.609Z",
+  "audio_file": "TAINY_100_melodic_loop_pluck_reverb_galactic_Ebmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 9.624,
+  "preview_duration_seconds": 9.624
+}

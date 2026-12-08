@@ -1,0 +1,34 @@
+{
+  "sample": "LYRE_100_vocal_gang_oh_woah_ey_oh_kids_chant_dry_Dmaj.wav",
+  "key": "D maj",
+  "bpm": 100,
+  "pack": "LYRE's Perfect Pop: K-Pop Edition",
+  "pack_url": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "dry",
+    "pop",
+    "chants",
+    "k-pop",
+    "hyperpop"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T11:58:15.093Z",
+  "audio_file": "LYRE_100_vocal_gang_oh_woah_ey_oh_kids_chant_dry_Dmaj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.832645833333333,
+  "preview_duration_seconds": 4.833
+}

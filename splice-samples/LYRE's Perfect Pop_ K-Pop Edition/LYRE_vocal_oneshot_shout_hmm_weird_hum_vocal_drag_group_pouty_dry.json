@@ -1,0 +1,34 @@
+{
+  "sample": "LYRE_vocal_oneshot_shout_hmm_weird_hum_vocal_drag_group_pouty_dry.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "LYRE's Perfect Pop: K-Pop Edition",
+  "pack_url": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition",
+  "sample_type": "one-shot",
+  "tags": [
+    "vocals",
+    "dry",
+    "shouts",
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T12:07:22.947Z",
+  "audio_file": "LYRE_vocal_oneshot_shout_hmm_weird_hum_vocal_drag_group_pouty_dry.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.6644791666666667,
+  "preview_duration_seconds": 2.664
+}

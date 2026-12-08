@@ -1,0 +1,31 @@
+{
+  "sample": "LSL_snare_white_rum.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Latin Stacks: Live & Resampled",
+  "pack_url": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "snares",
+    "live sounds",
+    "latin american"
+  ],
+  "instruments": [
+    "drums",
+    "snares"
+  ],
+  "genres": [
+    "latin american"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T12:04:45.342Z",
+  "audio_file": "LSL_snare_white_rum.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.33958333333333335,
+  "preview_duration_seconds": 0.34
+}

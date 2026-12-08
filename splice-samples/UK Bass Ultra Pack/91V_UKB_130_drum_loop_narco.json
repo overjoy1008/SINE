@@ -1,0 +1,35 @@
+{
+  "sample": "91V_UKB_130_drum_loop_narco.wav",
+  "key": null,
+  "bpm": 130,
+  "pack": "UK Bass Ultra Pack",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "grooves",
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T11:24:02.314Z",
+  "audio_file": "91V_UKB_130_drum_loop_narco.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 7.418770833333333,
+  "preview_duration_seconds": 7.419
+}

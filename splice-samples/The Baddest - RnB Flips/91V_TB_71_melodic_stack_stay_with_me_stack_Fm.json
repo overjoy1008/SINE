@@ -1,0 +1,30 @@
+{
+  "sample": "91V_TB_71_melodic_stack_stay_with_me_stack_Fm.wav",
+  "key": "F min",
+  "bpm": 71,
+  "pack": "The Baddest - RnB Flips",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/the-baddest-rnb-flips",
+  "sample_type": "loop",
+  "tags": [
+    "trap",
+    "rnb",
+    "drill",
+    "melodic stack"
+  ],
+  "instruments": [],
+  "genres": [
+    "trap",
+    "rnb",
+    "drill"
+  ],
+  "duration": "0:14",
+  "source_page": "https://splice.com/sounds/packs/91vocals/the-baddest-rnb-flips/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:52:24.969Z",
+  "audio_file": "91V_TB_71_melodic_stack_stay_with_me_stack_Fm.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 13.557541666666667,
+  "preview_duration_seconds": 13.558
+}

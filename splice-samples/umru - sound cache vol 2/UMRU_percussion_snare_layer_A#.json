@@ -1,0 +1,38 @@
+{
+  "sample": "UMRU_percussion_snare_layer_A#.wav",
+  "key": "A#",
+  "bpm": null,
+  "pack": "umru - sound cache vol 2",
+  "pack_url": "https://splice.com/sounds/packs/splice/umru-sound-cache-vol-2",
+  "sample_type": "one-shot",
+  "tags": [
+    "percussion",
+    "drums",
+    "snares",
+    "pop",
+    "future bass",
+    "trap edm",
+    "hyperpop"
+  ],
+  "instruments": [
+    "percussion",
+    "drums",
+    "snares"
+  ],
+  "genres": [
+    "pop",
+    "future bass",
+    "trap edm",
+    "hyperpop"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/splice/umru-sound-cache-vol-2/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T00:58:34.771Z",
+  "audio_file": "UMRU_percussion_snare_layer_A#.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.5150833333333333,
+  "preview_duration_seconds": 1.515
+}

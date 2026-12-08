@@ -1,0 +1,41 @@
+{
+  "sample": "91V_UKB_140_electric_piano_rampage_chords_stabs_Am.wav",
+  "key": "A min",
+  "bpm": 140,
+  "pack": "UK Bass Ultra Pack",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack",
+  "sample_type": "loop",
+  "tags": [
+    "keys",
+    "piano",
+    "electric",
+    "chords",
+    "stabs",
+    "electric piano",
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "instruments": [
+    "keys",
+    "piano",
+    "electric piano"
+  ],
+  "genres": [
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack/samples?page=9",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T11:29:06.553Z",
+  "audio_file": "91V_UKB_140_electric_piano_rampage_chords_stabs_Am.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 6.8963125,
+  "preview_duration_seconds": 6.896
+}

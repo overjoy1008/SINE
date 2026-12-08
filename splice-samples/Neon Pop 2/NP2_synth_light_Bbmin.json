@@ -1,0 +1,32 @@
+{
+  "sample": "NP2_synth_light_Bbmin.wav",
+  "key": "A# min",
+  "bpm": null,
+  "pack": "Neon Pop 2",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/neon-pop-2",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "pop",
+    "synthwave",
+    "synth-pop"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "pop",
+    "synthwave",
+    "synth-pop"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/neon-pop-2/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T13:17:23.120Z",
+  "audio_file": "NP2_synth_light_Bbmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 5.1461041666666665,
+  "preview_duration_seconds": 5.146
+}

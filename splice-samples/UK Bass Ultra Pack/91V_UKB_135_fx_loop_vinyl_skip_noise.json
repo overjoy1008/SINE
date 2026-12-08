@@ -1,0 +1,36 @@
+{
+  "sample": "91V_UKB_135_fx_loop_vinyl_skip_noise.wav",
+  "key": null,
+  "bpm": 135,
+  "pack": "UK Bass Ultra Pack",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack",
+  "sample_type": "loop",
+  "tags": [
+    "fx",
+    "noise",
+    "vinyl",
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack/samples?page=9",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T11:28:21.356Z",
+  "audio_file": "91V_UKB_135_fx_loop_vinyl_skip_noise.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.6048958333333334,
+  "preview_duration_seconds": 3.605
+}

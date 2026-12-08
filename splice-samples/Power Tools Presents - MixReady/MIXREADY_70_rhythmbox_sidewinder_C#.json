@@ -1,0 +1,26 @@
+{
+  "sample": "MIXREADY_70_rhythmbox_sidewinder_C#.wav",
+  "key": "C#",
+  "bpm": 70,
+  "pack": "Power Tools Presents - MixReady",
+  "pack_url": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready",
+  "sample_type": "loop",
+  "tags": [
+    "pop",
+    "drum machine"
+  ],
+  "instruments": [],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T10:58:16.698Z",
+  "audio_file": "MIXREADY_70_rhythmbox_sidewinder_C#.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 6.8963125,
+  "preview_duration_seconds": 6.896
+}

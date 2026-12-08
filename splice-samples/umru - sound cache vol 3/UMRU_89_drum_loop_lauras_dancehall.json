@@ -1,0 +1,32 @@
+{
+  "sample": "UMRU_89_drum_loop_lauras_dancehall.wav",
+  "key": null,
+  "bpm": 89,
+  "pack": "umru - sound cache vol 3",
+  "pack_url": "https://splice.com/sounds/packs/splice/umru-vol3-samplepack",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "drums",
+    "kicks",
+    "hyperpop"
+  ],
+  "instruments": [
+    "synth",
+    "drums",
+    "kicks"
+  ],
+  "genres": [
+    "hyperpop"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/splice/umru-vol3-samplepack/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T11:44:37.853Z",
+  "audio_file": "UMRU_89_drum_loop_lauras_dancehall.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 5.433458333333333,
+  "preview_duration_seconds": 5.433
+}

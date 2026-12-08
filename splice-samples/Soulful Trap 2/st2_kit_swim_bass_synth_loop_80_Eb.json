@@ -1,0 +1,40 @@
+{
+  "sample": "st2_kit_swim_bass_synth_loop_80_Eb.wav",
+  "key": "D#",
+  "bpm": 80,
+  "pack": "Soulful Trap 2",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/sm223-soulful-trap-2",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "bass",
+    "hip hop",
+    "soul",
+    "sub",
+    "trap",
+    "rnb",
+    "neo soul"
+  ],
+  "instruments": [
+    "synth",
+    "bass",
+    "sub"
+  ],
+  "genres": [
+    "hip hop",
+    "soul",
+    "trap",
+    "rnb",
+    "neo soul"
+  ],
+  "duration": "0:12",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/sm223-soulful-trap-2/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T03:16:13.538Z",
+  "audio_file": "st2_kit_swim_bass_synth_loop_80_Eb.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 12.0424375,
+  "preview_duration_seconds": 12.042
+}

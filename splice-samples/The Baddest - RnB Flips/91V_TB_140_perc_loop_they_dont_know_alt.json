@@ -1,0 +1,32 @@
+{
+  "sample": "91V_TB_140_perc_loop_they_dont_know_alt.wav",
+  "key": null,
+  "bpm": 140,
+  "pack": "The Baddest - RnB Flips",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/the-baddest-rnb-flips",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "trap",
+    "rnb",
+    "drill"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "trap",
+    "rnb",
+    "drill"
+  ],
+  "duration": "0:14",
+  "source_page": "https://splice.com/sounds/packs/91vocals/the-baddest-rnb-flips/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:56:57.158Z",
+  "audio_file": "91V_TB_140_perc_loop_they_dont_know_alt.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 13.740395833333332,
+  "preview_duration_seconds": 13.74
+}

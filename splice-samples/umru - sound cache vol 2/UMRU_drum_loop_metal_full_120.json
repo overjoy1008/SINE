@@ -1,0 +1,35 @@
+{
+  "sample": "UMRU_drum_loop_metal_full_120.wav",
+  "key": null,
+  "bpm": 120,
+  "pack": "umru - sound cache vol 2",
+  "pack_url": "https://splice.com/sounds/packs/splice/umru-sound-cache-vol-2",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "grooves",
+    "pop",
+    "future bass",
+    "trap edm",
+    "hyperpop"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "pop",
+    "future bass",
+    "trap edm",
+    "hyperpop"
+  ],
+  "duration": "0:16",
+  "source_page": "https://splice.com/sounds/packs/splice/umru-sound-cache-vol-2/samples?page=9",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T00:58:20.898Z",
+  "audio_file": "UMRU_drum_loop_metal_full_120.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 16.039166666666667,
+  "preview_duration_seconds": 16.039
+}

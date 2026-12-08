@@ -1,0 +1,32 @@
+{
+  "sample": "MIXREADY_117_top_glitch_dark_electric.wav",
+  "key": null,
+  "bpm": 117,
+  "pack": "Power Tools Presents - MixReady",
+  "pack_url": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "fx",
+    "tops",
+    "glitch",
+    "pop"
+  ],
+  "instruments": [
+    "drums",
+    "fx"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T10:56:40.735Z",
+  "audio_file": "MIXREADY_117_top_glitch_dark_electric.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 8.2546875,
+  "preview_duration_seconds": 8.255
+}

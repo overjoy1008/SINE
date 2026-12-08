@@ -1,0 +1,34 @@
+{
+  "sample": "BB3_melodic_slowroast_Amin.wav",
+  "key": "A min",
+  "bpm": null,
+  "pack": "Breaks & Beats 3",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/breaks-and-beats-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "hip hop",
+    "keys",
+    "chillout",
+    "lo-fi hip hop",
+    "future soul"
+  ],
+  "instruments": [
+    "keys"
+  ],
+  "genres": [
+    "hip hop",
+    "chillout",
+    "lo-fi hip hop",
+    "future soul"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/breaks-and-beats-3/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T00:37:24.686Z",
+  "audio_file": "BB3_melodic_slowroast_Amin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.474270833333333,
+  "preview_duration_seconds": 3.474
+}

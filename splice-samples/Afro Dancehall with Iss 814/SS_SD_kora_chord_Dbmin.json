@@ -1,0 +1,36 @@
+{
+  "sample": "SS_SD_kora_chord_Dbmin.wav",
+  "key": "C# min",
+  "bpm": null,
+  "pack": "Afro Dancehall with Iss 814",
+  "pack_url": "https://splice.com/sounds/packs/splice-sessions/ss_afro_dancehall_iss814",
+  "sample_type": "one-shot",
+  "tags": [
+    "chords",
+    "plucks",
+    "dancehall",
+    "african",
+    "afropop & afrobeats",
+    "strings",
+    "kora"
+  ],
+  "instruments": [
+    "plucks",
+    "strings"
+  ],
+  "genres": [
+    "dancehall",
+    "african",
+    "afropop & afrobeats"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/splice-sessions/ss_afro_dancehall_iss814/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T10:00:55.023Z",
+  "audio_file": "SS_SD_kora_chord_Dbmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.761625,
+  "preview_duration_seconds": 3.762
+}

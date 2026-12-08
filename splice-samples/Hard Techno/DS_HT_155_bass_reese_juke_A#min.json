@@ -1,0 +1,35 @@
+{
+  "sample": "DS_HT_155_bass_reese_juke_A#min.wav",
+  "key": "A# min",
+  "bpm": 155,
+  "pack": "Hard Techno",
+  "pack_url": "https://splice.com/sounds/packs/dropgun-samples/hard-techno-2",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "bass",
+    "techno",
+    "edm",
+    "reese",
+    "hard techno"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "techno",
+    "edm",
+    "hard techno"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/dropgun-samples/hard-techno-2/samples?page=14",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T12:40:39.146Z",
+  "audio_file": "DS_HT_155_bass_reese_juke_A#min.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 6.24325,
+  "preview_duration_seconds": 6.243
+}

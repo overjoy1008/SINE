@@ -1,0 +1,38 @@
+{
+  "sample": "DECAP_DTK11_145_piano_loop_arp_dark_lofi_dirty_Gmin.wav",
+  "key": "G min",
+  "bpm": 145,
+  "pack": "Drums That Knock 11",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "keys",
+    "piano",
+    "arp",
+    "trap",
+    "pop",
+    "dirty",
+    "lo-fi"
+  ],
+  "instruments": [
+    "keys",
+    "piano",
+    "arp"
+  ],
+  "genres": [
+    "hip hop",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:13",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11/samples?page=12",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:34:07.731Z",
+  "audio_file": "DECAP_DTK11_145_piano_loop_arp_dark_lofi_dirty_Gmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 13.2701875,
+  "preview_duration_seconds": 13.27
+}

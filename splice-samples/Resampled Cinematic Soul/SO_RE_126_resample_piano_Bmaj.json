@@ -1,0 +1,45 @@
+{
+  "sample": "SO_RE_126_resample_piano_Bmaj.wav",
+  "key": "B maj",
+  "bpm": 126,
+  "pack": "Resampled Cinematic Soul",
+  "pack_url": "https://splice.com/sounds/packs/splice-originals/so_resampled_cinematic_soul",
+  "sample_type": "loop",
+  "tags": [
+    "music",
+    "live sounds",
+    "vocals",
+    "cinematic",
+    "keys",
+    "piano",
+    "staccato",
+    "soul",
+    "chords",
+    "rnb",
+    "layered",
+    "neo soul",
+    "resampled",
+    "70s"
+  ],
+  "instruments": [
+    "vocals",
+    "keys",
+    "piano"
+  ],
+  "genres": [
+    "cinematic",
+    "soul",
+    "rnb",
+    "neo soul"
+  ],
+  "duration": "0:15",
+  "source_page": "https://splice.com/sounds/packs/splice-originals/so_resampled_cinematic_soul/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T02:28:10.607Z",
+  "audio_file": "SO_RE_126_resample_piano_Bmaj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 15.281625,
+  "preview_duration_seconds": 15.282
+}

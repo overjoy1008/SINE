@@ -1,0 +1,36 @@
+{
+  "sample": "NP2_100_vocal_reflect_C#maj.wav",
+  "key": "C# maj",
+  "bpm": 100,
+  "pack": "Neon Pop 2",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/neon-pop-2",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "wet",
+    "pop",
+    "adlib",
+    "chops",
+    "pitched",
+    "synthwave",
+    "synth-pop"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "pop",
+    "synthwave",
+    "synth-pop"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/neon-pop-2/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T13:17:52.817Z",
+  "audio_file": "NP2_100_vocal_reflect_C#maj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 9.639166666666666,
+  "preview_duration_seconds": 9.639
+}

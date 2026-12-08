@@ -1,0 +1,33 @@
+{
+  "sample": "DS_VAH_124_drum_top_solaris.wav",
+  "key": null,
+  "bpm": 124,
+  "pack": "Vocal Afro House",
+  "pack_url": "https://splice.com/sounds/packs/dropgun-samples/vocal-afro-house",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "tops",
+    "deep house",
+    "house",
+    "afro house"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "deep house",
+    "house",
+    "afro house"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/dropgun-samples/vocal-afro-house/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T11:04:05.765Z",
+  "audio_file": "DS_VAH_124_drum_top_solaris.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.9183541666666666,
+  "preview_duration_seconds": 3.918
+}

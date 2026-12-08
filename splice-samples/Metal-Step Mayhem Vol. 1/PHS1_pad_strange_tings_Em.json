@@ -1,0 +1,31 @@
+{
+  "sample": "PHS1_pad_strange_tings_Em.wav",
+  "key": "E min",
+  "bpm": 75,
+  "pack": "Metal-Step Mayhem Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/metal-step-mayhem",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "pads",
+    "heavy metal",
+    "tearout dubstep"
+  ],
+  "instruments": [
+    "synth"
+  ],
+  "genres": [
+    "heavy metal",
+    "tearout dubstep"
+  ],
+  "duration": "0:26",
+  "source_page": "https://splice.com/sounds/packs/disciple-samples/metal-step-mayhem/samples?page=18",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T12:55:36.222Z",
+  "audio_file": "PHS1_pad_strange_tings_Em.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 25.626104166666668,
+  "preview_duration_seconds": 25.626
+}

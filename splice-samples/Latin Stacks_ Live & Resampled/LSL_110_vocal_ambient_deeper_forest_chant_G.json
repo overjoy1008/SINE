@@ -1,0 +1,32 @@
+{
+  "sample": "LSL_110_vocal_ambient_deeper_forest_chant_G.wav",
+  "key": "G",
+  "bpm": 110,
+  "pack": "Latin Stacks: Live & Resampled",
+  "pack_url": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled",
+  "sample_type": "loop",
+  "tags": [
+    "live sounds",
+    "vocals",
+    "ambient",
+    "latin american",
+    "chants"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "ambient",
+    "latin american"
+  ],
+  "duration": "0:17",
+  "source_page": "https://splice.com/sounds/packs/capsun-proaudio/cpa-latin-stacks-live-and-resampled/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T12:03:54.472Z",
+  "audio_file": "LSL_110_vocal_ambient_deeper_forest_chant_G.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 17.502020833333333,
+  "preview_duration_seconds": 17.502
+}

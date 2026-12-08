@@ -1,0 +1,34 @@
+{
+  "sample": "V_RIOT_MDSTP_hihat_closed_doubleagent.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Virtual Riot x Modestep: Spicy Riddim Drums Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/virtual-riot-modestep-spicy-riddim-drums-1",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "hats",
+    "closed",
+    "drumstep",
+    "tearout dubstep",
+    "riddim dubstep"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "drumstep",
+    "tearout dubstep"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/disciple-samples/virtual-riot-modestep-spicy-riddim-drums-1/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T11:35:28.640Z",
+  "audio_file": "V_RIOT_MDSTP_hihat_closed_doubleagent.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.20897916666666666,
+  "preview_duration_seconds": 0.209
+}

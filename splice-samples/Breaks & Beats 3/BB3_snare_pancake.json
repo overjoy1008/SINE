@@ -1,0 +1,36 @@
+{
+  "sample": "BB3_snare_pancake.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Breaks & Beats 3",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/breaks-and-beats-3",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "snares",
+    "hip hop",
+    "chillout",
+    "lo-fi hip hop",
+    "future soul"
+  ],
+  "instruments": [
+    "drums",
+    "snares"
+  ],
+  "genres": [
+    "hip hop",
+    "chillout",
+    "lo-fi hip hop",
+    "future soul"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/breaks-and-beats-3/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T00:36:40.537Z",
+  "audio_file": "BB3_snare_pancake.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.31345833333333334,
+  "preview_duration_seconds": 0.313
+}

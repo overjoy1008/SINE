@@ -1,0 +1,34 @@
+{
+  "sample": "91V_TB_fx_impact_allure_soft.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "The Baddest - RnB Flips",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/the-baddest-rnb-flips",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "impacts",
+    "trap",
+    "rnb",
+    "soft",
+    "drill"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "trap",
+    "rnb",
+    "drill"
+  ],
+  "duration": "0:05",
+  "source_page": "https://splice.com/sounds/packs/91vocals/the-baddest-rnb-flips/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T02:01:43.854Z",
+  "audio_file": "91V_TB_fx_impact_allure_soft.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.571416666666667,
+  "preview_duration_seconds": 4.571
+}

@@ -1,0 +1,29 @@
+{
+  "sample": "MIXREADY_98_drums_tipsee_simple.wav",
+  "key": null,
+  "bpm": 98,
+  "pack": "Power Tools Presents - MixReady",
+  "pack_url": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "grooves",
+    "pop"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T10:57:05.168Z",
+  "audio_file": "MIXREADY_98_drums_tipsee_simple.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 9.822020833333333,
+  "preview_duration_seconds": 9.822
+}

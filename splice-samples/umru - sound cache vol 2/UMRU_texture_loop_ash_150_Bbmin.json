@@ -1,0 +1,35 @@
+{
+  "sample": "UMRU_texture_loop_ash_150_Bbmin.wav",
+  "key": "A# min",
+  "bpm": 150,
+  "pack": "umru - sound cache vol 2",
+  "pack_url": "https://splice.com/sounds/packs/splice/umru-sound-cache-vol-2",
+  "sample_type": "loop",
+  "tags": [
+    "fx",
+    "textures",
+    "pop",
+    "future bass",
+    "trap edm",
+    "hyperpop"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "pop",
+    "future bass",
+    "trap edm",
+    "hyperpop"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/splice/umru-sound-cache-vol-2/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T00:55:05.314Z",
+  "audio_file": "UMRU_texture_loop_ash_150_Bbmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 6.452229166666666,
+  "preview_duration_seconds": 6.452
+}

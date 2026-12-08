@@ -1,0 +1,33 @@
+{
+  "sample": "DECAP_percussion_loop_tic_toc_lofi_98.wav",
+  "key": null,
+  "bpm": 98,
+  "pack": "DECAP - Drums That Knock Vol. 7",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-7",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "drums",
+    "tops",
+    "hip hop",
+    "trap"
+  ],
+  "instruments": [
+    "percussion",
+    "drums"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-7/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T14:19:31.461Z",
+  "audio_file": "DECAP_percussion_loop_tic_toc_lofi_98.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.481625,
+  "preview_duration_seconds": 2.482
+}

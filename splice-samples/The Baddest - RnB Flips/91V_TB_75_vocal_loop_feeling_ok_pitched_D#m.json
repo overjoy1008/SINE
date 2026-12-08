@@ -1,0 +1,33 @@
+{
+  "sample": "91V_TB_75_vocal_loop_feeling_ok_pitched_D#m.wav",
+  "key": "D# min",
+  "bpm": 75,
+  "pack": "The Baddest - RnB Flips",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/the-baddest-rnb-flips",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "trap",
+    "rnb",
+    "processed",
+    "drill"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "trap",
+    "rnb",
+    "drill"
+  ],
+  "duration": "0:13",
+  "source_page": "https://splice.com/sounds/packs/91vocals/the-baddest-rnb-flips/samples?page=8",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T02:04:51.388Z",
+  "audio_file": "91V_TB_75_vocal_loop_feeling_ok_pitched_D#m.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 12.826104166666667,
+  "preview_duration_seconds": 12.826
+}

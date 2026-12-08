@@ -1,0 +1,37 @@
+{
+  "sample": "LYRE_112_piano_electric_funky_kpop_Dmin.wav",
+  "key": "D min",
+  "bpm": 112,
+  "pack": "LYRE's Perfect Pop: K-Pop Edition",
+  "pack_url": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition",
+  "sample_type": "loop",
+  "tags": [
+    "keys",
+    "piano",
+    "electric piano",
+    "pop",
+    "funky",
+    "k-pop",
+    "hyperpop"
+  ],
+  "instruments": [
+    "keys",
+    "piano",
+    "electric piano"
+  ],
+  "genres": [
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "duration": "0:09",
+  "source_page": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T12:07:21.139Z",
+  "audio_file": "LYRE_112_piano_electric_funky_kpop_Dmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 8.620395833333333,
+  "preview_duration_seconds": 8.62
+}

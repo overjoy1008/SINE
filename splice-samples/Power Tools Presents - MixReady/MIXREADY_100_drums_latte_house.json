@@ -1,0 +1,31 @@
+{
+  "sample": "MIXREADY_100_drums_latte_house.wav",
+  "key": null,
+  "bpm": 100,
+  "pack": "Power Tools Presents - MixReady",
+  "pack_url": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "house",
+    "grooves",
+    "pop"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "house",
+    "pop"
+  ],
+  "duration": "0:09",
+  "source_page": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T10:57:06.813Z",
+  "audio_file": "MIXREADY_100_drums_latte_house.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 9.012229166666666,
+  "preview_duration_seconds": 9.012
+}

@@ -1,0 +1,40 @@
+{
+  "sample": "SO_RE_150_wind_stack_azuki_stabs_Fmin.wav",
+  "key": "F min",
+  "bpm": 150,
+  "pack": "Resampled Cinematic Soul",
+  "pack_url": "https://splice.com/sounds/packs/splice-originals/so_resampled_cinematic_soul",
+  "sample_type": "loop",
+  "tags": [
+    "brass & woodwinds",
+    "horns",
+    "live sounds",
+    "cinematic",
+    "ensemble",
+    "soul",
+    "stabs",
+    "rnb",
+    "layered",
+    "neo soul",
+    "70s"
+  ],
+  "instruments": [
+    "brass & woodwinds"
+  ],
+  "genres": [
+    "cinematic",
+    "soul",
+    "rnb",
+    "neo soul"
+  ],
+  "duration": "0:27",
+  "source_page": "https://splice.com/sounds/packs/splice-originals/so_resampled_cinematic_soul/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T02:33:05.139Z",
+  "audio_file": "SO_RE_150_wind_stack_azuki_stabs_Fmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 27.245708333333333,
+  "preview_duration_seconds": 27.246
+}

@@ -1,0 +1,31 @@
+{
+  "sample": "VR_HBD3_150_top_loop_CreativeBuild3.wav",
+  "key": null,
+  "bpm": 150,
+  "pack": "Virtual Riot - Heavy Bass Design Vol. 3",
+  "pack_url": "https://splice.com/sounds/packs/disciple-samples/virtual-riot-heavy-bass-design-vol-3",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "tops",
+    "dubstep",
+    "tearout dubstep"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "dubstep",
+    "tearout dubstep"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/disciple-samples/virtual-riot-heavy-bass-design-vol-3/samples?page=14",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T12:10:26.615Z",
+  "audio_file": "VR_HBD3_150_top_loop_CreativeBuild3.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 6.426104166666667,
+  "preview_duration_seconds": 6.426
+}

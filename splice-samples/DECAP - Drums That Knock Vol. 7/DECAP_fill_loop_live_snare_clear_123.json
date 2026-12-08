@@ -1,0 +1,33 @@
+{
+  "sample": "DECAP_fill_loop_live_snare_clear_123.wav",
+  "key": null,
+  "bpm": 123,
+  "pack": "DECAP - Drums That Knock Vol. 7",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-7",
+  "sample_type": "loop",
+  "tags": [
+    "drums",
+    "snares",
+    "hip hop",
+    "fills",
+    "trap"
+  ],
+  "instruments": [
+    "drums",
+    "snares"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-7/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T14:22:42.896Z",
+  "audio_file": "DECAP_fill_loop_live_snare_clear_123.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.0187708333333334,
+  "preview_duration_seconds": 1.019
+}

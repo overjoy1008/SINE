@@ -1,0 +1,36 @@
+{
+  "sample": "DECAP_DTK11_hihat_open_bright_thin.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Drums That Knock 11",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "hats",
+    "hip hop",
+    "open",
+    "trap",
+    "pop",
+    "bright"
+  ],
+  "instruments": [
+    "drums",
+    "hats"
+  ],
+  "genres": [
+    "hip hop",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:22:37.049Z",
+  "audio_file": "DECAP_DTK11_hihat_open_bright_thin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.7314166666666667,
+  "preview_duration_seconds": 0.731
+}

@@ -1,0 +1,38 @@
+{
+  "sample": "PercLoop_BananaCigarette_110.wav",
+  "key": null,
+  "bpm": 110,
+  "pack": "Televisor Nu Disco Dynamite",
+  "pack_url": "https://splice.com/sounds/packs/black-octopus/black-octopus-sound-televisor-nu-disco-dynamite",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "house",
+    "disco",
+    "pop",
+    "nu disco",
+    "indie dance",
+    "french house"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "house",
+    "disco",
+    "pop",
+    "nu disco",
+    "indie dance",
+    "french house"
+  ],
+  "duration": "0:04",
+  "source_page": "https://splice.com/sounds/packs/black-octopus/black-octopus-sound-televisor-nu-disco-dynamite/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T10:14:20.283Z",
+  "audio_file": "PercLoop_BananaCigarette_110.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 4.4146875,
+  "preview_duration_seconds": 4.415
+}

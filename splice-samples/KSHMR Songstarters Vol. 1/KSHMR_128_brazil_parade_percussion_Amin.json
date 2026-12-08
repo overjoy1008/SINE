@@ -1,0 +1,31 @@
+{
+  "sample": "KSHMR_128_brazil_parade_percussion_Amin.wav",
+  "key": "A min",
+  "bpm": 128,
+  "pack": "KSHMR Songstarters Vol. 1",
+  "pack_url": "https://splice.com/sounds/packs/dharma-studio/kshmr-song-starters",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "tops",
+    "hip hop",
+    "pop"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "hip hop",
+    "pop"
+  ],
+  "duration": "0:08",
+  "source_page": "https://splice.com/sounds/packs/dharma-studio/kshmr-song-starters/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:17:14.554Z",
+  "audio_file": "KSHMR_128_brazil_parade_percussion_Amin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 7.549375,
+  "preview_duration_seconds": 7.549
+}

@@ -1,0 +1,30 @@
+{
+  "sample": "DECAP_DTK11_125_songstarter_drama_eerie_Cmin.wav",
+  "key": "C min",
+  "bpm": 125,
+  "pack": "Drums That Knock 11",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11",
+  "sample_type": "loop",
+  "tags": [
+    "hip hop",
+    "trap",
+    "pop",
+    "songstarters"
+  ],
+  "instruments": [],
+  "genres": [
+    "hip hop",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:15",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11/samples?page=5",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:26:25.978Z",
+  "audio_file": "DECAP_DTK11_125_songstarter_drama_eerie_Cmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 15.386104166666666,
+  "preview_duration_seconds": 15.386
+}

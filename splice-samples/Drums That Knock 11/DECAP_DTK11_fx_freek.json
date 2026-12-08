@@ -1,0 +1,32 @@
+{
+  "sample": "DECAP_DTK11_fx_freek.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Drums That Knock 11",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "hip hop",
+    "trap",
+    "pop"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "hip hop",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:32:23.255Z",
+  "audio_file": "DECAP_DTK11_fx_freek.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.899583333333333,
+  "preview_duration_seconds": 2.9
+}

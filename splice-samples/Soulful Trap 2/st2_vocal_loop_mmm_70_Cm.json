@@ -1,0 +1,40 @@
+{
+  "sample": "st2_vocal_loop_mmm_70_Cm.wav",
+  "key": "C min",
+  "bpm": 70,
+  "pack": "Soulful Trap 2",
+  "pack_url": "https://splice.com/sounds/packs/sample-magic/sm223-soulful-trap-2",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "hip hop",
+    "soul",
+    "female",
+    "trap",
+    "wet",
+    "rnb",
+    "riffs",
+    "pitched",
+    "neo soul"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "hip hop",
+    "soul",
+    "trap",
+    "rnb",
+    "neo soul"
+  ],
+  "duration": "0:14",
+  "source_page": "https://splice.com/sounds/packs/sample-magic/sm223-soulful-trap-2/samples?page=13",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T03:31:14.816Z",
+  "audio_file": "st2_vocal_loop_mmm_70_Cm.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 13.740395833333332,
+  "preview_duration_seconds": 13.74
+}

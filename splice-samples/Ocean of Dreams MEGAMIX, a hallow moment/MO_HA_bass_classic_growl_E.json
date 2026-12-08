@@ -1,0 +1,40 @@
+{
+  "sample": "MO_HA_bass_classic_growl_E.wav",
+  "key": "E",
+  "bpm": null,
+  "pack": "Ocean of Dreams MEGAMIX, a hallow moment",
+  "pack_url": "https://splice.com/sounds/packs/moment/ocean-of-dreams-megamix-a-hallow-moment",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "bass",
+    "edm",
+    "wobble",
+    "growl",
+    "future bass",
+    "tearout dubstep",
+    "bass music",
+    "hyperpop"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "edm",
+    "future bass",
+    "tearout dubstep",
+    "bass music",
+    "hyperpop"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/moment/ocean-of-dreams-megamix-a-hallow-moment/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T12:56:55.146Z",
+  "audio_file": "MO_HA_bass_classic_growl_E.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.8881458333333333,
+  "preview_duration_seconds": 0.888
+}

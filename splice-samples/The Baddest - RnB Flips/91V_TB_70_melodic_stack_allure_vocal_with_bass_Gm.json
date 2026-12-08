@@ -1,0 +1,30 @@
+{
+  "sample": "91V_TB_70_melodic_stack_allure_vocal_with_bass_Gm.wav",
+  "key": "G min",
+  "bpm": 70,
+  "pack": "The Baddest - RnB Flips",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/the-baddest-rnb-flips",
+  "sample_type": "loop",
+  "tags": [
+    "trap",
+    "rnb",
+    "drill",
+    "melodic stack"
+  ],
+  "instruments": [],
+  "genres": [
+    "trap",
+    "rnb",
+    "drill"
+  ],
+  "duration": "0:14",
+  "source_page": "https://splice.com/sounds/packs/91vocals/the-baddest-rnb-flips/samples?page=9",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T02:07:09.467Z",
+  "audio_file": "91V_TB_70_melodic_stack_allure_vocal_with_bass_Gm.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 13.740395833333332,
+  "preview_duration_seconds": 13.74
+}

@@ -1,0 +1,40 @@
+{
+  "sample": "SO_RE_conga_mandarin.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Resampled Cinematic Soul",
+  "pack_url": "https://splice.com/sounds/packs/splice-originals/so_resampled_cinematic_soul",
+  "sample_type": "one-shot",
+  "tags": [
+    "drums",
+    "live sounds",
+    "cinematic",
+    "soul",
+    "percussion",
+    "conga",
+    "rnb",
+    "neo soul",
+    "70s"
+  ],
+  "instruments": [
+    "drums",
+    "percussion",
+    "conga"
+  ],
+  "genres": [
+    "cinematic",
+    "soul",
+    "rnb",
+    "neo soul"
+  ],
+  "duration": "0:00",
+  "source_page": "https://splice.com/sounds/packs/splice-originals/so_resampled_cinematic_soul/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T02:22:23.755Z",
+  "audio_file": "SO_RE_conga_mandarin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.5224375,
+  "preview_duration_seconds": 0.522
+}

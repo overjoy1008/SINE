@@ -1,0 +1,35 @@
+{
+  "sample": "91V_CT_perc_fill_bongo_integrity_fx.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "Come Thru - Jersey Drill x RnB",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/come-thru-jersey-drill-x-rnb",
+  "sample_type": "one-shot",
+  "tags": [
+    "percussion",
+    "bongos",
+    "fills",
+    "rnb",
+    "jersey club",
+    "drill"
+  ],
+  "instruments": [
+    "percussion",
+    "bongos"
+  ],
+  "genres": [
+    "rnb",
+    "jersey club",
+    "drill"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/91vocals/come-thru-jersey-drill-x-rnb/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T13:12:53.612Z",
+  "audio_file": "91V_CT_perc_fill_bongo_integrity_fx.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.9403958333333333,
+  "preview_duration_seconds": 0.94
+}

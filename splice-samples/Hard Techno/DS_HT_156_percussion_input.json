@@ -1,0 +1,32 @@
+{
+  "sample": "DS_HT_156_percussion_input.wav",
+  "key": null,
+  "bpm": 156,
+  "pack": "Hard Techno",
+  "pack_url": "https://splice.com/sounds/packs/dropgun-samples/hard-techno-2",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "techno",
+    "edm",
+    "hard techno"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "techno",
+    "edm",
+    "hard techno"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/dropgun-samples/hard-techno-2/samples?page=12",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T12:38:38.196Z",
+  "audio_file": "DS_HT_156_percussion_input.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 3.1085625,
+  "preview_duration_seconds": 3.109
+}

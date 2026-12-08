@@ -1,0 +1,33 @@
+{
+  "sample": "LYRE_145_vocal_chopped_turntable_vibes.wav",
+  "key": null,
+  "bpm": 145,
+  "pack": "LYRE's Perfect Pop: K-Pop Edition",
+  "pack_url": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "pop",
+    "chops",
+    "k-pop",
+    "hyperpop"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T12:05:03.259Z",
+  "audio_file": "LYRE_145_vocal_chopped_turntable_vibes.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 6.661208333333334,
+  "preview_duration_seconds": 6.661
+}

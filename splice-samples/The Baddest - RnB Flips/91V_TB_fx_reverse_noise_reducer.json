@@ -1,0 +1,35 @@
+{
+  "sample": "91V_TB_fx_reverse_noise_reducer.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "The Baddest - RnB Flips",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/the-baddest-rnb-flips",
+  "sample_type": "one-shot",
+  "tags": [
+    "fx",
+    "reverse",
+    "noise",
+    "risers",
+    "trap",
+    "rnb",
+    "drill"
+  ],
+  "instruments": [
+    "fx"
+  ],
+  "genres": [
+    "trap",
+    "rnb",
+    "drill"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/91vocals/the-baddest-rnb-flips/samples?page=8",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T02:05:19.216Z",
+  "audio_file": "91V_TB_fx_reverse_noise_reducer.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.8881458333333333,
+  "preview_duration_seconds": 0.888
+}

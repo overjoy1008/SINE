@@ -1,0 +1,28 @@
+{
+  "sample": "MIXREADY_98_percussion_tonal_starter_Eb.wav",
+  "key": "D#",
+  "bpm": 98,
+  "pack": "Power Tools Presents - MixReady",
+  "pack_url": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "pop"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "pop"
+  ],
+  "duration": "0:10",
+  "source_page": "https://splice.com/sounds/packs/splice/power-tools-presents-mixready/samples?page=8",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T11:02:53.284Z",
+  "audio_file": "MIXREADY_98_percussion_tonal_starter_Eb.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 9.822020833333333,
+  "preview_duration_seconds": 9.822
+}

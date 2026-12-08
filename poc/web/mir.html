@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SINE · 드럼 검색</title>
+<style>
+:root{color-scheme:dark;--bg:#111713;--panel:#19221d;--panel2:#202b25;--ink:#edf3ee;--muted:#a9bbaf;--line:#35463d;--green:#b8f2d5;--amber:#fed38f;--blue:#97c8ec}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.52 system-ui,"Noto Sans CJK KR",sans-serif}button,select{font:inherit}button,select{color:inherit}button{cursor:pointer}button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offset:2px}a{color:var(--green)}h1,h2,h3,p{margin:0}h1{font-size:clamp(2rem,5vw,4rem);letter-spacing:-.075em;line-height:1.03}h2{font-size:1.06rem}h3{font-size:.86rem}code{font:inherit;overflow-wrap:anywhere}
+main{width:min(1460px,calc(100% - 52px));margin:0 auto;padding:23px 0 38px}
+header{display:flex;align-items:flex-start;justify-content:space-between;gap:15px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:19px;margin-bottom:18px}
+.brand{text-transform:uppercase;font-weight:800;letter-spacing:.16em;font-size:.76rem;color:var(--green);margin-bottom:8px}.meta,.quiet{color:var(--muted);font-size:.8rem}.meta{margin-top:8px}
+.source-link{display:inline-block;font-size:.82rem;margin-top:6px}
+.parts,.controls,.source-controls{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.parts{align-self:end}
+.btn,select{border:1px solid var(--line);border-radius:8px;background:var(--panel2);padding:7px 10px;min-height:39px;font-size:.83rem}.btn[aria-pressed=true]{color:#14271e;background:var(--green);border-color:var(--green)}.btn:disabled{opacity:.45;cursor:default}
+.columns{display:grid;grid-template-columns:minmax(0,1fr) 360px;align-items:start;gap:15px}
+.workspace{display:grid;gap:13px;min-width:0}.panel{border:1px solid var(--line);background:var(--panel);border-radius:13px;padding:14px;min-width:0}
+.heading{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+canvas{width:100%;display:block;border-radius:6px}#overview{height:99px;cursor:crosshair}#waveform{height:145px}.spec{height:139px;border:1px solid #28372e}
+audio{height:35px;width:100%;display:block;margin:7px 0 0}.source-controls audio{width:min(100%,320px)}.source-controls{margin-top:4px}.source-controls audio{margin-top:0}
+.group{display:grid;gap:10px;margin-top:12px}.spec-panel h3{margin-bottom:3px}
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}.metric{background:#141d17;border-radius:8px;padding:7px 9px}.metric strong{display:block;font-size:1.13rem;font-variant-numeric:tabular-nums}.metric span{font-size:.73rem;color:var(--muted)}
+.legend{display:flex;gap:13px;flex-wrap:wrap;color:var(--muted);font-size:.75rem;margin-top:5px}.legend span:before{content:"";vertical-align:middle;display:inline-block;width:9px;height:3px;margin-right:4px;background:var(--green)}.legend .candidate:before{background:var(--amber)}.legend .less:before{background:var(--blue)}.legend .more:before{background:var(--amber)}
+.res-table{width:100%;border-collapse:collapse;font-size:.8rem;margin-top:9px;font-variant-numeric:tabular-nums}.res-table th,.res-table td{padding:4px 5px;text-align:left;border-top:1px solid var(--line)}.res-table th{color:var(--muted);font-weight:600}
+.sidebar{position:sticky;top:8px}.sidebar .meta{overflow-wrap:anywhere}.rank-list{list-style:none;padding:0;margin:9px 0 0;height:clamp(300px,calc(100vh - 315px),680px);overflow:auto;scrollbar-color:#587165 var(--panel);overscroll-behavior:contain}
+.rank-list li{border-top:1px solid #2b3b32}.result{display:grid;grid-template-columns:33px minmax(0,1fr) auto;width:100%;text-align:left;align-items:center;gap:7px;background:none;border:0;padding:8px 6px;color:var(--ink);min-height:43px;font-size:.81rem;overflow-wrap:anywhere}.result:hover,.result[aria-pressed=true]{background:#2a3f34}.result[aria-pressed=true]{box-shadow:inset 3px 0 var(--green)}.index,.score{color:var(--muted);font-variant-numeric:tabular-nums}.score{font-size:.75rem}
+#status{min-height:1.4em}#cell-readout{margin-top:5px;min-height:1.5em;color:var(--muted);font-size:.78rem}.links{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px;font-size:.78rem}
+[hidden]{display:none!important}
+@media(min-width:1050px){.group{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:900px){main{width:calc(100% - 24px)}.columns{grid-template-columns:minmax(0,1fr) 285px}}
+@media(max-width:715px){.columns{grid-template-columns:1fr}.sidebar{position:static;grid-row:1}.rank-list{height:220px}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div><p class="brand">SINE · 드럼 검색</p><h1 id="title"></h1><p class="meta" id="meta"></p><a class="source-link" id="comparison" hidden></a><a class="source-link" id="open-live" hidden>전체 후보 정밀 비교 열기</a></div>
+  <nav id="parts" class="parts" aria-label="악기 선택"></nav>
+</header>
+<div class="columns">
+<section class="workspace">
+  <section class="panel" aria-labelledby="mix-title">
+    <div class="heading"><h2 id="mix-title">원곡과 검출 타격</h2><p id="onsets" class="quiet"></p></div>
+    <canvas id="overview" role="img" aria-label="입력 파형과 검색기가 검출한 타격"></canvas>
+    <div class="source-controls"><audio id="mix" controls preload="metadata" src="mix.wav" aria-label="검색에 사용한 입력 오디오"></audio>
+    <button id="play-hit" class="btn" type="button">선택 타격 듣기</button></div>
+  </section>
+  <section class="panel" aria-labelledby="inspect-title">
+    <div class="heading"><h2 id="inspect-title">타격별 정밀 비교</h2><label class="quiet">비교 시점 <select id="hits" aria-label="비교 타격 시각"></select></label></div>
+    <p class="quiet" id="inspect-note" aria-live="polite"></p>
+    <div id="analysis">
+      <div class="metrics" id="metrics"></div>
+      <canvas id="waveform" role="img" aria-label="정렬 후 입력과 후보의 파형"></canvas>
+      <div class="legend"><span>입력 타격</span><span class="candidate">후보 원샷</span></div>
+      <div class="group">
+        <div class="spec-panel"><h3>입력 스펙트로그램</h3><canvas class="spec" id="reference_db" role="img" aria-label="입력 타격의 시간과 주파수별 레벨"></canvas></div>
+        <div class="spec-panel"><h3>후보 스펙트로그램</h3><canvas class="spec" id="candidate_db" role="img" aria-label="후보 원샷의 시간과 주파수별 레벨"></canvas></div>
+        <div class="spec-panel"><h3>대역별 차이 · 후보 − 입력</h3><canvas class="spec" id="delta_db" role="img" aria-label="후보와 입력의 시간과 주파수별 레벨 차이"></canvas></div>
+      </div>
+      <p id="cell-readout">스펙트로그램 위에서 시간·주파수별 dB를 확인할 수 있습니다.</p>
+      <div class="legend"><span class="less">후보가 약함</span><span class="more">후보가 강함</span><small>색 범위 ±30 dB · 입력과 후보는 동일 스케일</small></div>
+      <table class="res-table" aria-label="다중 해상도 스펙트럼 거리">
+        <thead><tr><th>STFT 창</th><th>평균 크기 차이</th><th>스펙트럼 수렴 오차</th></tr></thead><tbody id="resolutions"></tbody>
+      </table>
+    </div>
+    <div class="links"><a id="predictions-link" href="__SINE_PREDICTIONS_URL__">검색 결과 JSON</a><a href="signal-analysis.json">미리 계산한 정밀 비교 JSON</a><a id="validation-review" href="../review/index.html">정답을 아는 검증곡</a></div>
+  </section>
+</section>
+<aside class="panel sidebar" aria-labelledby="results-title">
+  <div class="heading"><h2 id="results-title">유사도 순 후보</h2><span id="count" class="quiet"></span></div>
+  <div class="controls"><button id="previous" class="btn" type="button">↑ 이전 재생</button><button id="next" class="btn" type="button">↓ 다음 재생</button></div>
+  <audio id="sample" controls preload="none" aria-label="후보 오디오"></audio>
+  <p id="status" class="meta" aria-live="polite"></p>
+  <ol id="ranking" class="rank-list" aria-label="드럼 후보 순위"></ol>
+</aside>
+</div>
+</main>
+<script type="application/json" id="data">__SINE_MIR__</script>
+<script>
+"use strict";
+const data = JSON.parse(document.getElementById("data").textContent);
+const $ = id => document.getElementById(id);
+const live = Boolean(document.querySelector('meta[name="sine-live"]'));
+const names = {Kick:"킥", Snare:"스네어", Clap:"클랩", "Hi-hat":"하이햇"};
+const specIds = ["reference_db", "candidate_db", "delta_db"];
+const mix = $("mix");
+const sample = $("sample");
+let part = Object.keys(data.parts)[0], rank = 0, hit = 0, stopAt = null, choiceToken = 0;
+let row = data.parts[part];
+let renderedButtons = [];
+let diagnosisRequest, diagnosisTimer, liveDiagnosis;
+let detailStatus = "";
+const medianText = x => x == null ? "—" : Number(x).toFixed(3);
+const dbText = x => x == null ? "—" : Number(x).toFixed(1) + " dB";
+const hzText = x => x >= 1000 ? (x / 1000) + " kHz" : x + " Hz";
+const selectedDiagnosis = () => row.diagnoses[rank] ?? liveDiagnosis;
+const endpoint = name => name + "?" + new URLSearchParams({part, rank:rank + 1});
+
+function readyCanvas(id, draw) {
+  const canvas = $(id);
+  const box = canvas.getBoundingClientRect();
+  if (box.width < 1) return;
+  const ratio = window.devicePixelRatio || 1;
+  canvas.width = Math.round(box.width * ratio);
+  canvas.height = Math.round(box.height * ratio);
+  const ctx = canvas.getContext("2d");
+  ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+  draw(ctx, box.width, box.height);
+}
+function bars(ctx, ranges, width, mid, height, color) {
+  ctx.fillStyle = color;
+  const step = width / ranges.length;
+  ranges.forEach(([low, high], i) => {
+    ctx.fillRect(8 + i * step, mid - high * height, Math.max(1, .76 * step),
+                 Math.max(1, (high - low) * height));
+  });
+}
+function drawOverview() {
+  readyCanvas("overview", (ctx, w, h) => {
+    const x = t => 8 + (w - 16) * t / data.duration_s;
+    ctx.fillStyle = "#111a15";
+    ctx.fillRect(0, 0, w, h);
+    bars(ctx, data.peaks.map(p => [-p,p]), w - 16, 40, 32, "#729684");
+    ctx.fillStyle = "#f0c080";
+    row.onsets.forEach(time => ctx.fillRect(x(time), 66, 2, 10));
+    const diagnostic = selectedDiagnosis()?.events[hit];
+    if (diagnostic) {
+      const left = x(diagnostic.aligned_s);
+      ctx.fillStyle = "rgba(184,242,213,.16)";
+      ctx.fillRect(left, 0, Math.max(3,x(diagnostic.aligned_s + .25) - left), 79);
+    }
+    ctx.font = "10px system-ui";
+    const minimumStep = data.duration_s / Math.max(3, Math.floor(w / 75));
+    const step = [1,2,5,10,15,30,60,120,300,600,1200].find(s => s >= minimumStep) ?? Math.ceil(minimumStep);
+    for (let t = 0; t < data.duration_s; t += step) {
+      ctx.fillStyle = "#a9bbaf";
+      const label = data.duration_s < 60 ? t + " s" :
+        Math.floor(t / 60) + ":" + String(t % 60).padStart(2,"0");
+      ctx.fillText(label, x(t), h - 4);
+    }
+    ctx.fillStyle = "white";
+    ctx.fillRect(x(mix.currentTime), 0, 1, 80);
+  });
+}
+function drawWave(diagnostic) {
+  readyCanvas("waveform", (ctx, w, h) => {
+    ctx.fillStyle = "#111a15";
+    ctx.fillRect(0, 0, w, h);
+    const y = [h * .24, h * .68];
+    const sets = [diagnostic.waveform.reference, diagnostic.waveform.candidate];
+    ctx.font = "10px system-ui";
+    for (let i = 0; i < 2; i++) {
+      ctx.fillStyle = "#35463d";
+      ctx.fillRect(8, y[i], w - 16, 1);
+      bars(ctx, sets[i], w - 16, y[i], h * .18, i ? "#fed38f" : "#b8f2d5");
+    }
+    for (let t = 0; t <= 250; t += 50) {
+      const x = 8 + (w - 16) * t / diagnostic.waveform.duration_ms;
+      ctx.fillStyle = "#a9bbaf";
+      ctx.fillText(t + " ms", Math.min(w - 38, x), h - 3);
+    }
+  });
+}
+function colorMap(value, mode, floor) {
+  if (value == null) return "#131b17";
+  if (mode === "delta_db") {
+    const magnitude = Math.min(1, Math.abs(value) / 30);
+    const end = value < 0 ? [104,172,228] : [246,181,102];
+    return "rgb(" + end.map((v,i) => Math.round([30,43,36][i] + magnitude * (v - [30,43,36][i]))).join(",") + ")";
+  }
+  const level = Math.max(0, Math.min(1, (value - floor) / -floor));
+  return "rgb(" + [18 + 202 * level ** 2, 30 + 205 * level, 26 + 160 * level].map(Math.round).join(",") + ")";
+}
+function plotGeometry(w,h) { return {left:37, top:4, width:w-40, height:h-23}; }
+function drawSpec(id, maps) {
+  readyCanvas(id, (ctx,w,h) => {
+    const g = plotGeometry(w,h);
+    const matrix = maps[id], dx = g.width / matrix.length, dy = g.height / (maps.bands_hz.length - 1);
+    matrix.forEach((frame,t) => frame.forEach((value,band) => {
+      ctx.fillStyle = colorMap(value, id, maps.floor_db);
+      ctx.fillRect(g.left + t * dx, g.top + g.height - (band + 1) * dy, dx + .25, dy + .25);
+    }));
+    ctx.font = "10px system-ui";
+    ctx.fillStyle = "#b9c9be";
+    for (const edge of [94,500,2000,8000,20000]) {
+      const y = g.top + g.height - maps.bands_hz.indexOf(edge) * dy;
+      ctx.fillText(edge >= 1000 ? edge / 1000 + "k" : String(edge), 4, Math.min(g.top+11,y+3));
+    }
+    for (let i = 0; i < 3; i++) {
+      ctx.fillText(i * 100 + " ms", g.left + g.width * i * .4 - (i ? 17 : 0), h-4);
+    }
+  });
+}
+function metric(label, value) {
+  const container = document.createElement("div");
+  container.className = "metric";
+  const strong = document.createElement("strong"), text = document.createElement("span");
+  strong.textContent = value;
+  text.textContent = label;
+  container.append(strong,text);
+  return container;
+}
+function renderHit(reset) {
+  const diagnosis = selectedDiagnosis();
+  const has = Boolean(diagnosis?.events.length);
+  $("analysis").hidden = !has;
+  $("hits").disabled = !has;
+  $("play-hit").disabled = !has;
+  if (reset) {
+    const options = (diagnosis?.events || []).map((event,index) => new Option(event.time_s.toFixed(3) + "초", index));
+    $("hits").replaceChildren(...options);
+    if (has) {hit = Math.min(hit, options.length-1); $("hits").value = String(hit);}
+  }
+  if (!has) {
+    $("inspect-note").textContent = detailStatus || (live ?
+      "정밀 비교에 사용할 타격을 찾지 못했습니다." :
+      "이 파일에는 사전 계산한 결과가 들어 있습니다. 전체 후보 비교는 로컬 리뷰에서 열 수 있습니다.");
+    drawOverview();
+    return;
+  }
+  $("inspect-note").textContent = "정답표 없는 믹스 비교 · STFT 거리 계산 대역 " +
+    hzText(row.band_hz[0]) + "–" + hzText(row.band_hz[1]) +
+    " · 그래프에는 " + data.source_label + "의 전체 대역이 표시됩니다.";
+  const d = diagnosis.events[hit];
+  $("metrics").replaceChildren(
+    metric("대역 |파형 상관| 중앙값 · " + diagnosis.events.length + "타격", medianText(diagnosis.band_median)),
+    metric("전대역 |파형 상관| 중앙값", medianText(diagnosis.wide_median)),
+    metric("선택 타격 · 대역 상관 / 정렬 이동",
+           medianText(d.band_waveform_r) + " / " + d.lag_ms.toFixed(1) + " ms")
+  );
+  $("resolutions").replaceChildren(...d.band_resolution.map(res => {
+    const tr = document.createElement("tr");
+    for (const text of [res.window_ms.toFixed(1) + " ms", dbText(res.db_mae), medianText(res.convergence)]) {
+      const td = document.createElement("td");
+      td.textContent = text;
+      tr.append(td);
+    }
+    return tr;
+  }));
+  $("cell-readout").textContent = "스펙트로그램 위에서 시간·주파수별 dB를 확인할 수 있습니다.";
+  drawOverview();
+  drawWave(d);
+  specIds.forEach(id => drawSpec(id,d.maps));
+}
+function stopDiagnosis() {
+  clearTimeout(diagnosisTimer);
+  diagnosisRequest?.abort();
+  liveDiagnosis = undefined;
+  detailStatus = "";
+}
+function loadDiagnosis(token) {
+  stopDiagnosis();
+  if (!live || row.diagnoses[rank] || !row.onsets.length) {
+    renderHit(true);
+    return;
+  }
+  detailStatus = (rank + 1) + "위 후보의 파형과 스펙트로그램을 계산 중입니다.";
+  renderHit(true);
+  diagnosisTimer = setTimeout(async () => {
+    const controller = new AbortController();
+    diagnosisRequest = controller;
+    try {
+      const response = await fetch(endpoint("analysis"), {signal:controller.signal});
+      if (!response.ok) throw Error(response.status);
+      const data = await response.json();
+      if (token !== choiceToken) return;
+      liveDiagnosis = data;
+      detailStatus = "";
+      renderHit(true);
+    } catch (error) {
+      if (controller.signal.aborted || token !== choiceToken) return;
+      detailStatus = "후보의 정밀 비교를 불러올 수 없습니다. 이 후보를 다시 선택하면 재시도합니다.";
+      renderHit(true);
+    }
+  }, 100);
+}
+function selectRank(next, play, scroll) {
+  if (next < 0 || next >= row.candidates.length) return;
+  renderedButtons[rank]?.setAttribute("aria-pressed", "false");
+  rank = next;
+  renderedButtons[rank].setAttribute("aria-pressed", "true");
+  const [filename, path] = row.candidates[rank];
+  const url = live ? endpoint("sample") : path;
+  $("status").textContent = (rank + 1) + "위 · " + filename;
+  $("previous").disabled = rank === 0;
+  $("next").disabled = rank === row.candidates.length - 1;
+  if (scroll) {
+    const item = renderedButtons[rank], list = $("ranking");
+    const bounds = item.getBoundingClientRect(), area = list.getBoundingClientRect();
+    if (bounds.top < area.top) list.scrollTop -= area.top - bounds.top;
+    else if (bounds.bottom > area.bottom) list.scrollTop += bounds.bottom - area.bottom;
+  }
+  const token = ++choiceToken;
+  if (sample.getAttribute("src") !== url) sample.src = url;
+  else if (sample.readyState > 0 && play) sample.currentTime = 0;
+  if (play) sample.play().catch(error => {
+    if (token === choiceToken && error.name !== "AbortError") $("status").textContent = "재생할 수 없습니다 · " + filename;
+  });
+  loadDiagnosis(token);
+}
+function renderPart() {
+  row = data.parts[part];
+  rank = 0;
+  hit = 0;
+  $("count").textContent = row.candidates.length.toLocaleString("ko-KR") + "개";
+  $("onsets").textContent = "대역 onset " + row.onset_candidates + "회 · 채택 " + row.onsets.length + "회";
+  for (const button of $("parts").children) button.setAttribute("aria-pressed", String(button.dataset.part === part));
+  const list = document.createDocumentFragment();
+  renderedButtons = row.candidates.map(([filename, , score], index) => {
+    const li = document.createElement("li"), button = document.createElement("button");
+    button.className = "result";
+    button.type = "button";
+    button.setAttribute("aria-pressed", "false");
+    for (const [text, cls] of [[index + 1,"index"],[filename,"name"],[score == null ? "" : score.toFixed(4),"score"]]) {
+      const span = document.createElement("span");
+      span.className = cls;
+      span.textContent = text;
+      button.append(span);
+    }
+    button.addEventListener("click", () => selectRank(index,true,false));
+    li.append(button);
+    list.append(li);
+    return button;
+  });
+  $("ranking").replaceChildren(list);
+  $("ranking").scrollTop = 0;
+  sample.pause();
+  if (row.candidates.length) selectRank(0,false,false);
+  else {
+    ++choiceToken;
+    stopDiagnosis();
+    sample.removeAttribute("src");
+    sample.load();
+    $("previous").disabled = true;
+    $("next").disabled = true;
+    $("status").textContent = "타격이나 후보를 찾지 못했습니다.";
+    renderHit(true);
+  }
+}
+function seekMix(time, play, duration) {
+  if (mix.readyState === 0) {
+    mix.addEventListener("loadedmetadata", () => seekMix(time,play,duration), {once:true});
+    return;
+  }
+  mix.currentTime = Math.max(0,Math.min(time,mix.duration));
+  stopAt = duration ? mix.currentTime + duration : null;
+  if (play) mix.play().catch(() => { stopAt = null; });
+}
+$("title").textContent = data.title;
+$("meta").textContent = data.input_name + " · " + data.duration_s.toFixed(2) + "초 · " +
+  data.source_label + " · 정답표 없는 로컬 후보 검색";
+$("mix-title").textContent = data.source_label + "과 검출 타격";
+if (data.comparison_url) {
+  $("comparison").href = data.comparison_url;
+  $("comparison").textContent = data.source_label === "원곡 믹스" ? "드럼 스템 검색 보기" : "원곡 믹스 검색 보기";
+  $("comparison").hidden = false;
+}
+if (live) {
+  $("predictions-link").href = "predictions.json";
+  $("validation-review").hidden = true;
+} else if (data.live_url) {
+  $("open-live").href = data.live_url;
+  $("open-live").hidden = false;
+}
+for (const key of Object.keys(data.parts)) {
+  const b = document.createElement("button");
+  b.type = "button"; b.className = "btn"; b.dataset.part = key; b.textContent = names[key];
+  b.addEventListener("click", () => { if (part !== key) {part=key; renderPart();} });
+  $("parts").append(b);
+}
+$("previous").onclick = () => selectRank(rank - 1,true,true);
+$("next").onclick = () => selectRank(rank + 1,true,true);
+$("hits").onchange = event => { hit = Number(event.target.value); renderHit(false); };
+$("play-hit").onclick = () => {
+  const d = selectedDiagnosis()?.events[hit];
+  if (d) seekMix(d.aligned_s - .025,true,.3);
+};
+document.addEventListener("keydown", event => {
+  if (!["ArrowUp","ArrowDown"].includes(event.key) || event.altKey || event.metaKey ||
+      event.ctrlKey || event.target.closest("select,audio,input,textarea")) return;
+  const next = rank + (event.key === "ArrowUp" ? -1 : 1);
+  if (next < 0 || next >= row.candidates.length) return;
+  event.preventDefault();
+  const insideList = $("ranking").contains(document.activeElement);
+  selectRank(next,true,true);
+  if (insideList) renderedButtons[next].focus({preventScroll:true});
+});
+mix.addEventListener("play", () => sample.pause());
+sample.addEventListener("play", () => { stopAt = null; mix.pause(); });
+mix.addEventListener("timeupdate", () => {
+  if (stopAt !== null && mix.currentTime >= stopAt) {mix.pause(); stopAt = null;}
+  drawOverview();
+});
+$("overview").onclick = event => seekMix(
+  data.duration_s * (event.offsetX - 8) / ($("overview").clientWidth - 16), false, 0);
+for (const id of specIds) {
+  $(id).addEventListener("pointermove", event => {
+    const maps = selectedDiagnosis()?.events[hit]?.maps;
+    if (!maps) return;
+    const g = plotGeometry($(id).clientWidth,$(id).clientHeight);
+    const x = Math.floor((event.offsetX - g.left) * maps[id].length / g.width);
+    const y = Math.floor((g.top + g.height - event.offsetY) * (maps.bands_hz.length - 1) / g.height);
+    if (x < 0 || x >= maps[id].length || y < 0 || y >= maps.bands_hz.length - 1) return;
+    const value = maps[id][x][y];
+    $("cell-readout").textContent = (x * maps.hop_ms).toFixed(0) + " ms · " +
+      hzText(maps.bands_hz[y]) + "–" + hzText(maps.bands_hz[y+1]) + " · " +
+      (value == null ? "표시 기준 이하" : dbText(value));
+  });
+}
+new ResizeObserver(() => renderHit(false)).observe(document.querySelector(".workspace"));
+renderPart();
+</script>
+</body>
+</html>

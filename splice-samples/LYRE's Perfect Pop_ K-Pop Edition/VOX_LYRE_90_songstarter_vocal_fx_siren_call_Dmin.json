@@ -1,0 +1,34 @@
+{
+  "sample": "VOX_LYRE_90_songstarter_vocal_fx_siren_call_Dmin.wav",
+  "key": "D min",
+  "bpm": 90,
+  "pack": "LYRE's Perfect Pop: K-Pop Edition",
+  "pack_url": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "pop",
+    "adlib",
+    "pitched",
+    "k-pop",
+    "hyperpop"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "pop",
+    "k-pop",
+    "hyperpop"
+  ],
+  "duration": "0:11",
+  "source_page": "https://splice.com/sounds/packs/vox/lyres-perfect-pop-k-pop-edition/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T12:05:45.077Z",
+  "audio_file": "VOX_LYRE_90_songstarter_vocal_fx_siren_call_Dmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 10.7101875,
+  "preview_duration_seconds": 10.71
+}

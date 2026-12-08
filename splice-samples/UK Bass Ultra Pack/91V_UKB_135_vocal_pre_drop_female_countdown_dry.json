@@ -1,0 +1,36 @@
+{
+  "sample": "91V_UKB_135_vocal_pre_drop_female_countdown_dry.wav",
+  "key": null,
+  "bpm": 135,
+  "pack": "UK Bass Ultra Pack",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack",
+  "sample_type": "loop",
+  "tags": [
+    "vocals",
+    "female",
+    "dry",
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "duration": "0:02",
+  "source_page": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack/samples?page=16",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T11:37:48.992Z",
+  "audio_file": "91V_UKB_135_vocal_pre_drop_female_countdown_dry.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.8285625,
+  "preview_duration_seconds": 1.829
+}

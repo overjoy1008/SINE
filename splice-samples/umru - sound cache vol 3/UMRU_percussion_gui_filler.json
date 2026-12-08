@@ -1,0 +1,33 @@
+{
+  "sample": "UMRU_percussion_gui_filler.wav",
+  "key": null,
+  "bpm": null,
+  "pack": "umru - sound cache vol 3",
+  "pack_url": "https://splice.com/sounds/packs/splice/umru-vol3-samplepack",
+  "sample_type": "one-shot",
+  "tags": [
+    "synth",
+    "drums",
+    "button",
+    "game audio",
+    "hyperpop"
+  ],
+  "instruments": [
+    "synth",
+    "drums"
+  ],
+  "genres": [
+    "game audio",
+    "hyperpop"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/splice/umru-vol3-samplepack/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T11:42:30.601Z",
+  "audio_file": "UMRU_percussion_gui_filler.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 0.6008125,
+  "preview_duration_seconds": 0.601
+}

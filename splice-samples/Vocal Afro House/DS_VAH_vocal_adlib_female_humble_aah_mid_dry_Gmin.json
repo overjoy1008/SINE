@@ -1,0 +1,35 @@
+{
+  "sample": "DS_VAH_vocal_adlib_female_humble_aah_mid_dry_Gmin.wav",
+  "key": "G min",
+  "bpm": null,
+  "pack": "Vocal Afro House",
+  "pack_url": "https://splice.com/sounds/packs/dropgun-samples/vocal-afro-house",
+  "sample_type": "one-shot",
+  "tags": [
+    "vocals",
+    "deep house",
+    "house",
+    "female",
+    "dry",
+    "adlib",
+    "afro house"
+  ],
+  "instruments": [
+    "vocals"
+  ],
+  "genres": [
+    "deep house",
+    "house",
+    "afro house"
+  ],
+  "duration": "0:01",
+  "source_page": "https://splice.com/sounds/packs/dropgun-samples/vocal-afro-house/samples?page=21",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T11:27:29.705Z",
+  "audio_file": "DS_VAH_vocal_adlib_female_humble_aah_mid_dry_Gmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 1.1755,
+  "preview_duration_seconds": 1.175
+}

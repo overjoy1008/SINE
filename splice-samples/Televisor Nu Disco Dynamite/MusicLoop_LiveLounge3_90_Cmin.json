@@ -1,0 +1,36 @@
+{
+  "sample": "MusicLoop_LiveLounge3_90_Cmin.wav",
+  "key": "C min",
+  "bpm": 90,
+  "pack": "Televisor Nu Disco Dynamite",
+  "pack_url": "https://splice.com/sounds/packs/black-octopus/black-octopus-sound-televisor-nu-disco-dynamite",
+  "sample_type": "loop",
+  "tags": [
+    "music",
+    "house",
+    "disco",
+    "pop",
+    "nu disco",
+    "indie dance",
+    "french house"
+  ],
+  "instruments": [],
+  "genres": [
+    "house",
+    "disco",
+    "pop",
+    "nu disco",
+    "indie dance",
+    "french house"
+  ],
+  "duration": "0:21",
+  "source_page": "https://splice.com/sounds/packs/black-octopus/black-octopus-sound-televisor-nu-disco-dynamite/samples?page=15",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T10:31:33.297Z",
+  "audio_file": "MusicLoop_LiveLounge3_90_Cmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 21.368145833333333,
+  "preview_duration_seconds": 21.368
+}

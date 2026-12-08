@@ -1,0 +1,34 @@
+{
+  "sample": "UMRU_140_melody_loop_anthemic_synth_vocal_bass_C#maj.wav",
+  "key": "C# maj",
+  "bpm": 140,
+  "pack": "umru - sound cache vol 3",
+  "pack_url": "https://splice.com/sounds/packs/splice/umru-vol3-samplepack",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "bass",
+    "vocals",
+    "melody",
+    "tonal",
+    "hyperpop"
+  ],
+  "instruments": [
+    "synth",
+    "bass",
+    "vocals"
+  ],
+  "genres": [
+    "hyperpop"
+  ],
+  "duration": "0:27",
+  "source_page": "https://splice.com/sounds/packs/splice/umru-vol3-samplepack/samples?page=7",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T11:49:44.413Z",
+  "audio_file": "UMRU_140_melody_loop_anthemic_synth_vocal_bass_C#maj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 27.4546875,
+  "preview_duration_seconds": 27.455
+}

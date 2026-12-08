@@ -1,0 +1,37 @@
+{
+  "sample": "91V_UKB_135_bass_synth_duck_reese_Cm.wav",
+  "key": "C min",
+  "bpm": 135,
+  "pack": "UK Bass Ultra Pack",
+  "pack_url": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "bass",
+    "reese",
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "instruments": [
+    "synth",
+    "bass"
+  ],
+  "genres": [
+    "bass music",
+    "bass house",
+    "uk garage",
+    "speed garage"
+  ],
+  "duration": "0:07",
+  "source_page": "https://splice.com/sounds/packs/91vocals/uk-bass-ultra-pack/samples?page=10",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T11:30:17.819Z",
+  "audio_file": "91V_UKB_135_bass_synth_duck_reese_Cm.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 7.157541666666667,
+  "preview_duration_seconds": 7.158
+}

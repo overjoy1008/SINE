@@ -1,0 +1,39 @@
+{
+  "sample": "SO_RE_melodic_stack_chord_guitar_Gmaj.wav",
+  "key": "G maj",
+  "bpm": null,
+  "pack": "Resampled Cinematic Soul",
+  "pack_url": "https://splice.com/sounds/packs/splice-originals/so_resampled_cinematic_soul",
+  "sample_type": "one-shot",
+  "tags": [
+    "live sounds",
+    "cinematic",
+    "guitar",
+    "soul",
+    "electric",
+    "chords",
+    "rnb",
+    "chops",
+    "neo soul",
+    "70s"
+  ],
+  "instruments": [
+    "guitar"
+  ],
+  "genres": [
+    "cinematic",
+    "soul",
+    "rnb",
+    "neo soul"
+  ],
+  "duration": "0:03",
+  "source_page": "https://splice.com/sounds/packs/splice-originals/so_resampled_cinematic_soul/samples?page=3",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-05T02:24:29.265Z",
+  "audio_file": "SO_RE_melodic_stack_chord_guitar_Gmaj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 2.9779583333333335,
+  "preview_duration_seconds": 2.978
+}

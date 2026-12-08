@@ -1,0 +1,34 @@
+{
+  "sample": "SS_SD_102_piano_deum_Dbmaj.wav",
+  "key": "C# maj",
+  "bpm": 102,
+  "pack": "Afro Dancehall with Iss 814",
+  "pack_url": "https://splice.com/sounds/packs/splice-sessions/ss_afro_dancehall_iss814",
+  "sample_type": "loop",
+  "tags": [
+    "pads",
+    "chords",
+    "keys",
+    "dancehall",
+    "african",
+    "afropop & afrobeats"
+  ],
+  "instruments": [
+    "keys"
+  ],
+  "genres": [
+    "dancehall",
+    "african",
+    "afropop & afrobeats"
+  ],
+  "duration": "0:19",
+  "source_page": "https://splice.com/sounds/packs/splice-sessions/ss_afro_dancehall_iss814/samples?page=2",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T09:57:43.773Z",
+  "audio_file": "SS_SD_102_piano_deum_Dbmaj.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 18.86039583333333,
+  "preview_duration_seconds": 18.86
+}

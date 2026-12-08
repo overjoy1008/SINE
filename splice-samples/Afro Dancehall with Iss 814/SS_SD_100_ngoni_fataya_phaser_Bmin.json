@@ -1,0 +1,35 @@
+{
+  "sample": "SS_SD_100_ngoni_fataya_phaser_Bmin.wav",
+  "key": "B min",
+  "bpm": 100,
+  "pack": "Afro Dancehall with Iss 814",
+  "pack_url": "https://splice.com/sounds/packs/splice-sessions/ss_afro_dancehall_iss814",
+  "sample_type": "loop",
+  "tags": [
+    "dancehall",
+    "african",
+    "riffs",
+    "phaser",
+    "afropop & afrobeats",
+    "strings",
+    "ngoni"
+  ],
+  "instruments": [
+    "strings"
+  ],
+  "genres": [
+    "dancehall",
+    "african",
+    "afropop & afrobeats"
+  ],
+  "duration": "0:19",
+  "source_page": "https://splice.com/sounds/packs/splice-sessions/ss_afro_dancehall_iss814/samples",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T09:56:13.267Z",
+  "audio_file": "SS_SD_100_ngoni_fataya_phaser_Bmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 19.226104166666666,
+  "preview_duration_seconds": 19.226
+}

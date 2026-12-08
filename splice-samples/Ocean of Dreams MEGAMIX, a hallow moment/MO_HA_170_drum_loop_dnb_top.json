@@ -1,0 +1,37 @@
+{
+  "sample": "MO_HA_170_drum_loop_dnb_top.wav",
+  "key": null,
+  "bpm": 170,
+  "pack": "Ocean of Dreams MEGAMIX, a hallow moment",
+  "pack_url": "https://splice.com/sounds/packs/moment/ocean-of-dreams-megamix-a-hallow-moment",
+  "sample_type": "loop",
+  "tags": [
+    "drum and bass",
+    "drums",
+    "tops",
+    "edm",
+    "future bass",
+    "bass music",
+    "hyperpop"
+  ],
+  "instruments": [
+    "drums"
+  ],
+  "genres": [
+    "drum and bass",
+    "edm",
+    "future bass",
+    "bass music",
+    "hyperpop"
+  ],
+  "duration": "0:06",
+  "source_page": "https://splice.com/sounds/packs/moment/ocean-of-dreams-megamix-a-hallow-moment/samples?page=4",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-07T12:56:38.991Z",
+  "audio_file": "MO_HA_170_drum_loop_dnb_top.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 5.6946875,
+  "preview_duration_seconds": 5.695
+}

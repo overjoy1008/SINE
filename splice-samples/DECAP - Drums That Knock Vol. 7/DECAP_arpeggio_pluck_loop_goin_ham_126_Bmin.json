@@ -1,0 +1,33 @@
+{
+  "sample": "DECAP_arpeggio_pluck_loop_goin_ham_126_Bmin.wav",
+  "key": "B min",
+  "bpm": 126,
+  "pack": "DECAP - Drums That Knock Vol. 7",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-7",
+  "sample_type": "loop",
+  "tags": [
+    "synth",
+    "hip hop",
+    "melody",
+    "plucks",
+    "trap"
+  ],
+  "instruments": [
+    "synth",
+    "plucks"
+  ],
+  "genres": [
+    "hip hop",
+    "trap"
+  ],
+  "duration": "0:15",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/decap-drums-that-knock-vol-7/samples?page=6",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-04T14:20:53.032Z",
+  "audio_file": "DECAP_arpeggio_pluck_loop_goin_ham_126_Bmin.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 15.281625,
+  "preview_duration_seconds": 15.282
+}

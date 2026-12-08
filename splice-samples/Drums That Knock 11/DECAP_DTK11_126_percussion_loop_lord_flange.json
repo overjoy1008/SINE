@@ -1,0 +1,32 @@
+{
+  "sample": "DECAP_DTK11_126_percussion_loop_lord_flange.wav",
+  "key": null,
+  "bpm": 126,
+  "pack": "Drums That Knock 11",
+  "pack_url": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11",
+  "sample_type": "loop",
+  "tags": [
+    "percussion",
+    "hip hop",
+    "trap",
+    "pop"
+  ],
+  "instruments": [
+    "percussion"
+  ],
+  "genres": [
+    "hip hop",
+    "trap",
+    "pop"
+  ],
+  "duration": "0:15",
+  "source_page": "https://splice.com/sounds/packs/decap-knock-audio/drums-that-knock-11/samples?page=15",
+  "capture_method": "decoded-preview",
+  "captured_at": "2026-12-06T01:39:14.790Z",
+  "audio_file": "DECAP_DTK11_126_percussion_loop_lord_flange.wav",
+  "audio_format": "wav",
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "duration_seconds": 15.281625,
+  "preview_duration_seconds": 15.282
+}
