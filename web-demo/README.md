@@ -1,6 +1,6 @@
 # SINE public demo
 
-Live demo: https://sine-drum-search-demo.overjoy1008.chatgpt.site/
+Live demo: https://sine-demo-page.overjoy1008.chatgpt.site/
 
 Static, buildless HTML/CSS/JavaScript demo of Heads Up and See Parts of You.
 Includes originals, Hybrid Demucs drum extractions, 143 unique sample previews,
