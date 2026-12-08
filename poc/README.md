@@ -159,3 +159,20 @@ python3 poc/serve_mir.py --review "$run/see-parts-demucs-review" --port 8765
 ```
 
 [전체 후보 리뷰 열기](http://127.0.0.1:8765/see-parts-demucs-review/). 로컬 리뷰에서 후보를 고르면 파형과 스펙트로그램이 계산됩니다. 정적 HTML은 상위 3개 정밀 비교를 미리 포함하며, 로컬 리뷰가 열려 있으면 해당 화면으로 이동하는 링크를 표시합니다. 로컬 리뷰는 127.0.0.1에만 열립니다.
+
+## 드럼 원샷 변형·레이어링 강건성
+
+같은 원샷과 편곡에서 어택·꼬리 트리밍, 피치 유지 시간 늘이기·줄이기, 길이 유지 ±3반음, 스네어·클랩 레이어, 복합 편집을 만듭니다. 클랩·스네어 비율은 변형 후 첫 120 ms RMS 기준입니다. 레이어는 동일한 타격 그룹에 속한 별도 원샷 ID 두 개로 기록합니다.
+
+```bash
+run="$PWD/outputs/sine-poc"
+OPENBLAS_NUM_THREADS=1 python3 poc/augmentation_benchmark.py \
+  --inventory "$run/library/inventory.json" --catalog "$run/library/catalog.npz" \
+  --out "$run/augmentation" --rubberband "$(command -v rubberband)"
+```
+
+Ubuntu에서는 Rubber Band CLI가 필요합니다. 이 PC의 실행에서는 Ubuntu 패키지를 출력 폴더의 `augmentation-tools`에 풀었으며, `--rubberband "$run/augmentation-tools/usr/bin/rubberband"`와 `LD_LIBRARY_PATH="$run/augmentation-tools/usr/lib/x86_64-linux-gnu"`를 사용했습니다.
+
+[조건별 Top 1·Top 3와 레이어 쌍 적중률](../outputs/sine-poc/augmentation/summary.md) · [프로토콜](../outputs/sine-poc/augmentation/protocol.json) · [곡별 결과](../outputs/sine-poc/augmentation/results.json)
+
+95%는 실제 원샷 Top 3 회수율의 목표입니다. 합성 믹스와 단일 원샷의 원시 상관 절댓값과는 별개입니다. 레이어 조건에서는 각 원샷의 회수율과 두 원샷을 동시에 찾은 비율을 함께 봅니다. 이 실험은 원본이 후보에 들어 있는 조건을 비교합니다.
