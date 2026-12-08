@@ -1,16 +1,14 @@
 # SINE
 
 <p align="center">
-  <a href="https://sine-demo-page.overjoy1008.chatgpt.site/">
-    <img src="logo-animation/exports/white-on-black-readme.gif" alt="Suno Is Not Enough → SINE" width="720">
-  </a>
+  <img src="logo-animation/exports/sine-on-black.png" alt="SINE" width="960">
 </p>
 
 <p align="center"><strong>Suno Is Not Enough</strong></p>
 
 <p align="center">
   <a href="https://sine-demo-page.overjoy1008.chatgpt.site/">
-    <img src="https://img.shields.io/badge/SINE_DEMO-PLAY_%E2%96%B6-B8F2D5?style=for-the-badge&amp;labelColor=111111" alt="SINE Demo Page 열기" height="36">
+    <img src="logo-animation/exports/go-to-demo-page.svg" alt="GO TO DEMO PAGE" width="240" height="48">
   </a>
 </p>
 
@@ -19,8 +17,6 @@ SINE은 허밍이나 레퍼런스 음원으로 기존 샘플을 찾는 음악 �
 [Notion 원안](https://app.notion.com/p/SINE-Suno-Splice-Is-Not-Enough-42a0c92994a080d1a652ce870306dee8) · [제품 기획서](PRODUCT_PLAN.md)
 
 ## 공개 데모
-
-[**SINE Demo Page ↗**](https://sine-demo-page.overjoy1008.chatgpt.site/)
 
 Heads Up과 See Parts of You의 원곡·드럼 스템을 듣고, 악기별 샘플 후보를 비교할 수 있습니다. 미리 계산한 검색 결과를 제공하는 정적 데모입니다. [데모 구성과 로컬 실행 방법](web-demo/README.md)
 
