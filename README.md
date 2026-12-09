@@ -18,7 +18,7 @@ SINE은 허밍이나 레퍼런스 음원으로 기존 샘플을 찾는 음악 �
 
 ## 공개 데모
 
-Heads Up과 See Parts of You의 원곡·드럼 스템을 듣고, 악기별 샘플 후보를 비교할 수 있습니다. 미리 계산한 검색 결과를 제공하는 정적 데모입니다. [데모 구성과 로컬 실행 방법](web-demo/README.md)
+Heads Up (애스파 스타일), STAY, ALL I CAN TAKE, Dracula (JENNIE Remix), Perfect Celebrity 원본, See Parts of You의 원곡·드럼 스템을 듣고, 킥·스네어·클랩·하이햇 상위 20개 샘플 후보를 비교할 수 있습니다. 미리 계산한 검색 결과를 제공하는 정적 데모입니다. [데모 구성과 로컬 실행 방법](web-demo/README.md)
 
 ## 현재 제공하는 기능
 

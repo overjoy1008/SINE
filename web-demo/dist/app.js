@@ -1,5 +1,6 @@
 "use strict";
 const $ = id => document.getElementById(id);
+$("poc-heading").textContent = "Proof of Concept (" + window.sineTracks.length + "곡)";
 const labels = {Kick:"Kick", Snare:"Snare", Clap:"Clap", "Hi-hat":"Closed Hi-Hat"};
 const reference = $("reference");
 const sample = new class extends EventTarget {
@@ -230,7 +231,11 @@ for (const channel of ["original", "drums"]) {
       else { reference.pause(); reference.currentTime = 0; }
     } else loadReference(channel, reference.currentTime, true);
   };
-  $(channel + "-play").onclick = toggleReference;
+  $(channel + "-play").onclick = event => {
+    // Redrawing the button replaces its SVG before the click reaches the track.
+    event.stopPropagation();
+    toggleReference();
+  };
   $(channel + "-track").onclick = event => {
     if (!event.target.closest("canvas,button")) toggleReference();
   };

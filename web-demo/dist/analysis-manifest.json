@@ -1,0 +1,132 @@
+{
+  "model": "HDEMUCS_HIGH_MUSDB_PLUS",
+  "model_sha256": "a004b2790d73ffeaa535db458a1a79b539dfdbafbccc31f275d07e632ebd7816",
+  "catalog_sha256": "e0e48c54062d3788ee29b505bcb5b437a9ae336762b6caa87cca689ff1d25f76",
+  "source_hashes": {
+    "poc/separate_drums.py": "d2a4bde715c0c5659c39c10e3b64daed39732e0ee77f8a3d4f1f77d1a9cde3b9",
+    "poc/search.py": "7f333ddf77e770f1eda22ee0abe98c85ce2a80cbb025b58215a372996aa5d128",
+    "poc/audio.py": "283f647076128b72dd7fd7c856c332a7057ddcbfc1b9ac61aa5df9666413e5b9",
+    "poc/search-blind": "0621fdcea7bf00f3848b45dabc7c6dd381b1455131ae0b81ab490bf66b26b1df"
+  },
+  "analysis_rate": 24000,
+  "top_k": 20,
+  "parts": [
+    "Kick",
+    "Snare",
+    "Clap",
+    "Hi-hat"
+  ],
+  "audio_encoder": "libsndfile-1.2.2",
+  "tracks": [
+    {
+      "id": "heads-up",
+      "title": "Heads Up",
+      "version": "애스파 스타일",
+      "source_filename": "Heads Up (에스파 스타일).wav",
+      "input_sha256": "a86cc13b78584f86e03c5b380209ef25dc9d714b69c8e98faff389d52e0e71b8",
+      "stem_sha256": "087d3489ffbb8e164a4f8e26da8e2f34d130867cc7def1f83f9df361d14a46db",
+      "predictions_sha256": "01462202d50dc2450b776f03859837e4f47725a6c0af2877e46dfa16d7fd16c3",
+      "source_sample_rate": 48000,
+      "source_frames": 8033681,
+      "separation_sample_rate": 44100,
+      "torch": "2.8.0+cpu",
+      "torchaudio": "2.8.0+cpu",
+      "candidate_counts": {
+        "Kick": 1633,
+        "Snare": 1482,
+        "Clap": 739,
+        "Hi-hat": 960
+      }
+    },
+    {
+      "id": "stay",
+      "title": "STAY",
+      "version": "Original",
+      "source_filename": "STAY.wav",
+      "input_sha256": "5696ea777a43f8657f1dd15217b16f625c134fdb1aadf5503e0df7b8da32285d",
+      "stem_sha256": "40baf702cdb7121021cf012e2f9e45e6eccebb908464a11ccb698af8d3966c41",
+      "predictions_sha256": "95421b0ae14fc06d0bc7d298a3c606c0a4b4404a496b8300431a87aae8ee3890",
+      "source_sample_rate": 44100,
+      "source_frames": 6255616,
+      "separation_sample_rate": 44100,
+      "torch": "2.8.0+cpu",
+      "torchaudio": "2.8.0+cpu",
+      "candidate_counts": {
+        "Kick": 1633,
+        "Snare": 1482,
+        "Clap": 739,
+        "Hi-hat": 960
+      }
+    },
+    {
+      "id": "all-i-can-take",
+      "title": "ALL I CAN TAKE",
+      "version": "Original",
+      "source_filename": "ALL I CAN TAKE.wav",
+      "input_sha256": "665701db894079e45935af511b9d05dee72b3fad1510667219b7e48b3acf9cbb",
+      "stem_sha256": "e550dbb5ecaa7d8ba5e5c39b41a58904a76ed554b794aca32a8f2218f30b4e0c",
+      "predictions_sha256": "3e3833f3d285cc9b3d9c87d452660598d57aa16f36d4e89bcb0e47f4bb4604ba",
+      "source_sample_rate": 44100,
+      "source_frames": 10918912,
+      "separation_sample_rate": 44100,
+      "torch": "2.8.0+cpu",
+      "torchaudio": "2.8.0+cpu",
+      "candidate_counts": {
+        "Kick": 1633,
+        "Snare": 1482,
+        "Clap": 739,
+        "Hi-hat": 960
+      }
+    },
+    {
+      "id": "dracula",
+      "title": "Dracula",
+      "version": "JENNIE Remix",
+      "source_filename": "Dracula (JENNIE Remix).wav",
+      "input_sha256": "3ef985fd34bf3a9e31dcea6ed47a9011be6215ca800bceafebdd82217e76f2b7",
+      "stem_sha256": "5665f8ac4b37a64ce36c51cd9a244549c747d01abd9f9a08dd534a0673f38b9d",
+      "predictions_sha256": "a5f52fcbe1f5367ac0a00ed9830da36cf8ac2ad5d479e66459ea502f9d8d159b",
+      "source_sample_rate": 44100,
+      "source_frames": 9250816,
+      "separation_sample_rate": 44100,
+      "torch": "2.8.0+cpu",
+      "torchaudio": "2.8.0+cpu",
+      "candidate_counts": {
+        "Kick": 1633,
+        "Snare": 1482,
+        "Clap": 739,
+        "Hi-hat": 960
+      }
+    },
+    {
+      "id": "perfect-celebrity",
+      "title": "Perfect Celebrity",
+      "version": "Original",
+      "source_filename": "Perfect Celebrity.wav",
+      "input_sha256": "12a07e9e2179b7e16fb93b7c9e1b4420e566a0a6de9190fe50b44aeff44c7c3a",
+      "stem_sha256": "67331a6f660e0003ffd805e658cdf6bba30f4b745bbdad6081764bdcd44e781a",
+      "predictions_sha256": "3f2d9ead50f4f8090ef72c3f2f9d08aaa6e6ae0cb02470abe71a2aa407de8c84",
+      "source_sample_rate": 44100,
+      "source_frames": 10112000,
+      "separation_sample_rate": 44100,
+      "torch": "2.8.0+cpu",
+      "torchaudio": "2.8.0+cpu",
+      "candidate_counts": {
+        "Kick": 1633,
+        "Snare": 1482,
+        "Clap": 739,
+        "Hi-hat": 960
+      }
+    },
+    {
+      "id": "see-parts",
+      "title": "See Parts of You",
+      "version": "Minimal Mix · Instrumental",
+      "preserved_existing_result": true,
+      "audio_sha256": {
+        "audio/see-parts-original.mp3": "17b12efa8c88734994a969fff2e02ce0e2a41191f7d1bd27c92fc07ee8514936",
+        "audio/see-parts-drums.mp3": "186839123fb1b1a1ef189789540d291a230df19654e3306a544c9f4e15538650"
+      }
+    }
+  ]
+}
